@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix - Live TV Player</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../../assets/css/core/variables.css">
+    <link rel="stylesheet" href="../../assets/css/core/global.css">
+    <link rel="stylesheet" href="../../assets/css/components/navbar.css">
+    <style>
+        body { overflow: hidden; background: #000; }
+        .tv-layout {
+            display: flex;
+            height: 100vh;
+            padding-top: var(--topbar-h);
+        }
+        .player-section {
+            flex: 1;
+            position: relative;
+            background: #000;
+            display: flex;
+            flex-direction: column;
+        }
+        .video-container {
+            flex: 1;
+            position: relative;
+        }
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .channel-info-bar {
+            background: var(--bg-surface);
+            padding: var(--sp-4) var(--sp-6);
+            display: flex;
+            align-items: center;
+            gap: var(--sp-4);
+            border-top: 1px solid var(--border);
+        }
+        .ch-logo { width: 60px; height: 60px; object-fit: contain; background: #fff; border-radius: var(--r-sm); padding: 5px; }
+        
+        .epg-sidebar {
+            width: 350px;
+            background: var(--bg-base);
+            border-left: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+        }
+        .epg-header {
+            padding: var(--sp-4);
+            background: var(--bg-surface);
+            border-bottom: 1px solid var(--border);
+            font-weight: 700;
+        }
+        .channel-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: var(--sp-2);
+        }
+        .ch-item {
+            display: flex;
+            align-items: center;
+            gap: var(--sp-3);
+            padding: var(--sp-3);
+            border-radius: var(--r-md);
+            cursor: pointer;
+            transition: var(--ease-fast);
+            color: var(--text-primary);
+            text-decoration: none;
+            margin-bottom: 2px;
+        }
+        .ch-item:hover, .ch-item.active {
+            background: rgba(255,255,255,0.1);
+        }
+        .ch-item.active { border-left: 3px solid var(--accent-red); }
+        .ch-item img { width: 40px; height: 40px; border-radius: 4px; background: #fff; }
+        
+        .live-badge {
+            background: var(--accent-red);
+            color: #fff; font-size: 0.7rem; font-weight: 800; padding: 2px 6px; border-radius: 4px; text-transform: uppercase;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse { 0% {opacity:1;} 50% {opacity:0.5;} 100% {opacity:1;} }
+        
+        @media (max-width: 992px) {
+            .tv-layout { flex-direction: column; }
+            .epg-sidebar { width: 100%; height: 40vh; border-left: none; border-top: 1px solid var(--border); }
+        }
+    </style>
+</head>
+<body>
+    <div class="tv-layout">
+        <div class="player-section">
+            <div class="video-container">
+                <!-- Using a placeholder video stream for demo -->
+                <video id="tv-video" autoplay controls>
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="channel-info-bar">
+                <img id="curr-logo" class="ch-logo" src="../../assets/images/placeholders/poster.jpg">
+                <div style="flex:1;">
+                    <div class="d-flex align-items-center gap-2 mb-1">
+                        <span class="live-badge">Live</span>
+                        <h4 id="curr-name" class="m-0" style="font-weight:700;">Loading...</h4>
+                    </div>
+                    <div id="curr-prog" class="text-muted" style="font-size:0.9rem;">...</div>
+                </div>
+                <div>
+                    <button class="btn btn-outline-light rounded-circle" style="width:40px;height:40px;" title="Favorite"><i class="fas fa-heart"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="epg-sidebar">
+            <div class="epg-header"><i class="fas fa-list me-2"></i> All Channels</div>
+            <div class="channel-list" id="epg-list">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="../../js/app.js"></script>
+</body>
+</html>

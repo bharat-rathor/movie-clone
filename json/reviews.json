@@ -1,0 +1,42 @@
+[
+  {
+    "id": "rev-1",
+    "mediaId": "m-1",
+    "userId": "usr-seed-1",
+    "userName": "CinematicGenius",
+    "rating": 10,
+    "text": "Absolute masterpiece. Christopher Nolan's writing and direction are at their peak here. Hans Zimmer's score is iconic. I have watched this movie more than twenty times and it never gets old.",
+    "date": "2023-04-12",
+    "approved": true
+  },
+  {
+    "id": "rev-2",
+    "mediaId": "m-1",
+    "userId": "usr-seed-2",
+    "userName": "MovieCritic99",
+    "rating": 8,
+    "text": "Highly creative and visually gorgeous. The pacing can feel a bit rushed during the exposition heavy first act, but once the dreams start, it's an incredible ride.",
+    "date": "2023-05-18",
+    "approved": true
+  },
+  {
+    "id": "rev-3",
+    "mediaId": "m-2",
+    "userId": "usr-seed-1",
+    "userName": "CinematicGenius",
+    "rating": 9,
+    "text": "An epic, haunting portrait of one of humanity's most complex figures. Cillian Murphy gives the performance of a lifetime. The sound design is outstanding.",
+    "date": "2023-08-01",
+    "approved": true
+  },
+  {
+    "id": "rev-4",
+    "mediaId": "tv-1",
+    "userId": "usr-seed-3",
+    "userName": "SeriesBinger",
+    "rating": 10,
+    "text": "Best television show ever written. The character development of Walter White is unparalleled. Aaron Paul is phenomenal as Jesse. Highly recommended!",
+    "date": "2022-11-20",
+    "approved": true
+  }
+]

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix - Search</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../../assets/css/core/variables.css">
+    <link rel="stylesheet" href="../../assets/css/core/global.css">
+    <link rel="stylesheet" href="../../assets/css/components/navbar.css">
+    <link rel="stylesheet" href="../../assets/css/components/cards.css">
+    
+    <style>
+        .search-container {
+            padding: calc(var(--topbar-h) + var(--sp-12)) var(--content-px) var(--sp-10);
+            min-height: 100vh;
+        }
+        
+        .search-box {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto var(--sp-10) auto;
+        }
+        
+        .search-input {
+            width: 100%;
+            background: rgba(255,255,255,0.05);
+            border: 2px solid var(--border);
+            border-radius: var(--r-xl);
+            padding: var(--sp-4) var(--sp-6) var(--sp-4) 3.5rem;
+            font-size: var(--text-2xl);
+            color: var(--text-primary);
+            transition: var(--ease-normal);
+            outline: none;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .search-input:focus {
+            background: rgba(255,255,255,0.08);
+            border-color: var(--color-primary);
+            box-shadow: var(--shadow-glow-gold);
+        }
+        
+        .search-icon {
+            position: absolute;
+            left: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: var(--text-xl);
+            color: var(--text-muted);
+            transition: var(--ease-fast);
+        }
+        
+        .search-input:focus ~ .search-icon {
+            color: var(--color-primary);
+        }
+        
+        .section-title {
+            font-size: var(--text-xl);
+            font-weight: 700;
+            margin-bottom: var(--sp-4);
+            color: var(--text-secondary);
+        }
+        
+        /* Filter Pills */
+        .filter-pills {
+            display: flex;
+            gap: var(--sp-3);
+            margin-bottom: var(--sp-8);
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+        .filter-pill {
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            padding: var(--sp-2) var(--sp-4);
+            border-radius: var(--r-full);
+            color: var(--text-secondary);
+            cursor: pointer;
+            white-space: nowrap;
+            transition: var(--ease-fast);
+            font-weight: 600;
+        }
+        .filter-pill:hover { background: var(--bg-hover); color: var(--text-primary); }
+        .filter-pill.active { background: var(--color-primary); color: #000; border-color: var(--color-primary); }
+
+        /* Search Grids */
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: var(--sp-4);
+        }
+
+        /* Suggestions Dropdown (for typing) */
+        .suggestions-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0; right: 0;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            border-radius: var(--r-lg);
+            margin-top: var(--sp-2);
+            box-shadow: var(--shadow-lg);
+            max-height: 400px;
+            overflow-y: auto;
+            z-index: 100;
+            display: none;
+        }
+        
+        .suggestion-item {
+            display: flex;
+            align-items: center;
+            gap: var(--sp-3);
+            padding: var(--sp-3);
+            border-bottom: 1px solid var(--border);
+            cursor: pointer;
+            transition: var(--ease-fast);
+            color: var(--text-secondary);
+        }
+        .suggestion-item:hover { background: var(--bg-hover); color: var(--text-primary); }
+        .suggestion-img { width: 50px; height: 75px; object-fit: cover; border-radius: var(--r-sm); }
+        
+        .empty-state {
+            text-align: center;
+            padding: var(--sp-12);
+            color: var(--text-muted);
+        }
+        .empty-icon { font-size: 4rem; margin-bottom: var(--sp-4); opacity: 0.5; }
+    </style>
+</head>
+<body>
+
+    
+
+    <main class="search-container">
+        
+        <!-- Large Search Bar -->
+        <div class="search-box">
+            <input type="text" class="search-input" id="search-input" placeholder="Movies, series, actors, genres..." autocomplete="off">
+            <i class="fas fa-search search-icon"></i>
+            
+            <div class="suggestions-dropdown" id="suggestions">
+                <!-- Autocomplete suggestions render here -->
+            </div>
+        </div>
+
+        <!-- Default State (Trending / Recent) -->
+        <div id="default-state">
+            <h3 class="section-title"><i class="fas fa-fire me-2 text-danger"></i> Trending Searches</h3>
+            <div class="filter-pills" id="trending-pills">
+                <div class="filter-pill" onclick="triggerSearch('Pushpa')">Pushpa</div>
+                <div class="filter-pill" onclick="triggerSearch('Action')">Action</div>
+                <div class="filter-pill" onclick="triggerSearch('Pathaan')">Pathaan</div>
+                <div class="filter-pill" onclick="triggerSearch('Drama')">Drama</div>
+                <div class="filter-pill" onclick="triggerSearch('Comedy')">Comedy</div>
+            </div>
+
+            <h3 class="section-title mt-5">Recommended For You</h3>
+            <div class="results-grid" id="recommended-grid">
+                <!-- Populated dynamically -->
+            </div>
+        </div>
+
+        <!-- Search Results State -->
+        <div id="results-state" style="display: none;">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="section-title m-0">Search Results for "<span id="search-query-display" class="text-white"></span>"</h3>
+                <span class="text-muted" id="results-count">0 items found</span>
+            </div>
+
+            <div class="filter-pills" id="type-filters">
+                <div class="filter-pill active" data-type="all">All</div>
+                <div class="filter-pill" data-type="movie">Movies</div>
+                <div class="filter-pill" data-type="series">Web Series</div>
+                <div class="filter-pill" data-type="anime">Anime</div>
+            </div>
+
+            <div class="results-grid" id="results-grid">
+                <!-- Search results render here -->
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
+    <script type="module" src="../../js/app.js"></script>
+</body>
+</html>

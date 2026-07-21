@@ -1,0 +1,12 @@
+[
+  { "id": "action", "name": "Action" },
+  { "id": "sci-fi", "name": "Sci-Fi" },
+  { "id": "thriller", "name": "Thriller" },
+  { "id": "drama", "name": "Drama" },
+  { "id": "adventure", "name": "Adventure" },
+  { "id": "fantasy", "name": "Fantasy" },
+  { "id": "comedy", "name": "Comedy" },
+  { "id": "romance", "name": "Romance" },
+  { "id": "mystery", "name": "Mystery" },
+  { "id": "crime", "name": "Crime" }
+]

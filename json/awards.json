@@ -1,0 +1,56 @@
+[
+  {
+    "id": "aw-1",
+    "movieId": "m-2",
+    "actorId": "act-2",
+    "awardName": "Academy Awards (Oscars)",
+    "category": "Best Actor in a Leading Role",
+    "year": 2024,
+    "won": true
+  },
+  {
+    "id": "aw-2",
+    "movieId": "m-2",
+    "actorId": null,
+    "awardName": "Academy Awards (Oscars)",
+    "category": "Best Picture",
+    "year": 2024,
+    "won": true
+  },
+  {
+    "id": "aw-3",
+    "movieId": "m-1",
+    "actorId": null,
+    "awardName": "Academy Awards (Oscars)",
+    "category": "Best Visual Effects",
+    "year": 2011,
+    "won": true
+  },
+  {
+    "id": "aw-4",
+    "movieId": "m-1",
+    "actorId": null,
+    "awardName": "Academy Awards (Oscars)",
+    "category": "Best Cinematography",
+    "year": 2011,
+    "won": true
+  },
+  {
+    "id": "aw-5",
+    "movieId": "m-5",
+    "actorId": null,
+    "awardName": "Academy Awards (Oscars)",
+    "category": "Best Visual Effects",
+    "year": 2015,
+    "won": true
+  },
+  {
+    "id": "aw-6",
+    "movieId": "m-6",
+    "actorId": "act-6",
+    "awardName": "Golden Globe Awards",
+    "category": "Best Actor in a Motion Picture - Drama",
+    "year": 2025,
+    "won": false
+  }
+]

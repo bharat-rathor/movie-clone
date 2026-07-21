@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix - Forgot Password</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../../assets/css/core/variables.css">
+    <style>
+        body {
+            background-color: #030305;
+            color: #fff;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: var(--font-primary, 'Inter', sans-serif);
+        }
+
+        .cinematic-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            background: radial-gradient(circle at center, rgba(0, 255, 150, 0.15) 0%, #030305 70%);
+            z-index: 0;
+        }
+
+        #auth-background {
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            z-index: 1;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .floating-poster {
+            position: absolute;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8), 0 0 15px rgba(255,255,255,0.1);
+            animation: float 20s infinite linear;
+            opacity: 0.6;
+            transition: all 0.5s ease;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(110vh) rotate(-10deg) scale(0.8); }
+            100% { transform: translateY(-30vh) rotate(15deg) scale(1.1); }
+        }
+
+        .auth-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(135deg, rgba(3,3,5,0.9) 0%, rgba(3,3,5,0.6) 50%, rgba(3,3,5,0.9) 100%);
+            backdrop-filter: blur(5px);
+            z-index: 2;
+        }
+
+        .sidebar-logo {
+            position: fixed;
+            top: 30px;
+            left: 40px;
+            z-index: 20;
+            font-family: var(--font-primary, 'Inter');
+            font-size: 2rem;
+            font-weight: 800;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .sidebar-logo i { color: #ff0055; font-size: 1.8rem; }
+        .sidebar-logo span { font-weight: 300; }
+
+        .auth-container {
+            position: relative;
+            z-index: 10;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .sidebar-logo { left: 20px; }
+        }
+        
+        .auth-card {
+            background: rgba(15, 15, 20, 0.4);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 50px 60px;
+            width: 100%;
+            max-width: 450px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6), 
+                        0 0 40px rgba(0, 255, 150, 0.1), 
+                        inset 0 0 20px rgba(0, 255, 150, 0.05);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+        
+        .auth-card::before {
+            content: '';
+            position: absolute;
+            top: -2px; left: -2px; right: -2px; bottom: -2px;
+            background: linear-gradient(45deg, rgba(0, 150, 255, 0.5), transparent 40%, transparent 60%, rgba(0, 255, 150, 0.5));
+            z-index: -1;
+            border-radius: 26px;
+            opacity: 0.5;
+            filter: blur(8px);
+        }
+
+        .auth-header i {
+            font-size: 3rem;
+            color: #00ff96;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 10px rgba(0, 255, 150, 0.5));
+        }
+        
+        .auth-card h1 {
+            color: #fff;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .auth-card p {
+            color: #a0a5b5;
+            font-size: 0.95rem;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        .input-group {
+            position: relative;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+        
+        .input-group i {
+            position: absolute;
+            left: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6c757d;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+        
+        .auth-input {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 16px 20px 16px 50px;
+            color: #fff;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .auth-input:focus {
+            outline: none;
+            background: rgba(10, 10, 15, 0.8);
+            border-color: rgba(0, 255, 150, 0.5);
+            box-shadow: 0 0 15px rgba(0, 255, 150, 0.2);
+        }
+        
+        .auth-input:focus + i { color: #00ff96; }
+
+        .auth-btn {
+            width: 100%;
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            padding: 16px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0, 114, 255, 0.3);
+        }
+        
+        .auth-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 25px rgba(0, 114, 255, 0.4);
+            background: linear-gradient(90deg, #00d2ff, #0084ff);
+        }
+
+        .auth-footer {
+            margin-top: 30px;
+            color: #a0a5b5;
+            font-size: 0.95rem;
+        }
+        
+        .auth-footer a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        
+        .auth-footer a:hover {
+            color: #00ff96;
+        }
+        
+        @media (max-width: 500px) {
+            .auth-card { padding: 40px 25px; border-radius: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cinematic-bg"></div>
+    <div id="auth-background"></div>
+    <div class="auth-overlay"></div>
+
+    <a href="../../pages/home/home.html" class="sidebar-logo">
+        <i class="fas fa-play"></i> STREAM<span>FLIX</span>
+    </a>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <i class="fas fa-key"></i>
+                <h1>Reset Password</h1>
+                <p>Enter the email address associated with your account, and we'll send you a link to reset your password.</p>
+            </div>
+            
+            <div id="forgot-error" style="display: none; background: rgba(0, 255, 150, 0.1); border: 1px solid #00ff96; color: #00ff96; padding: 10px; border-radius: 8px; margin-bottom: 20px; text-align: center; font-size: 0.9rem;"></div>
+            
+            <form id="forgot-form">
+                <div class="input-group">
+                    <input type="email" id="forgot-email" class="auth-input" placeholder="youremail@example.com" required>
+                    <i class="fas fa-envelope"></i>
+                </div>
+                
+                <button type="submit" class="auth-btn">
+                    Send Reset Link
+                </button>
+                
+                <div class="auth-footer">
+                    <i class="fas fa-arrow-left" style="font-size: 0.8rem; margin-right: 5px;"></i> Back to <a href="login.html">Login</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script type="module">
+        import { api } from '../../js/api.js';
+
+        // Dynamically load trending movie posters for floating background
+        async function loadBackground() {
+            try {
+                const response = await api.getTrending('week');
+                const container = document.getElementById('auth-background');
+                if (response && response.results) {
+                    const posters = response.results
+                        .filter(item => item.poster_path)
+                        .slice(0, 15);
+                    
+                    let html = '';
+                    posters.forEach((item) => {
+                        const left = Math.random() * 100;
+                        const duration = 15 + Math.random() * 20;
+                        const delay = -Math.random() * 20;
+                        const width = 120 + Math.random() * 100;
+                        
+                        html += `<img src="https://image.tmdb.org/t/p/w300${item.poster_path}" 
+                                      class="floating-poster" 
+                                      style="left: ${left}vw; width: ${width}px; animation-duration: ${duration}s; animation-delay: ${delay}s;" 
+                                      alt="">`;
+                    });
+                    
+                    container.innerHTML = html;
+                }
+            } catch (err) {
+                console.error("Failed to load background collage", err);
+            }
+        }
+        
+        loadBackground();
+
+        // Form Validation Logic
+        const forgotForm = document.getElementById('forgot-form');
+        const forgotError = document.getElementById('forgot-error');
+        
+        forgotForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('forgot-email').value.trim();
+            
+            forgotError.style.display = 'none';
+            document.getElementById('forgot-email').style.borderColor = 'rgba(255, 255, 255, 0.1)';
+
+            if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                forgotError.textContent = 'Please enter a valid email address';
+                forgotError.style.display = 'block';
+                forgotError.style.borderColor = '#ff0055';
+                forgotError.style.color = '#ff0055';
+                forgotError.style.background = 'rgba(255, 0, 85, 0.2)';
+                
+                const input = document.getElementById('forgot-email');
+                input.style.borderColor = '#ff0055';
+                input.animate([
+                    { transform: 'translateX(0)' },
+                    { transform: 'translateX(-5px)' },
+                    { transform: 'translateX(5px)' },
+                    { transform: 'translateX(-5px)' },
+                    { transform: 'translateX(5px)' },
+                    { transform: 'translateX(0)' }
+                ], { duration: 400, iterations: 1 });
+            } else {
+                // Simulate success
+                forgotError.textContent = 'Reset link has been sent to your email!';
+                forgotError.style.display = 'block';
+                forgotError.style.borderColor = '#00ff96';
+                forgotError.style.color = '#00ff96';
+                forgotError.style.background = 'rgba(0, 255, 150, 0.1)';
+                
+                const btn = forgotForm.querySelector('.auth-btn');
+                btn.innerHTML = '<i class="fas fa-check"></i> Sent';
+                btn.style.background = 'linear-gradient(90deg, #00b09b, #96c93d)';
+                btn.style.pointerEvents = 'none';
+                
+                document.getElementById('forgot-email').value = '';
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "tv_000",
+    "name": "Live Channel 0",
+    "logo_url": "https://ui-avatars.com/api/?name=CH0&background=random",
+    "current_program": "Live News / Match 0",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_001",
+    "name": "Live Channel 1",
+    "logo_url": "https://ui-avatars.com/api/?name=CH1&background=random",
+    "current_program": "Live News / Match 1",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_002",
+    "name": "Live Channel 2",
+    "logo_url": "https://ui-avatars.com/api/?name=CH2&background=random",
+    "current_program": "Live News / Match 2",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_003",
+    "name": "Live Channel 3",
+    "logo_url": "https://ui-avatars.com/api/?name=CH3&background=random",
+    "current_program": "Live News / Match 3",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_004",
+    "name": "Live Channel 4",
+    "logo_url": "https://ui-avatars.com/api/?name=CH4&background=random",
+    "current_program": "Live News / Match 4",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_005",
+    "name": "Live Channel 5",
+    "logo_url": "https://ui-avatars.com/api/?name=CH5&background=random",
+    "current_program": "Live News / Match 5",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_006",
+    "name": "Live Channel 6",
+    "logo_url": "https://ui-avatars.com/api/?name=CH6&background=random",
+    "current_program": "Live News / Match 6",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_007",
+    "name": "Live Channel 7",
+    "logo_url": "https://ui-avatars.com/api/?name=CH7&background=random",
+    "current_program": "Live News / Match 7",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_008",
+    "name": "Live Channel 8",
+    "logo_url": "https://ui-avatars.com/api/?name=CH8&background=random",
+    "current_program": "Live News / Match 8",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_009",
+    "name": "Live Channel 9",
+    "logo_url": "https://ui-avatars.com/api/?name=CH9&background=random",
+    "current_program": "Live News / Match 9",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_010",
+    "name": "Live Channel 10",
+    "logo_url": "https://ui-avatars.com/api/?name=CH10&background=random",
+    "current_program": "Live News / Match 10",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_011",
+    "name": "Live Channel 11",
+    "logo_url": "https://ui-avatars.com/api/?name=CH11&background=random",
+    "current_program": "Live News / Match 11",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_012",
+    "name": "Live Channel 12",
+    "logo_url": "https://ui-avatars.com/api/?name=CH12&background=random",
+    "current_program": "Live News / Match 12",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_013",
+    "name": "Live Channel 13",
+    "logo_url": "https://ui-avatars.com/api/?name=CH13&background=random",
+    "current_program": "Live News / Match 13",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_014",
+    "name": "Live Channel 14",
+    "logo_url": "https://ui-avatars.com/api/?name=CH14&background=random",
+    "current_program": "Live News / Match 14",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_015",
+    "name": "Live Channel 15",
+    "logo_url": "https://ui-avatars.com/api/?name=CH15&background=random",
+    "current_program": "Live News / Match 15",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_016",
+    "name": "Live Channel 16",
+    "logo_url": "https://ui-avatars.com/api/?name=CH16&background=random",
+    "current_program": "Live News / Match 16",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_017",
+    "name": "Live Channel 17",
+    "logo_url": "https://ui-avatars.com/api/?name=CH17&background=random",
+    "current_program": "Live News / Match 17",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_018",
+    "name": "Live Channel 18",
+    "logo_url": "https://ui-avatars.com/api/?name=CH18&background=random",
+    "current_program": "Live News / Match 18",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_019",
+    "name": "Live Channel 19",
+    "logo_url": "https://ui-avatars.com/api/?name=CH19&background=random",
+    "current_program": "Live News / Match 19",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_020",
+    "name": "Live Channel 20",
+    "logo_url": "https://ui-avatars.com/api/?name=CH20&background=random",
+    "current_program": "Live News / Match 20",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_021",
+    "name": "Live Channel 21",
+    "logo_url": "https://ui-avatars.com/api/?name=CH21&background=random",
+    "current_program": "Live News / Match 21",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_022",
+    "name": "Live Channel 22",
+    "logo_url": "https://ui-avatars.com/api/?name=CH22&background=random",
+    "current_program": "Live News / Match 22",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_023",
+    "name": "Live Channel 23",
+    "logo_url": "https://ui-avatars.com/api/?name=CH23&background=random",
+    "current_program": "Live News / Match 23",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_024",
+    "name": "Live Channel 24",
+    "logo_url": "https://ui-avatars.com/api/?name=CH24&background=random",
+    "current_program": "Live News / Match 24",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_025",
+    "name": "Live Channel 25",
+    "logo_url": "https://ui-avatars.com/api/?name=CH25&background=random",
+    "current_program": "Live News / Match 25",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_026",
+    "name": "Live Channel 26",
+    "logo_url": "https://ui-avatars.com/api/?name=CH26&background=random",
+    "current_program": "Live News / Match 26",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_027",
+    "name": "Live Channel 27",
+    "logo_url": "https://ui-avatars.com/api/?name=CH27&background=random",
+    "current_program": "Live News / Match 27",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_028",
+    "name": "Live Channel 28",
+    "logo_url": "https://ui-avatars.com/api/?name=CH28&background=random",
+    "current_program": "Live News / Match 28",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_029",
+    "name": "Live Channel 29",
+    "logo_url": "https://ui-avatars.com/api/?name=CH29&background=random",
+    "current_program": "Live News / Match 29",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_030",
+    "name": "Live Channel 30",
+    "logo_url": "https://ui-avatars.com/api/?name=CH30&background=random",
+    "current_program": "Live News / Match 30",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_031",
+    "name": "Live Channel 31",
+    "logo_url": "https://ui-avatars.com/api/?name=CH31&background=random",
+    "current_program": "Live News / Match 31",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_032",
+    "name": "Live Channel 32",
+    "logo_url": "https://ui-avatars.com/api/?name=CH32&background=random",
+    "current_program": "Live News / Match 32",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_033",
+    "name": "Live Channel 33",
+    "logo_url": "https://ui-avatars.com/api/?name=CH33&background=random",
+    "current_program": "Live News / Match 33",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_034",
+    "name": "Live Channel 34",
+    "logo_url": "https://ui-avatars.com/api/?name=CH34&background=random",
+    "current_program": "Live News / Match 34",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_035",
+    "name": "Live Channel 35",
+    "logo_url": "https://ui-avatars.com/api/?name=CH35&background=random",
+    "current_program": "Live News / Match 35",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_036",
+    "name": "Live Channel 36",
+    "logo_url": "https://ui-avatars.com/api/?name=CH36&background=random",
+    "current_program": "Live News / Match 36",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_037",
+    "name": "Live Channel 37",
+    "logo_url": "https://ui-avatars.com/api/?name=CH37&background=random",
+    "current_program": "Live News / Match 37",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_038",
+    "name": "Live Channel 38",
+    "logo_url": "https://ui-avatars.com/api/?name=CH38&background=random",
+    "current_program": "Live News / Match 38",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_039",
+    "name": "Live Channel 39",
+    "logo_url": "https://ui-avatars.com/api/?name=CH39&background=random",
+    "current_program": "Live News / Match 39",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_040",
+    "name": "Live Channel 40",
+    "logo_url": "https://ui-avatars.com/api/?name=CH40&background=random",
+    "current_program": "Live News / Match 40",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_041",
+    "name": "Live Channel 41",
+    "logo_url": "https://ui-avatars.com/api/?name=CH41&background=random",
+    "current_program": "Live News / Match 41",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_042",
+    "name": "Live Channel 42",
+    "logo_url": "https://ui-avatars.com/api/?name=CH42&background=random",
+    "current_program": "Live News / Match 42",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_043",
+    "name": "Live Channel 43",
+    "logo_url": "https://ui-avatars.com/api/?name=CH43&background=random",
+    "current_program": "Live News / Match 43",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_044",
+    "name": "Live Channel 44",
+    "logo_url": "https://ui-avatars.com/api/?name=CH44&background=random",
+    "current_program": "Live News / Match 44",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_045",
+    "name": "Live Channel 45",
+    "logo_url": "https://ui-avatars.com/api/?name=CH45&background=random",
+    "current_program": "Live News / Match 45",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_046",
+    "name": "Live Channel 46",
+    "logo_url": "https://ui-avatars.com/api/?name=CH46&background=random",
+    "current_program": "Live News / Match 46",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_047",
+    "name": "Live Channel 47",
+    "logo_url": "https://ui-avatars.com/api/?name=CH47&background=random",
+    "current_program": "Live News / Match 47",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_048",
+    "name": "Live Channel 48",
+    "logo_url": "https://ui-avatars.com/api/?name=CH48&background=random",
+    "current_program": "Live News / Match 48",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_049",
+    "name": "Live Channel 49",
+    "logo_url": "https://ui-avatars.com/api/?name=CH49&background=random",
+    "current_program": "Live News / Match 49",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_050",
+    "name": "Live Channel 50",
+    "logo_url": "https://ui-avatars.com/api/?name=CH50&background=random",
+    "current_program": "Live News / Match 50",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_051",
+    "name": "Live Channel 51",
+    "logo_url": "https://ui-avatars.com/api/?name=CH51&background=random",
+    "current_program": "Live News / Match 51",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_052",
+    "name": "Live Channel 52",
+    "logo_url": "https://ui-avatars.com/api/?name=CH52&background=random",
+    "current_program": "Live News / Match 52",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_053",
+    "name": "Live Channel 53",
+    "logo_url": "https://ui-avatars.com/api/?name=CH53&background=random",
+    "current_program": "Live News / Match 53",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_054",
+    "name": "Live Channel 54",
+    "logo_url": "https://ui-avatars.com/api/?name=CH54&background=random",
+    "current_program": "Live News / Match 54",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_055",
+    "name": "Live Channel 55",
+    "logo_url": "https://ui-avatars.com/api/?name=CH55&background=random",
+    "current_program": "Live News / Match 55",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_056",
+    "name": "Live Channel 56",
+    "logo_url": "https://ui-avatars.com/api/?name=CH56&background=random",
+    "current_program": "Live News / Match 56",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_057",
+    "name": "Live Channel 57",
+    "logo_url": "https://ui-avatars.com/api/?name=CH57&background=random",
+    "current_program": "Live News / Match 57",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_058",
+    "name": "Live Channel 58",
+    "logo_url": "https://ui-avatars.com/api/?name=CH58&background=random",
+    "current_program": "Live News / Match 58",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_059",
+    "name": "Live Channel 59",
+    "logo_url": "https://ui-avatars.com/api/?name=CH59&background=random",
+    "current_program": "Live News / Match 59",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_060",
+    "name": "Live Channel 60",
+    "logo_url": "https://ui-avatars.com/api/?name=CH60&background=random",
+    "current_program": "Live News / Match 60",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_061",
+    "name": "Live Channel 61",
+    "logo_url": "https://ui-avatars.com/api/?name=CH61&background=random",
+    "current_program": "Live News / Match 61",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_062",
+    "name": "Live Channel 62",
+    "logo_url": "https://ui-avatars.com/api/?name=CH62&background=random",
+    "current_program": "Live News / Match 62",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_063",
+    "name": "Live Channel 63",
+    "logo_url": "https://ui-avatars.com/api/?name=CH63&background=random",
+    "current_program": "Live News / Match 63",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_064",
+    "name": "Live Channel 64",
+    "logo_url": "https://ui-avatars.com/api/?name=CH64&background=random",
+    "current_program": "Live News / Match 64",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_065",
+    "name": "Live Channel 65",
+    "logo_url": "https://ui-avatars.com/api/?name=CH65&background=random",
+    "current_program": "Live News / Match 65",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_066",
+    "name": "Live Channel 66",
+    "logo_url": "https://ui-avatars.com/api/?name=CH66&background=random",
+    "current_program": "Live News / Match 66",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_067",
+    "name": "Live Channel 67",
+    "logo_url": "https://ui-avatars.com/api/?name=CH67&background=random",
+    "current_program": "Live News / Match 67",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_068",
+    "name": "Live Channel 68",
+    "logo_url": "https://ui-avatars.com/api/?name=CH68&background=random",
+    "current_program": "Live News / Match 68",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_069",
+    "name": "Live Channel 69",
+    "logo_url": "https://ui-avatars.com/api/?name=CH69&background=random",
+    "current_program": "Live News / Match 69",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_070",
+    "name": "Live Channel 70",
+    "logo_url": "https://ui-avatars.com/api/?name=CH70&background=random",
+    "current_program": "Live News / Match 70",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_071",
+    "name": "Live Channel 71",
+    "logo_url": "https://ui-avatars.com/api/?name=CH71&background=random",
+    "current_program": "Live News / Match 71",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_072",
+    "name": "Live Channel 72",
+    "logo_url": "https://ui-avatars.com/api/?name=CH72&background=random",
+    "current_program": "Live News / Match 72",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_073",
+    "name": "Live Channel 73",
+    "logo_url": "https://ui-avatars.com/api/?name=CH73&background=random",
+    "current_program": "Live News / Match 73",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_074",
+    "name": "Live Channel 74",
+    "logo_url": "https://ui-avatars.com/api/?name=CH74&background=random",
+    "current_program": "Live News / Match 74",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_075",
+    "name": "Live Channel 75",
+    "logo_url": "https://ui-avatars.com/api/?name=CH75&background=random",
+    "current_program": "Live News / Match 75",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_076",
+    "name": "Live Channel 76",
+    "logo_url": "https://ui-avatars.com/api/?name=CH76&background=random",
+    "current_program": "Live News / Match 76",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_077",
+    "name": "Live Channel 77",
+    "logo_url": "https://ui-avatars.com/api/?name=CH77&background=random",
+    "current_program": "Live News / Match 77",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_078",
+    "name": "Live Channel 78",
+    "logo_url": "https://ui-avatars.com/api/?name=CH78&background=random",
+    "current_program": "Live News / Match 78",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_079",
+    "name": "Live Channel 79",
+    "logo_url": "https://ui-avatars.com/api/?name=CH79&background=random",
+    "current_program": "Live News / Match 79",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_080",
+    "name": "Live Channel 80",
+    "logo_url": "https://ui-avatars.com/api/?name=CH80&background=random",
+    "current_program": "Live News / Match 80",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_081",
+    "name": "Live Channel 81",
+    "logo_url": "https://ui-avatars.com/api/?name=CH81&background=random",
+    "current_program": "Live News / Match 81",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_082",
+    "name": "Live Channel 82",
+    "logo_url": "https://ui-avatars.com/api/?name=CH82&background=random",
+    "current_program": "Live News / Match 82",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_083",
+    "name": "Live Channel 83",
+    "logo_url": "https://ui-avatars.com/api/?name=CH83&background=random",
+    "current_program": "Live News / Match 83",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_084",
+    "name": "Live Channel 84",
+    "logo_url": "https://ui-avatars.com/api/?name=CH84&background=random",
+    "current_program": "Live News / Match 84",
+    "category": "Movies",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_085",
+    "name": "Live Channel 85",
+    "logo_url": "https://ui-avatars.com/api/?name=CH85&background=random",
+    "current_program": "Live News / Match 85",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_086",
+    "name": "Live Channel 86",
+    "logo_url": "https://ui-avatars.com/api/?name=CH86&background=random",
+    "current_program": "Live News / Match 86",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_087",
+    "name": "Live Channel 87",
+    "logo_url": "https://ui-avatars.com/api/?name=CH87&background=random",
+    "current_program": "Live News / Match 87",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_088",
+    "name": "Live Channel 88",
+    "logo_url": "https://ui-avatars.com/api/?name=CH88&background=random",
+    "current_program": "Live News / Match 88",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_089",
+    "name": "Live Channel 89",
+    "logo_url": "https://ui-avatars.com/api/?name=CH89&background=random",
+    "current_program": "Live News / Match 89",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_090",
+    "name": "Live Channel 90",
+    "logo_url": "https://ui-avatars.com/api/?name=CH90&background=random",
+    "current_program": "Live News / Match 90",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_091",
+    "name": "Live Channel 91",
+    "logo_url": "https://ui-avatars.com/api/?name=CH91&background=random",
+    "current_program": "Live News / Match 91",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_092",
+    "name": "Live Channel 92",
+    "logo_url": "https://ui-avatars.com/api/?name=CH92&background=random",
+    "current_program": "Live News / Match 92",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_093",
+    "name": "Live Channel 93",
+    "logo_url": "https://ui-avatars.com/api/?name=CH93&background=random",
+    "current_program": "Live News / Match 93",
+    "category": "News",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_094",
+    "name": "Live Channel 94",
+    "logo_url": "https://ui-avatars.com/api/?name=CH94&background=random",
+    "current_program": "Live News / Match 94",
+    "category": "Kids",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_095",
+    "name": "Live Channel 95",
+    "logo_url": "https://ui-avatars.com/api/?name=CH95&background=random",
+    "current_program": "Live News / Match 95",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_096",
+    "name": "Live Channel 96",
+    "logo_url": "https://ui-avatars.com/api/?name=CH96&background=random",
+    "current_program": "Live News / Match 96",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_097",
+    "name": "Live Channel 97",
+    "logo_url": "https://ui-avatars.com/api/?name=CH97&background=random",
+    "current_program": "Live News / Match 97",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_098",
+    "name": "Live Channel 98",
+    "logo_url": "https://ui-avatars.com/api/?name=CH98&background=random",
+    "current_program": "Live News / Match 98",
+    "category": "Music",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": "tv_099",
+    "name": "Live Channel 99",
+    "logo_url": "https://ui-avatars.com/api/?name=CH99&background=random",
+    "current_program": "Live News / Match 99",
+    "category": "Sports",
+    "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  }
+]

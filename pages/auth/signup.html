@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix - Sign Up</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../../assets/css/core/variables.css">
+    <style>
+        body {
+            background-color: #030305;
+            color: #fff;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: var(--font-primary, 'Inter', sans-serif);
+        }
+
+        /* Cinematic Background with Central Glow */
+        .cinematic-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            background: radial-gradient(circle at center, rgba(0, 150, 255, 0.15) 0%, #030305 70%);
+            z-index: 0;
+        }
+
+        /* Floating Posters Container */
+        #auth-background {
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            z-index: 1;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .floating-poster {
+            position: absolute;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8), 0 0 15px rgba(255,255,255,0.1);
+            animation: float 20s infinite linear;
+            opacity: 0.6;
+            transition: all 0.5s ease;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(110vh) rotate(-10deg) scale(0.8); }
+            100% { transform: translateY(-30vh) rotate(15deg) scale(1.1); }
+        }
+
+        /* Overlay to dim background */
+        .auth-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(135deg, rgba(3,3,5,0.9) 0%, rgba(3,3,5,0.6) 50%, rgba(3,3,5,0.9) 100%);
+            backdrop-filter: blur(5px);
+            z-index: 2;
+        }
+
+        /* Sidebar Logo */
+        .sidebar-logo {
+            position: fixed;
+            top: 30px;
+            left: 40px;
+            z-index: 20;
+            font-family: var(--font-primary, 'Inter');
+            font-size: 2rem;
+            font-weight: 800;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .sidebar-logo i { color: #ff0055; font-size: 1.8rem; }
+        .sidebar-logo span { font-weight: 300; }
+
+        /* Main Container Layout */
+        .auth-container {
+            position: relative;
+            z-index: 10;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            padding-left: 120px; /* Space for a potential sidebar */
+            padding-top: 40px;
+            padding-bottom: 40px;
+        }
+        
+        @media (max-width: 1024px) {
+            .auth-container { padding-left: 20px; }
+            .sidebar-logo { left: 20px; }
+        }
+        
+        /* Neon Glassmorphism Card */
+        .auth-card {
+            background: rgba(15, 15, 20, 0.4);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 30px 45px;
+            width: 100%;
+            max-width: 650px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6), 
+                        0 0 40px rgba(0, 150, 255, 0.15), 
+                        inset 0 0 20px rgba(255, 0, 85, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Neon Border Glow Effect */
+        .auth-card::before {
+            content: '';
+            position: absolute;
+            top: -2px; left: -2px; right: -2px; bottom: -2px;
+            background: linear-gradient(45deg, rgba(0, 150, 255, 0.5), transparent 40%, transparent 60%, rgba(255, 0, 85, 0.5));
+            z-index: -1;
+            border-radius: 26px;
+            opacity: 0.5;
+            filter: blur(8px);
+        }
+
+        .auth-header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .auth-header i {
+            font-size: 1.8rem;
+            background: linear-gradient(135deg, #fff, #a0a5b5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 5px;
+        }
+        
+        .auth-card h1 {
+            color: #fff;
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 2px;
+            letter-spacing: 0.5px;
+        }
+        
+        .auth-card p {
+            color: #a0a5b5;
+            font-size: 0.85rem;
+            margin-bottom: 0;
+        }
+
+        /* Forms Layout */
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 5px;
+        }
+
+        .input-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .input-label {
+            color: #a0a5b5;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .input-group {
+            position: relative;
+        }
+        
+        .input-group i {
+            position: absolute;
+            left: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6c757d;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+        
+        .input-group i.fa-eye, .input-group i.fa-eye-slash, .input-group i.fa-calendar-alt {
+            left: auto;
+            right: 18px;
+            cursor: pointer;
+        }
+        
+        .auth-input {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 12px 18px 12px 42px;
+            color: #fff;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+        
+        .auth-input:focus {
+            outline: none;
+            background: rgba(10, 10, 15, 0.8);
+            border-color: rgba(0, 150, 255, 0.5);
+            box-shadow: 0 0 15px rgba(0, 150, 255, 0.2);
+        }
+        
+        .auth-input:focus + i { color: #0096ff; }
+
+        /* Avatars (Removed per request) */
+
+        .auth-options {
+            display: flex;
+            color: #a0a5b5;
+            font-size: 0.85rem;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .auth-options label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            gap: 8px;
+        }
+        
+        .custom-checkbox {
+            appearance: none;
+            width: 16px; height: 16px;
+            background: rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 4px;
+            cursor: pointer;
+            position: relative;
+        }
+        .custom-checkbox:checked {
+            background: #ff0055;
+            border-color: #ff0055;
+        }
+        .custom-checkbox:checked::after {
+            content: '✓';
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 10px;
+        }
+
+        .auth-btn {
+            width: 100%;
+            background: linear-gradient(90deg, #ff0055, #ff5e00);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            padding: 12px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 10px 20px rgba(255, 0, 85, 0.3);
+        }
+        
+        .auth-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 25px rgba(255, 0, 85, 0.4);
+            background: linear-gradient(90deg, #ff1a66, #ff701a);
+        }
+
+        .divider {
+            text-align: center;
+            color: #6c757d;
+            margin: 15px 0 10px;
+            font-size: 0.85rem;
+            position: relative;
+        }
+        
+        .social-login {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        .social-btn-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.15);
+            background: rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .social-btn-circle:hover {
+            background: rgba(255,255,255,0.1);
+            transform: translateY(-3px);
+            border-color: rgba(255,255,255,0.3);
+        }
+        
+        .auth-footer {
+            margin-top: 15px;
+            text-align: center;
+            color: #a0a5b5;
+            font-size: 0.85rem;
+        }
+        
+        .auth-footer a {
+            color: #ff0055;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        
+        .auth-footer a:hover {
+            color: #ff5e00;
+        }
+        
+        @media (max-width: 768px) {
+            .form-grid { grid-template-columns: 1fr; gap: 15px; }
+            .auth-card { padding: 40px 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cinematic-bg"></div>
+    <div id="auth-background"></div>
+    <div class="auth-overlay"></div>
+
+    <a href="../../pages/home/home.html" class="sidebar-logo">
+        <i class="fas fa-play"></i> STREAM<span>FLIX</span>
+    </a>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <i class="fas fa-ticket-alt"></i>
+                <h1>Join StreamFlix</h1>
+                <p>Create your account and start your journey.</p>
+            </div>
+            
+            <div id="signup-error" style="display: none; background: rgba(255, 0, 85, 0.2); border: 1px solid #ff0055; color: #ff0055; padding: 10px; border-radius: 8px; margin-bottom: 20px; text-align: center; font-size: 0.9rem;"></div>
+            
+            <form id="signup-form">
+                
+                <div class="form-grid">
+                    <div class="input-wrapper">
+                        <label class="input-label">Full Name</label>
+                        <div class="input-group">
+                            <input type="text" id="signup-name" class="auth-input" placeholder="Your name" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="input-wrapper">
+                        <label class="input-label">Email Address</label>
+                        <div class="input-group">
+                            <input type="email" id="signup-email" class="auth-input" placeholder="youremail@example.com" required>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="input-wrapper">
+                        <label class="input-label">Password</label>
+                        <div class="input-group">
+                            <input type="password" id="signup-password" class="auth-input" placeholder="••••••••••••" required>
+                            <i class="fas fa-lock"></i>
+                            <i class="fas fa-eye"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="input-wrapper">
+                        <label class="input-label">Confirm Password</label>
+                        <div class="input-group">
+                            <input type="password" id="signup-confirm" class="auth-input" placeholder="••••••••••••" required>
+                            <i class="fas fa-lock"></i>
+                            <i class="fas fa-eye"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="input-wrapper" style="grid-column: 1 / -1;">
+                        <label class="input-label">Date of Birth</label>
+                        <div class="input-group">
+                            <input type="text" class="auth-input" placeholder="dd / mm / yyyy" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">
+                            <i class="fas fa-calendar-alt" style="left: auto; right: 18px;" onclick="try{this.previousElementSibling.showPicker()}catch(e){this.previousElementSibling.focus()}"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="auth-options">
+                    <label>
+                        <input type="checkbox" class="custom-checkbox" required> 
+                        I agree to the <a href="#" style="color: #ff0055; margin-left: 5px; margin-right: 5px;">Terms of Service</a> and <a href="#" style="color: #ff0055; margin-left: 5px;">Privacy Policy</a>
+                    </label>
+                </div>
+                
+                <button type="submit" class="auth-btn">
+                    Join Cinema <i class="fas fa-ticket-alt" style="font-size: 0.9rem; margin-left: 5px;"></i>
+                </button>
+                
+                <div class="divider">or continue with</div>
+                
+                <div class="social-login">
+                    <button type="button" class="social-btn-circle google"><i class="fab fa-google"></i></button>
+                    <button type="button" class="social-btn-circle apple"><i class="fab fa-apple"></i></button>
+                    <button type="button" class="social-btn-circle"><i class="fas fa-qrcode"></i></button>
+                </div>
+                
+                <div class="auth-footer">
+                    Already have an account? <a href="login.html">Login</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Load Dynamic Background only -->
+    <script type="module">
+        import { api } from '../../js/api.js';
+
+        // Dynamically load trending movie posters for floating background
+        async function loadBackground() {
+            try {
+                const response = await api.getTrending('week');
+                const container = document.getElementById('auth-background');
+                if (response && response.results) {
+                    const posters = response.results
+                        .filter(item => item.poster_path)
+                        .slice(0, 15);
+                    
+                    let html = '';
+                    posters.forEach((item) => {
+                        // Randomize start positions, animation durations, and delays
+                        const left = Math.random() * 100;
+                        const duration = 15 + Math.random() * 20;
+                        const delay = -Math.random() * 20;
+                        const width = 120 + Math.random() * 100;
+                        
+                        html += `<img src="https://image.tmdb.org/t/p/w300${item.poster_path}" 
+                                      class="floating-poster" 
+                                      style="left: ${left}vw; width: ${width}px; animation-duration: ${duration}s; animation-delay: ${delay}s;" 
+                                      alt="">`;
+                    });
+                    
+                    container.innerHTML = html;
+                }
+            } catch (err) {
+                console.error("Failed to load background collage", err);
+            }
+        }
+        
+        loadBackground();
+
+        // Form Validation Logic
+        const signupForm = document.getElementById('signup-form');
+        const signupError = document.getElementById('signup-error');
+        
+        signupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const name = document.getElementById('signup-name').value.trim();
+            const email = document.getElementById('signup-email').value.trim();
+            const password = document.getElementById('signup-password').value.trim();
+            const confirm = document.getElementById('signup-confirm').value.trim();
+            
+            let hasError = false;
+            signupError.style.display = 'none';
+            document.querySelectorAll('.auth-input').forEach(input => input.style.borderColor = 'rgba(255, 255, 255, 0.1)');
+
+            if (name.length < 3) {
+                showError('Please enter your full name', 'signup-name');
+                hasError = true;
+            } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                showError('Please enter a valid email address', 'signup-email');
+                hasError = true;
+            } else if (password.length < 8) {
+                showError('Password must be at least 8 characters long', 'signup-password');
+                hasError = true;
+            } else if (password !== confirm) {
+                showError('Passwords do not match', 'signup-confirm');
+                hasError = true;
+            }
+
+            if (!hasError) {
+                // Save user session to bypass the auth guard
+                const user = { name: name, email: email, role: 'user' };
+                localStorage.setItem('sf_user', JSON.stringify(user));
+
+                // Simulate successful signup UI
+                const btn = signupForm.querySelector('.auth-btn');
+                btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Creating Account...';
+                btn.style.opacity = '0.8';
+                btn.style.pointerEvents = 'none';
+
+                setTimeout(() => {
+                    window.location.href = '../../pages/home/home.html';
+                }, 2000);
+            }
+        });
+
+        function showError(msg, inputId) {
+            signupError.textContent = msg;
+            signupError.style.display = 'block';
+            const input = document.getElementById(inputId);
+            if (input) {
+                input.style.borderColor = '#ff0055';
+                input.animate([
+                    { transform: 'translateX(0)' },
+                    { transform: 'translateX(-5px)' },
+                    { transform: 'translateX(5px)' },
+                    { transform: 'translateX(-5px)' },
+                    { transform: 'translateX(5px)' },
+                    { transform: 'translateX(0)' }
+                ], { duration: 400, iterations: 1 });
+            }
+        }
+
+        // Password Show/Hide Toggle
+        document.querySelectorAll('.fa-eye').forEach(icon => {
+            icon.addEventListener('click', function() {
+                const input = this.parentElement.querySelector('input');
+                if (input.type === 'password') {
+                    input.type = 'text';
+                    this.classList.remove('fa-eye');
+                    this.classList.add('fa-eye-slash');
+                } else {
+                    input.type = 'password';
+                    this.classList.remove('fa-eye-slash');
+                    this.classList.add('fa-eye');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

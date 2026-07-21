@@ -1,0 +1,127 @@
+{
+  "live_tv": [
+    {
+      "id": "tv1",
+      "name": "SF News HD",
+      "category": "News",
+      "language": "English",
+      "country": "USA",
+      "flag": "https://flagcdn.com/w40/us.png",
+      "logo": "https://placehold.co/120x60/e50914/ffffff?text=SF+News",
+      "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "is_live": true,
+      "viewers": 45230,
+      "current_show": "Morning Briefing",
+      "schedule": [
+        { "time": "06:00", "show": "Morning Briefing" },
+        { "time": "09:00", "show": "World Today" },
+        { "time": "12:00", "show": "Midday Report" },
+        { "time": "18:00", "show": "Evening News" }
+      ]
+    },
+    {
+      "id": "tv2",
+      "name": "SF Sports Live",
+      "category": "Sports",
+      "language": "English",
+      "country": "USA",
+      "flag": "https://flagcdn.com/w40/us.png",
+      "logo": "https://placehold.co/120x60/0078f2/ffffff?text=SF+Sports",
+      "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "is_live": true,
+      "viewers": 125890,
+      "current_show": "Live Cricket Coverage",
+      "schedule": [
+        { "time": "08:00", "show": "Morning Sports" },
+        { "time": "14:00", "show": "Live Cricket" },
+        { "time": "20:00", "show": "Sports Night" }
+      ]
+    },
+    {
+      "id": "tv3",
+      "name": "SF Entertainment",
+      "category": "Entertainment",
+      "language": "English",
+      "country": "USA",
+      "flag": "https://flagcdn.com/w40/us.png",
+      "logo": "https://placehold.co/120x60/f5c518/000000?text=SF+Ent",
+      "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "is_live": true,
+      "viewers": 78450,
+      "current_show": "Reality Bites",
+      "schedule": []
+    },
+    {
+      "id": "tv4",
+      "name": "SF Kids Zone",
+      "category": "Kids",
+      "language": "English",
+      "country": "USA",
+      "flag": "https://flagcdn.com/w40/us.png",
+      "logo": "https://placehold.co/120x60/22c55e/ffffff?text=SF+Kids",
+      "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "is_live": true,
+      "viewers": 23450,
+      "current_show": "Cartoon Fiesta",
+      "schedule": []
+    },
+    {
+      "id": "tv5",
+      "name": "SF Hindi",
+      "category": "General",
+      "language": "Hindi",
+      "country": "India",
+      "flag": "https://flagcdn.com/w40/in.png",
+      "logo": "https://placehold.co/120x60/ff6b35/ffffff?text=SF+Hindi",
+      "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "is_live": true,
+      "viewers": 340000,
+      "current_show": "Aaj Ka Aaj",
+      "schedule": []
+    }
+  ],
+  "sports": [
+    {
+      "id": "sp1",
+      "sport": "Cricket",
+      "title": "IND vs AUS - 3rd ODI",
+      "venue": "Wankhede Stadium, Mumbai",
+      "date": "2026-07-20",
+      "time": "14:30",
+      "status": "LIVE",
+      "team1": { "name": "India", "flag": "https://flagcdn.com/w40/in.png", "score": "187/4 (35.2 ov)" },
+      "team2": { "name": "Australia", "flag": "https://flagcdn.com/w40/au.png", "score": "Yet to bat" },
+      "poster": "https://picsum.photos/seed/cricket_match/400/225",
+      "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "commentary": "Kohli hits a magnificent cover drive for four!"
+    },
+    {
+      "id": "sp2",
+      "sport": "Football",
+      "title": "Manchester City vs Arsenal - Premier League",
+      "venue": "Etihad Stadium, Manchester",
+      "date": "2026-07-20",
+      "time": "20:00",
+      "status": "UPCOMING",
+      "team1": { "name": "Man City", "flag": "https://placehold.co/40x25/6ab4f5/ffffff?text=MCI", "score": "-" },
+      "team2": { "name": "Arsenal", "flag": "https://placehold.co/40x25/e50914/ffffff?text=ARS", "score": "-" },
+      "poster": "https://picsum.photos/seed/football_match/400/225",
+      "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "commentary": ""
+    },
+    {
+      "id": "sp3",
+      "sport": "Tennis",
+      "title": "Wimbledon Quarterfinals",
+      "venue": "All England Club, London",
+      "date": "2026-07-19",
+      "time": "16:00",
+      "status": "LIVE",
+      "team1": { "name": "Djokovic", "flag": "https://flagcdn.com/w40/rs.png", "score": "6-4, 3-2" },
+      "team2": { "name": "Alcaraz", "flag": "https://flagcdn.com/w40/es.png", "score": "4-6, 2-3" },
+      "poster": "https://picsum.photos/seed/tennis_match/400/225",
+      "stream_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "commentary": "Djokovic holds serve in the third game of the second set."
+    }
+  ]
+}

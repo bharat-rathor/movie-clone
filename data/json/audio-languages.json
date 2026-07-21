@@ -1,0 +1,77 @@
+[
+  {
+    "id": "lang_001",
+    "name": "Hindi",
+    "code": "hi"
+  },
+  {
+    "id": "lang_002",
+    "name": "Gujarati",
+    "code": "gu"
+  },
+  {
+    "id": "lang_003",
+    "name": "Tamil",
+    "code": "ta"
+  },
+  {
+    "id": "lang_004",
+    "name": "Telugu",
+    "code": "te"
+  },
+  {
+    "id": "lang_005",
+    "name": "Kannada",
+    "code": "ka"
+  },
+  {
+    "id": "lang_006",
+    "name": "Malayalam",
+    "code": "ma"
+  },
+  {
+    "id": "lang_007",
+    "name": "Marathi",
+    "code": "ma"
+  },
+  {
+    "id": "lang_008",
+    "name": "Punjabi",
+    "code": "pu"
+  },
+  {
+    "id": "lang_009",
+    "name": "Bengali",
+    "code": "be"
+  },
+  {
+    "id": "lang_010",
+    "name": "Odia",
+    "code": "od"
+  },
+  {
+    "id": "lang_011",
+    "name": "Assamese",
+    "code": "as"
+  },
+  {
+    "id": "lang_012",
+    "name": "Urdu",
+    "code": "ur"
+  },
+  {
+    "id": "lang_013",
+    "name": "Bhojpuri",
+    "code": "bh"
+  },
+  {
+    "id": "lang_014",
+    "name": "English",
+    "code": "en"
+  },
+  {
+    "id": "lang_015",
+    "name": "Konkani",
+    "code": "ko"
+  }
+]

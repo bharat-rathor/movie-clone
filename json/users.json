@@ -1,0 +1,26 @@
+[
+  {
+    "id": "usr-1",
+    "email": "user@movieverse.com",
+    "password": "password123",
+    "name": "John Doe",
+    "role": "user",
+    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150"
+  },
+  {
+    "id": "usr-2",
+    "email": "premium@movieverse.com",
+    "password": "password123",
+    "name": "Jane Star",
+    "role": "premium",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150"
+  },
+  {
+    "id": "usr-3",
+    "email": "admin@movieverse.com",
+    "password": "admin123",
+    "name": "Alex Admin",
+    "role": "admin",
+    "avatar": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?auto=format&fit=crop&q=80&w=150"
+  }
+]

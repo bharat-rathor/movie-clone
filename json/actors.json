@@ -1,0 +1,119 @@
+[
+  {
+    "id": "act-1",
+    "name": "Leonardo DiCaprio",
+    "bio": "Leonardo Wilhelm DiCaprio is an American actor and film producer. Known for his work in biographical and period films, he is the recipient of numerous accolades, including an Academy Award, a British Academy Film Award, and three Golden Globe Awards. He is famous for starring in Inception, Titanic, The Revenant, and The Wolf of Wall Street.",
+    "photoUrl": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&q=80&w=300",
+    "dob": "1974-11-11",
+    "placeOfBirth": "Los Angeles, California, USA",
+    "filmographyIds": ["m-1", "m-16", "m-17", "m-18"]
+  },
+  {
+    "id": "act-2",
+    "name": "Cillian Murphy",
+    "bio": "Cillian Murphy is an Irish actor. He is the recipient of numerous accolades, including an Academy Award for Oppenheimer, and is known for playing Tommy Shelby in the hit drama series Peaky Blinders.",
+    "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300",
+    "dob": "1976-05-25",
+    "placeOfBirth": "Douglas, Cork, Ireland",
+    "filmographyIds": ["m-1", "m-2", "m-11", "tv-7"]
+  },
+  {
+    "id": "act-3",
+    "name": "Scarlett Johansson",
+    "bio": "Scarlett Ingrid Johansson is an American actress. The world's highest-paid actress in 2018 and 2019, she has featured multiple times on the Forbes Celebrity 100 list.",
+    "photoUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=300",
+    "dob": "1984-11-22",
+    "placeOfBirth": "Manhattan, New York City, New York, USA",
+    "filmographyIds": ["m-3", "m-7", "m-10"]
+  },
+  {
+    "id": "act-4",
+    "name": "Robert Downey Jr.",
+    "bio": "Robert John Downey Jr. is an American actor and producer. He is widely recognized for playing Tony Stark / Iron Man in the Marvel Cinematic Universe franchise.",
+    "photoUrl": "https://images.unsplash.com/photo-1628157582853-a796fa650a6a?auto=format&fit=crop&q=80&w=300",
+    "dob": "1965-04-04",
+    "placeOfBirth": "Manhattan, New York City, New York, USA",
+    "filmographyIds": ["m-3", "m-4"]
+  },
+  {
+    "id": "act-5",
+    "name": "Matthew McConaughey",
+    "bio": "Matthew David McConaughey is an American actor. He won the Academy Award for Best Actor for his role in Dallas Buyers Club (2013), and starred in Christopher Nolan's Interstellar.",
+    "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=300",
+    "dob": "1969-11-04",
+    "placeOfBirth": "Uvalde, Texas, USA",
+    "filmographyIds": ["m-5", "m-13", "m-14"]
+  },
+  {
+    "id": "act-6",
+    "name": "Timothée Chalamet",
+    "bio": "Timothée Hal Chalamet is an American and French actor. He has starred in major blockbusters including Dune and Dune: Part Two as Paul Atreides.",
+    "photoUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=300",
+    "dob": "1995-12-27",
+    "placeOfBirth": "Manhattan, New York City, New York, USA",
+    "filmographyIds": ["m-6", "m-15"]
+  },
+  {
+    "id": "act-7",
+    "name": "Zendaya",
+    "bio": "Zendaya Maree Stoermer Coleman is an American actress and singer. She is the recipient of various accolades, including two Primetime Emmy Awards.",
+    "photoUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=300",
+    "dob": "1996-09-01",
+    "placeOfBirth": "Oakland, California, USA",
+    "filmographyIds": ["m-6", "m-12", "m-15"]
+  },
+  {
+    "id": "act-8",
+    "name": "Austin Butler",
+    "bio": "Austin Richard Butler is an American actor. He is best known for portraying Elvis Presley in the musical biographical film Elvis, and Feyd-Rautha Harkonnen in Dune: Part Two.",
+    "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=300",
+    "dob": "1991-08-17",
+    "placeOfBirth": "Anaheim, California, USA",
+    "filmographyIds": ["m-6"]
+  },
+  {
+    "id": "act-9",
+    "name": "Florence Pugh",
+    "bio": "Florence Pugh is an English actress. Known for her roles in Midsommar, Little Women, Black Widow, and Oppenheimer.",
+    "photoUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=300",
+    "dob": "1996-01-03",
+    "placeOfBirth": "Oxford, England",
+    "filmographyIds": ["m-6", "m-2"]
+  },
+  {
+    "id": "act-10",
+    "name": "Joseph Gordon-Levitt",
+    "bio": "Joseph Leonard Gordon-Levitt is an American actor. He has received various accolades, including nominations for the Golden Globe Award.",
+    "photoUrl": "https://images.unsplash.com/photo-1628157582853-a796fa650a6a?auto=format&fit=crop&q=80&w=300",
+    "dob": "1981-02-17",
+    "placeOfBirth": "Los Angeles, California, USA",
+    "filmographyIds": ["m-1"]
+  },
+  {
+    "id": "act-11",
+    "name": "Elliot Page",
+    "bio": "Elliot Page is a Canadian actor. He first came to prominence for his role in the film Hard Candy, for which he won an Austin Film Critics Association Award.",
+    "photoUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=300",
+    "dob": "1987-02-21",
+    "placeOfBirth": "Halifax, Nova Scotia, Canada",
+    "filmographyIds": ["m-1"]
+  },
+  {
+    "id": "act-12",
+    "name": "Tom Hardy",
+    "bio": "Edward Thomas Hardy is an English actor. After studying acting at the Drama Centre London, he made his film debut in Ridley Scott's Black Hawk Down.",
+    "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=300",
+    "dob": "1977-09-15",
+    "placeOfBirth": "Hammersmith, London, England",
+    "filmographyIds": ["m-1", "m-8", "m-9", "m-11", "m-17", "tv-3"]
+  },
+  {
+    "id": "act-13",
+    "name": "Ken Watanabe",
+    "bio": "Ken Watanabe is a Japanese actor. To English-speaking audiences, he is known for playing tragic hero characters, such as General Tadamichi Kuribayashi in Letters from Iwo Jima.",
+    "photoUrl": "https://images.unsplash.com/photo-1628157582853-a796fa650a6a?auto=format&fit=crop&q=80&w=300",
+    "dob": "1959-10-21",
+    "placeOfBirth": "Koide, Niigata, Japan",
+    "filmographyIds": ["m-1"]
+  }
+]

@@ -1,0 +1,204 @@
+[
+  {
+    "id": "tv-1",
+    "title": "Breaking Bad",
+    "releaseDate": "2008-01-20",
+    "releaseYear": 2008,
+    "genreIds": ["drama", "crime", "thriller"],
+    "plot": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student in order to secure his family's future.",
+    "posterUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&q=80&w=400&h=600",
+    "backdropUrl": "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?auto=format&fit=crop&q=80&w=1200&h=600",
+    "runtime": 49,
+    "language": "English",
+    "castIds": ["act-2"],
+    "ottIds": ["ott-netflix"],
+    "trailerUrl": "https://www.youtube.com/embed/HhesaQXLuRY",
+    "criticScore": 9.6,
+    "audienceScore": 9.7,
+    "isTrending": true,
+    "isPopular": true,
+    "isMostWatched": true,
+    "isUpcoming": false,
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "episodes": [
+          { "episodeNumber": 1, "title": "Pilot", "runtime": 58 },
+          { "episodeNumber": 2, "title": "Cat's in the Bag...", "runtime": 48 },
+          { "episodeNumber": 3, "title": "...And the Bag's in the River", "runtime": 48 }
+        ]
+      },
+      {
+        "seasonNumber": 2,
+        "episodes": [
+          { "episodeNumber": 1, "title": "Seven Thirty-Seven", "runtime": 47 },
+          { "episodeNumber": 2, "title": "Grilled", "runtime": 48 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tv-2",
+    "title": "Stranger Things",
+    "releaseDate": "2016-07-15",
+    "releaseYear": 2016,
+    "genreIds": ["sci-fi", "drama", "fantasy"],
+    "plot": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces and one strange little girl.",
+    "posterUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&q=80&w=400&h=600",
+    "backdropUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&q=80&w=1200&h=600",
+    "runtime": 51,
+    "language": "English",
+    "castIds": ["act-6"],
+    "ottIds": ["ott-netflix"],
+    "trailerUrl": "https://www.youtube.com/embed/b9EkMc79ZSU",
+    "criticScore": 9.0,
+    "audienceScore": 9.1,
+    "isTrending": true,
+    "isPopular": true,
+    "isMostWatched": false,
+    "isUpcoming": false,
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "episodes": [
+          { "episodeNumber": 1, "title": "Chapter One: The Vanishing of Will Byers", "runtime": 48 },
+          { "episodeNumber": 2, "title": "Chapter Two: The Weirdo on Maple Street", "runtime": 55 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tv-3",
+    "title": "The Boys",
+    "releaseDate": "2019-07-26",
+    "releaseYear": 2019,
+    "genreIds": ["action", "drama", "sci-fi"],
+    "plot": "A group of vigilantes set out to take down corrupt superheroes who abuse their superpowers.",
+    "posterUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&q=80&w=400&h=600",
+    "backdropUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&q=80&w=1200&h=600",
+    "runtime": 60,
+    "language": "English",
+    "castIds": ["act-12"],
+    "ottIds": ["ott-prime"],
+    "trailerUrl": "https://www.youtube.com/embed/M1bhOaLvCqY",
+    "criticScore": 8.2,
+    "audienceScore": 8.9,
+    "isTrending": true,
+    "isPopular": true,
+    "isMostWatched": false,
+    "isUpcoming": false,
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "episodes": [
+          { "episodeNumber": 1, "title": "The Name of the Game", "runtime": 60 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tv-4",
+    "title": "Better Call Saul",
+    "releaseDate": "2015-02-08",
+    "releaseYear": 2015,
+    "genreIds": ["drama", "crime"],
+    "plot": "The trials and tribulations of criminal lawyer Jimmy McGill in the years leading up to his fateful run-in with Walter White and Jesse Pinkman.",
+    "posterUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&q=80&w=400&h=600",
+    "backdropUrl": "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?auto=format&fit=crop&q=80&w=1200&h=600",
+    "runtime": 46,
+    "language": "English",
+    "castIds": ["act-2"],
+    "ottIds": ["ott-netflix"],
+    "trailerUrl": "https://www.youtube.com/embed/HN4oydykJFc",
+    "criticScore": 8.9,
+    "audienceScore": 9.6,
+    "isTrending": false,
+    "isPopular": true,
+    "isMostWatched": false,
+    "isUpcoming": false
+  },
+  {
+    "id": "tv-5",
+    "title": "Narcos",
+    "releaseDate": "2015-08-28",
+    "releaseYear": 2015,
+    "genreIds": ["drama", "crime", "biography"],
+    "plot": "A chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years.",
+    "posterUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&q=80&w=400&h=600",
+    "backdropUrl": "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?auto=format&fit=crop&q=80&w=1200&h=600",
+    "runtime": 49,
+    "language": "English",
+    "castIds": ["act-2"],
+    "ottIds": ["ott-netflix"],
+    "trailerUrl": "https://www.youtube.com/embed/xl8zdCY-abw",
+    "criticScore": 8.8,
+    "audienceScore": 9.5,
+    "isTrending": false,
+    "isPopular": true,
+    "isMostWatched": false,
+    "isUpcoming": false
+  },
+  {
+    "id": "tv-6",
+    "title": "Ozark",
+    "releaseDate": "2017-07-21",
+    "releaseYear": 2017,
+    "genreIds": ["drama", "crime", "thriller"],
+    "plot": "A financial advisor drags his family from Chicago to the Missouri Ozarks, where he must launder money to appease a drug boss.",
+    "posterUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&q=80&w=400&h=600",
+    "backdropUrl": "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?auto=format&fit=crop&q=80&w=1200&h=600",
+    "runtime": 60,
+    "language": "English",
+    "castIds": ["act-2"],
+    "ottIds": ["ott-netflix"],
+    "trailerUrl": "https://www.youtube.com/embed/5hAXVqfZ1Hs",
+    "criticScore": 8.5,
+    "audienceScore": 9.0,
+    "isTrending": false,
+    "isPopular": true,
+    "isMostWatched": false,
+    "isUpcoming": false
+  },
+  {
+    "id": "tv-7",
+    "title": "Peaky Blinders",
+    "releaseDate": "2013-09-12",
+    "releaseYear": 2013,
+    "genreIds": ["drama", "crime"],
+    "plot": "A gangster family epic set in 1900s England, centering on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby.",
+    "posterUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&q=80&w=400&h=600",
+    "backdropUrl": "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?auto=format&fit=crop&q=80&w=1200&h=600",
+    "runtime": 60,
+    "language": "English",
+    "castIds": ["act-12"],
+    "ottIds": ["ott-netflix"],
+    "trailerUrl": "https://www.youtube.com/embed/oVzVdvGIC7U",
+    "criticScore": 8.8,
+    "audienceScore": 9.3,
+    "isTrending": false,
+    "isPopular": true,
+    "isMostWatched": false,
+    "isUpcoming": false
+  },
+  {
+    "id": "tv-8",
+    "title": "Money Heist",
+    "releaseDate": "2017-05-02",
+    "releaseYear": 2017,
+    "genreIds": ["action", "crime", "mystery"],
+    "plot": "An unusual group of robbers attempt to carry out the most perfect heist in Spanish history - stealing 2.4 billion euros from the Royal Mint of Spain.",
+    "posterUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&q=80&w=400&h=600",
+    "backdropUrl": "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?auto=format&fit=crop&q=80&w=1200&h=600",
+    "runtime": 70,
+    "language": "Spanish",
+    "castIds": ["act-2"],
+    "ottIds": ["ott-netflix"],
+    "trailerUrl": "https://www.youtube.com/embed/_InqQJRqGW4",
+    "criticScore": 8.5,
+    "audienceScore": 9.4,
+    "isTrending": true,
+    "isPopular": true,
+    "isMostWatched": false,
+    "isUpcoming": false
+  }
+]

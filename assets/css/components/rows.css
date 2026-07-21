@@ -1,0 +1,222 @@
+/* ===================================================
+   StreamFlix Content Rows CSS
+   =================================================== */
+
+/* ─── Section Wrapper ───────────────────────────── */
+.sf-section {
+    padding: var(--space-8) 0;
+}
+
+.sf-section + .sf-section {
+    padding-top: 0;
+}
+
+/* ─── Section Header ────────────────────────────── */
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-4);
+    padding: 0 var(--space-8);
+}
+
+@media (max-width: 767px) {
+    .section-header { padding: 0 var(--space-4); }
+}
+
+.section-title {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    font-family: var(--font-family-heading);
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin: 0;
+}
+
+.section-title .title-icon {
+    color: var(--color-primary);
+    font-size: var(--font-size-lg);
+}
+
+.section-title .live-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    animation: live-pulse 1s infinite;
+    flex-shrink: 0;
+}
+
+.section-view-all {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    transition: color var(--transition-fast);
+    white-space: nowrap;
+}
+
+.section-view-all:hover {
+    color: var(--color-primary);
+}
+
+/* ─── Horizontal Scroll Row ─────────────────────── */
+.sf-scroll-row {
+    display: flex;
+    gap: var(--space-4);
+    padding: var(--space-3) var(--space-8) var(--space-4);
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    position: relative;
+}
+
+.sf-scroll-row::-webkit-scrollbar {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .sf-scroll-row { padding: var(--space-2) var(--space-4) var(--space-4); gap: var(--space-3); }
+}
+
+/* ─── Row Navigation Arrows ─────────────────────── */
+.scroll-row-wrapper {
+    position: relative;
+}
+
+.scroll-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 20;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(10,10,15,0.85);
+    border: 1px solid var(--color-border);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    transition: all var(--transition-fast);
+    backdrop-filter: blur(8px);
+}
+
+.scroll-row-wrapper:hover .scroll-arrow {
+    opacity: 1;
+}
+
+.scroll-arrow:hover {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.scroll-arrow.left { left: var(--space-2); }
+.scroll-arrow.right { right: var(--space-2); }
+
+/* ─── Genre Pill Grid ───────────────────────────── */
+.genre-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: var(--space-4);
+    padding: 0 var(--space-8);
+}
+
+.genre-pill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    padding: var(--space-5) var(--space-3);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--color-text-secondary);
+    transition: all var(--transition-normal);
+    text-align: center;
+}
+
+.genre-pill:hover {
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.4);
+}
+
+.genre-pill .genre-icon {
+    font-size: 1.5rem;
+}
+
+.genre-pill .genre-name {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+}
+
+.genre-pill .genre-count {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+}
+
+/* ─── Sports Match Card ─────────────────────────── */
+.match-card {
+    min-width: 320px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.match-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient-primary);
+}
+
+.match-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.5);
+    border-color: var(--color-primary);
+}
+
+.match-teams {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+}
+
+.match-team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    flex: 1;
+}
+
+.match-team img {
+    width: 40px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.match-vs {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--color-text-muted);
+}

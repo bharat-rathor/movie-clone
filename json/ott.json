@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ott-netflix",
+    "name": "Netflix",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
+    "bgColor": "#E50914"
+  },
+  {
+    "id": "ott-prime",
+    "name": "Prime Video",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg",
+    "bgColor": "#00A8E1"
+  },
+  {
+    "id": "ott-disney",
+    "name": "Disney+",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg",
+    "bgColor": "#113CC7"
+  },
+  {
+    "id": "ott-apple",
+    "name": "Apple TV+",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Apple_TV_Plus_Logo.svg",
+    "bgColor": "#000000"
+  },
+  {
+    "id": "ott-hbo",
+    "name": "Max",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Max_logo.svg",
+    "bgColor": "#002be7"
+  }
+]

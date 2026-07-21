@@ -1,0 +1,378 @@
+/* ============================================================
+   MovieVerse — Movie Card Component CSS
+============================================================ */
+
+/* ── Movie Card ──────────────────────────────────────────── */
+.movie-card {
+  position: relative;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform var(--t-slow), box-shadow var(--t-slow), border-color var(--t-base);
+  background: var(--clr-card);
+  border: 1px solid rgba(255,255,255,0.06);
+  will-change: transform;
+}
+
+.movie-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 60px rgba(0,0,0,.6), 0 0 30px rgba(59,130,246,.15);
+  border-color: rgba(59,130,246,0.25);
+  z-index: 10;
+}
+
+/* Poster */
+.card-poster {
+  position: relative;
+  aspect-ratio: 2/3;
+  overflow: hidden;
+}
+
+.card-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--t-slow);
+}
+
+.movie-card:hover .card-poster img {
+  transform: scale(1.08);
+}
+
+/* Gradient overlay */
+.card-gradient {
+  position: absolute;
+  inset: 0;
+  background: var(--grad-card-top);
+  opacity: 0;
+  transition: opacity var(--t-base);
+}
+.movie-card:hover .card-gradient { opacity: 1; }
+
+/* Rating badge on card */
+.card-rating {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: var(--r-full);
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(8px);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--clr-gold);
+  border: 1px solid rgba(255,255,255,0.1);
+  z-index: 2;
+}
+
+/* Watchlist button */
+.card-watchlist-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--r-full);
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #fff;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: all var(--t-base);
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.movie-card:hover .card-watchlist-btn {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.movie-card:hover .card-watchlist-btn:hover { background: var(--clr-primary); }
+.card-watchlist-btn.in-list { background: var(--clr-primary); opacity:1; transform:scale(1); }
+
+.card-watchlist-btn:hover { background: var(--clr-primary); }
+
+/* Hover action row */
+.card-actions {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  transform: translateY(100%);
+  transition: transform var(--t-slow);
+  z-index: 3;
+}
+
+.movie-card:hover .card-actions { transform: translateY(0); }
+
+.card-play-btn {
+  flex: 1;
+  height: 36px;
+  border-radius: var(--r-full);
+  background: var(--grad-primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: opacity var(--t-fast), transform var(--t-fast);
+  text-decoration: none;
+}
+.card-play-btn:hover { opacity: .85; transform: scale(1.04); }
+
+.card-info-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-full);
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: background var(--t-fast);
+}
+.card-info-btn:hover { background: rgba(255,255,255,0.25); }
+
+/* Card Meta (below poster) */
+.card-meta {
+  padding: 10px 12px 12px;
+}
+
+.card-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--clr-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 4px;
+}
+
+.card-sub {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--clr-text-2);
+}
+
+.card-sub .dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--clr-text-3);
+}
+
+/* ── Genre Tag ───────────────────────────────────────────── */
+.genre-tag {
+  padding: 2px 8px;
+  border-radius: var(--r-full);
+  background: rgba(255,255,255,0.08);
+  border: 1px solid var(--glass-border);
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--clr-text-2);
+  white-space: nowrap;
+}
+
+/* ── Top 10 Card ─────────────────────────────────────────── */
+.top10-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  cursor: pointer;
+}
+
+.top10-number {
+  font-family: var(--font-display);
+  font-size: clamp(80px, 12vw, 140px);
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255,255,255,0.15);
+  line-height: 1;
+  margin-right: -16px;
+  z-index: 1;
+  user-select: none;
+  transition: -webkit-text-stroke-color var(--t-base);
+}
+
+.top10-card:hover .top10-number {
+  -webkit-text-stroke-color: var(--clr-primary);
+}
+
+.top10-card .card-poster {
+  width: 110px;
+  flex-shrink: 0;
+  aspect-ratio: 2/3;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  z-index: 2;
+  box-shadow: var(--shadow-md);
+  transition: transform var(--t-slow);
+}
+
+.top10-card:hover .card-poster { transform: translateY(-8px); }
+
+/* ── TV Show Card (landscape) ────────────────────────────── */
+.tv-card {
+  position: relative;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform var(--t-slow), box-shadow var(--t-slow);
+  background: var(--clr-card);
+}
+
+.tv-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.tv-card-poster {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+
+.tv-card-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--t-slow);
+}
+.tv-card:hover .tv-card-poster img { transform: scale(1.06); }
+
+.tv-card-gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80%;
+  background: linear-gradient(to top, rgba(6,7,15,0.95) 0%, transparent 100%);
+}
+
+.tv-card-meta {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px;
+}
+
+.tv-card-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--clr-text);
+  margin-bottom: 4px;
+}
+
+.tv-card-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--clr-text-2);
+}
+
+/* ── Actor Card ──────────────────────────────────────────── */
+.actor-card {
+  text-align: center;
+  cursor: pointer;
+  transition: transform var(--t-slow);
+}
+
+.actor-card:hover { transform: translateY(-6px); }
+
+.actor-photo-wrap {
+  width: 110px;
+  height: 110px;
+  border-radius: var(--r-full);
+  overflow: hidden;
+  margin: 0 auto 10px;
+  border: 2px solid transparent;
+  background: linear-gradient(var(--clr-card),var(--clr-card)) padding-box,
+              var(--grad-primary) border-box;
+  transition: box-shadow var(--t-base), transform var(--t-base);
+}
+
+.actor-card:hover .actor-photo-wrap {
+  box-shadow: 0 0 0 4px rgba(59,130,246,0.2);
+  transform: scale(1.06);
+}
+
+.actor-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.actor-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--clr-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.actor-role {
+  font-size: 11px;
+  color: var(--clr-text-2);
+  margin-top: 2px;
+}
+
+/* ── Movie Cards Grid ────────────────────────────────────── */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--sp-md);
+}
+
+@media (min-width: 1400px) { .cards-grid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); } }
+@media (max-width: 480px)  { .cards-grid { grid-template-columns: repeat(2, 1fr); gap: var(--sp-sm); } }
+
+/* ── Swiper Overrides ────────────────────────────────────── */
+.swiper-slide { height: auto; }
+
+.mv-swiper .swiper-button-next,
+.mv-swiper .swiper-button-prev {
+  width: 44px !important;
+  height: 44px !important;
+  background: rgba(17,18,36,0.9);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--r-full);
+  color: var(--clr-text) !important;
+  backdrop-filter: blur(8px);
+  transition: all var(--t-base);
+}
+
+.mv-swiper .swiper-button-next:hover,
+.mv-swiper .swiper-button-prev:hover {
+  background: var(--clr-primary);
+  border-color: var(--clr-primary);
+}
+
+.mv-swiper .swiper-button-next::after,
+.mv-swiper .swiper-button-prev::after { font-size: 14px !important; font-weight: 900 !important; }
+
+.mv-swiper .swiper-pagination-bullet {
+  background: var(--clr-text-3);
+  opacity: 1;
+}
+.mv-swiper .swiper-pagination-bullet-active { background: var(--clr-primary); }

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "awd_001",
+    "name": "National Film Award",
+    "category": "Best Film"
+  },
+  {
+    "id": "awd_002",
+    "name": "Filmfare Award",
+    "category": "Best Film"
+  },
+  {
+    "id": "awd_003",
+    "name": "IIFA",
+    "category": "Best Actor"
+  },
+  {
+    "id": "awd_004",
+    "name": "Zee Cine Award",
+    "category": "Best Director"
+  },
+  {
+    "id": "awd_005",
+    "name": "SIIMA",
+    "category": "Best Film"
+  },
+  {
+    "id": "awd_006",
+    "name": "Nandi Award",
+    "category": "Best Music"
+  },
+  {
+    "id": "awd_007",
+    "name": "State Film Award",
+    "category": "Best Film"
+  },
+  {
+    "id": "awd_008",
+    "name": "Screen Award",
+    "category": "Best Music"
+  }
+]

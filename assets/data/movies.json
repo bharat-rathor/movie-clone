@@ -1,0 +1,222 @@
+﻿{
+    "trending":  [
+                     {
+                         "release_date":  "2010-07-16",
+                         "id":  "m-1",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.1,
+                         "overview":  "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Inception"
+                     },
+                     {
+                         "release_date":  "2023-07-21",
+                         "id":  "m-2",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.1,
+                         "overview":  "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb during World War II.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Oppenheimer"
+                     },
+                     {
+                         "release_date":  "2014-11-07",
+                         "id":  "m-5",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.2,
+                         "overview":  "When Earth becomes uninhabitable, a team of explorers travels through a wormhole in space in an attempt to ensure humanity\u0027s survival.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Interstellar"
+                     },
+                     {
+                         "release_date":  "2024-03-01",
+                         "id":  "m-6",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  8.9,
+                         "overview":  "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1547483238-f400e65ccd56?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Dune: Part Two"
+                     },
+                     {
+                         "release_date":  "2024-03-29",
+                         "id":  "m-8",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  8.5,
+                         "overview":  "Two ancient titans, Godzilla and Kong, clash in an epic battle as humans unravel their intertwined origins and connection to the mysteries of Skull Island.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Godzilla x Kong"
+                     },
+                     {
+                         "release_date":  "2022-03-04",
+                         "id":  "m-9",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  8.7,
+                         "overview":  "Batman ventures into Gotham City\u0027s underworld when a sadistic killer leaves behind a trail of cryptic clues.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "The Batman"
+                     },
+                     {
+                         "release_date":  "2024-07-26",
+                         "id":  "m-10",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.4,
+                         "overview":  "Wolverine is recovering from his injuries when he crosses paths with the loudmouth, Deadpool. They team up to defeat a common enemy.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Deadpool \u0026 Wolverine"
+                     }
+                 ],
+    "topRated":  [
+                     {
+                         "release_date":  "2008-07-18",
+                         "id":  "m-11",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.4,
+                         "overview":  "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "The Dark Knight"
+                     },
+                     {
+                         "release_date":  "2024-07-26",
+                         "id":  "m-10",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.4,
+                         "overview":  "Wolverine is recovering from his injuries when he crosses paths with the loudmouth, Deadpool. They team up to defeat a common enemy.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Deadpool \u0026 Wolverine"
+                     },
+                     {
+                         "release_date":  "2014-11-07",
+                         "id":  "m-5",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.2,
+                         "overview":  "When Earth becomes uninhabitable, a team of explorers travels through a wormhole in space in an attempt to ensure humanity\u0027s survival.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Interstellar"
+                     },
+                     {
+                         "release_date":  "2010-07-16",
+                         "id":  "m-1",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.1,
+                         "overview":  "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Inception"
+                     },
+                     {
+                         "release_date":  "2023-07-21",
+                         "id":  "m-2",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.1,
+                         "overview":  "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb during World War II.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Oppenheimer"
+                     },
+                     {
+                         "release_date":  "2008-05-02",
+                         "id":  "m-4",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.1,
+                         "overview":  "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Iron Man"
+                     },
+                     {
+                         "release_date":  "2021-10-22",
+                         "id":  "m-15",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.0,
+                         "overview":  "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Dune"
+                     },
+                     {
+                         "release_date":  "1997-12-19",
+                         "id":  "m-16",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.0,
+                         "overview":  "A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Titanic"
+                     },
+                     {
+                         "release_date":  "2013-12-25",
+                         "id":  "m-18",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.0,
+                         "overview":  "Based on the true story of Jordan Belfort, from his rise to a wealthy stock-broker living the high life to his fall involving crime, corruption and the federal government.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "The Wolf of Wall Street"
+                     },
+                     {
+                         "release_date":  "2019-04-26",
+                         "id":  "m-3",
+                         "poster_path":  null,
+                         "backdrop_path":  null,
+                         "vote_average":  9.0,
+                         "overview":  "After the devastating events of Avengers: Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos\u0027 actions and restore balance to the universe.",
+                         "media_type":  "movie",
+                         "backdropUrl":  "https://images.unsplash.com/photo-1635805737707-575885ab0820?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                         "posterUrl":  "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                         "title":  "Avengers: Endgame"
+                     }
+                 ],
+    "upcoming":  {
+                     "release_date":  "2025-12-19",
+                     "id":  "m-7",
+                     "poster_path":  null,
+                     "backdrop_path":  null,
+                     "vote_average":  0.0,
+                     "overview":  "The upcoming science fiction film directed by James Cameron. It is the third film in Cameron\u0027s Avatar franchise, following Avatar: The Way of Water.",
+                     "media_type":  "movie",
+                     "backdropUrl":  "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format\u0026fit=crop\u0026q=80\u0026w=1200\u0026h=600",
+                     "posterUrl":  "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format\u0026fit=crop\u0026q=80\u0026w=400\u0026h=600",
+                     "title":  "Avatar: Fire and Ash"
+                 }
+}

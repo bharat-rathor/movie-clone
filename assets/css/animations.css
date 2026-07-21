@@ -1,0 +1,74 @@
+/* Animations */
+
+@keyframes shimmer {
+    0% { background-position: -1000px 0; }
+    100% { background-position: 1000px 0; }
+}
+
+.skeleton {
+    background: #2a2a2a;
+    background-image: linear-gradient(90deg, #2a2a2a 0px, #3a3a3a 40px, #2a2a2a 80px);
+    background-size: 1000px;
+    animation: shimmer 2s infinite linear;
+    border-radius: var(--radius-sm);
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loader-spinner {
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    border-top: 3px solid var(--accent-primary);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slide-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-in-right {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
+
+@keyframes slide-in-left {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+}
+
+@keyframes scale-up {
+    from { transform: scale(0.95); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes ripple {
+    0% { transform: scale(0); opacity: 1; }
+    100% { transform: scale(4); opacity: 0; }
+}
+
+.animate-fade-in { animation: fade-in var(--transition-normal) forwards; }
+.animate-slide-up { animation: slide-up var(--transition-normal) forwards; }
+.animate-scale-up { animation: scale-up var(--transition-fast) forwards; }
+
+.hover-glow:hover {
+    box-shadow: 0 0 15px rgba(229, 9, 20, 0.5);
+}
+
+/* Modal and Drawers transitions handled via GSAP or CSS classes */
+.drawer-overlay {
+    transition: opacity var(--transition-normal);
+}
+.drawer-content {
+    transition: transform var(--transition-normal);
+}

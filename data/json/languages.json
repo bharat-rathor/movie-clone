@@ -1,0 +1,127 @@
+[
+  {
+    "id": "lan_000",
+    "name": "English",
+    "code": "en"
+  },
+  {
+    "id": "lan_001",
+    "name": "Hindi",
+    "code": "hi"
+  },
+  {
+    "id": "lan_002",
+    "name": "Telugu",
+    "code": "te"
+  },
+  {
+    "id": "lan_003",
+    "name": "Tamil",
+    "code": "ta"
+  },
+  {
+    "id": "lan_004",
+    "name": "Malayalam",
+    "code": "ma"
+  },
+  {
+    "id": "lan_005",
+    "name": "Kannada",
+    "code": "ka"
+  },
+  {
+    "id": "lan_006",
+    "name": "Marathi",
+    "code": "ma"
+  },
+  {
+    "id": "lan_007",
+    "name": "Bengali",
+    "code": "be"
+  },
+  {
+    "id": "lan_008",
+    "name": "Punjabi",
+    "code": "pu"
+  },
+  {
+    "id": "lan_009",
+    "name": "Gujarati",
+    "code": "gu"
+  },
+  {
+    "id": "lan_010",
+    "name": "Bhojpuri",
+    "code": "bh"
+  },
+  {
+    "id": "lan_011",
+    "name": "Odia",
+    "code": "od"
+  },
+  {
+    "id": "lan_012",
+    "name": "Urdu",
+    "code": "ur"
+  },
+  {
+    "id": "lan_013",
+    "name": "Assamese",
+    "code": "as"
+  },
+  {
+    "id": "lan_014",
+    "name": "Spanish",
+    "code": "sp"
+  },
+  {
+    "id": "lan_015",
+    "name": "Korean",
+    "code": "ko"
+  },
+  {
+    "id": "lan_016",
+    "name": "Japanese",
+    "code": "ja"
+  },
+  {
+    "id": "lan_017",
+    "name": "French",
+    "code": "fr"
+  },
+  {
+    "id": "lan_018",
+    "name": "German",
+    "code": "ge"
+  },
+  {
+    "id": "lan_019",
+    "name": "Arabic",
+    "code": "ar"
+  },
+  {
+    "id": "lan_020",
+    "name": "Language 20",
+    "code": "la"
+  },
+  {
+    "id": "lan_021",
+    "name": "Language 21",
+    "code": "la"
+  },
+  {
+    "id": "lan_022",
+    "name": "Language 22",
+    "code": "la"
+  },
+  {
+    "id": "lan_023",
+    "name": "Language 23",
+    "code": "la"
+  },
+  {
+    "id": "lan_024",
+    "name": "Language 24",
+    "code": "la"
+  }
+]

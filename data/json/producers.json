@@ -1,0 +1,802 @@
+[
+  {
+    "id": "producer_001",
+    "name": "Ayaan Khan",
+    "image": "assets/images/producers/producer-001.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1998-07-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_002",
+    "name": "Ananya Nair",
+    "image": "assets/images/producers/producer-002.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1995-02-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_003",
+    "name": "Surya Joshi",
+    "image": "assets/images/producers/producer-003.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1982-09-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_004",
+    "name": "Prabhas Singh",
+    "image": "assets/images/producers/producer-004.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1989-05-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_005",
+    "name": "Ram Gupta",
+    "image": "assets/images/producers/producer-005.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1997-03-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_006",
+    "name": "Ram Bachchan",
+    "image": "assets/images/producers/producer-006.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1962-07-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_007",
+    "name": "Vijay Daggubati",
+    "image": "assets/images/producers/producer-007.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1960-07-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_008",
+    "name": "Krishna Konidela",
+    "image": "assets/images/producers/producer-008.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1968-04-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_009",
+    "name": "Vihaan Patel",
+    "image": "assets/images/producers/producer-009.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1976-08-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_010",
+    "name": "Vijay Chauhan",
+    "image": "assets/images/producers/producer-010.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1966-06-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_011",
+    "name": "Aarav Patel",
+    "image": "assets/images/producers/producer-011.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1969-05-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_012",
+    "name": "Aditya Gupta",
+    "image": "assets/images/producers/producer-012.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1980-06-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_013",
+    "name": "Aadhya Chopra",
+    "image": "assets/images/producers/producer-013.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1999-02-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_014",
+    "name": "Shaurya Reddy",
+    "image": "assets/images/producers/producer-014.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1996-02-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_015",
+    "name": "Neha Bhatt",
+    "image": "assets/images/producers/producer-015.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1983-06-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_016",
+    "name": "Raj Daggubati",
+    "image": "assets/images/producers/producer-016.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1998-08-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_017",
+    "name": "Kavya Menon",
+    "image": "assets/images/producers/producer-017.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1971-04-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_018",
+    "name": "Krishna Bhatt",
+    "image": "assets/images/producers/producer-018.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1985-07-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_019",
+    "name": "Ram Nair",
+    "image": "assets/images/producers/producer-019.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1995-05-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_020",
+    "name": "Ram Sharma",
+    "image": "assets/images/producers/producer-020.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1992-06-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_021",
+    "name": "Shaurya Roshan",
+    "image": "assets/images/producers/producer-021.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1993-07-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_022",
+    "name": "Ananya Roshan",
+    "image": "assets/images/producers/producer-022.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1991-07-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_023",
+    "name": "Raj Joshi",
+    "image": "assets/images/producers/producer-023.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1981-01-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_024",
+    "name": "Raj Menon",
+    "image": "assets/images/producers/producer-024.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1972-03-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_025",
+    "name": "Riya Verma",
+    "image": "assets/images/producers/producer-025.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1984-08-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_026",
+    "name": "Ananya Deshmukh",
+    "image": "assets/images/producers/producer-026.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1968-07-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_027",
+    "name": "Aadhya Daggubati",
+    "image": "assets/images/producers/producer-027.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1971-04-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_028",
+    "name": "Ayaan Singh",
+    "image": "assets/images/producers/producer-028.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1966-02-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_029",
+    "name": "Sanya Sharma",
+    "image": "assets/images/producers/producer-029.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1984-07-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_030",
+    "name": "Surya Chopra",
+    "image": "assets/images/producers/producer-030.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1983-09-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_031",
+    "name": "Vihaan Joshi",
+    "image": "assets/images/producers/producer-031.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1997-05-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_032",
+    "name": "Ram Rao",
+    "image": "assets/images/producers/producer-032.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1965-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_033",
+    "name": "Sai Menon",
+    "image": "assets/images/producers/producer-033.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1980-09-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_034",
+    "name": "Diya Sharma",
+    "image": "assets/images/producers/producer-034.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1998-07-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_035",
+    "name": "Rahul Rao",
+    "image": "assets/images/producers/producer-035.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1971-01-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_036",
+    "name": "Vihaan Kapoor",
+    "image": "assets/images/producers/producer-036.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1961-06-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_037",
+    "name": "Aditya Deshmukh",
+    "image": "assets/images/producers/producer-037.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1978-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_038",
+    "name": "Sanya Roshan",
+    "image": "assets/images/producers/producer-038.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1979-04-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_039",
+    "name": "Yash Menon",
+    "image": "assets/images/producers/producer-039.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1966-09-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_040",
+    "name": "Aditya Kapoor",
+    "image": "assets/images/producers/producer-040.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1984-07-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_041",
+    "name": "Vijay Menon",
+    "image": "assets/images/producers/producer-041.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1995-05-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_042",
+    "name": "Ayaan Iyer",
+    "image": "assets/images/producers/producer-042.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1963-08-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_043",
+    "name": "Sanya Singh",
+    "image": "assets/images/producers/producer-043.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1983-07-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_044",
+    "name": "Shaurya Sharma",
+    "image": "assets/images/producers/producer-044.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1960-08-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_045",
+    "name": "Pooja Joshi",
+    "image": "assets/images/producers/producer-045.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1984-03-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_046",
+    "name": "Riya Kapoor",
+    "image": "assets/images/producers/producer-046.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1985-01-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_047",
+    "name": "Ishaan Nair",
+    "image": "assets/images/producers/producer-047.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1980-04-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_048",
+    "name": "NTR Menon",
+    "image": "assets/images/producers/producer-048.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1979-05-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_049",
+    "name": "Prabhas Bhatt",
+    "image": "assets/images/producers/producer-049.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1968-04-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_050",
+    "name": "Ayaan Reddy",
+    "image": "assets/images/producers/producer-050.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1986-06-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_051",
+    "name": "Ram Konidela",
+    "image": "assets/images/producers/producer-051.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1976-03-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_052",
+    "name": "Krishna Chauhan",
+    "image": "assets/images/producers/producer-052.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1996-01-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_053",
+    "name": "Ayaan Chopra",
+    "image": "assets/images/producers/producer-053.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1970-02-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_054",
+    "name": "Ram Patel",
+    "image": "assets/images/producers/producer-054.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1974-08-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_055",
+    "name": "Meera Iyer",
+    "image": "assets/images/producers/producer-055.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1963-09-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_056",
+    "name": "Aditya Patel",
+    "image": "assets/images/producers/producer-056.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1986-01-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_057",
+    "name": "Ishaan Bhatt",
+    "image": "assets/images/producers/producer-057.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "2000-07-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_058",
+    "name": "Ram Rao",
+    "image": "assets/images/producers/producer-058.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1995-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_059",
+    "name": "Sai Kapoor",
+    "image": "assets/images/producers/producer-059.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1962-04-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_060",
+    "name": "Vijay Nair",
+    "image": "assets/images/producers/producer-060.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1992-09-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_061",
+    "name": "Diya Iyer",
+    "image": "assets/images/producers/producer-061.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1998-03-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_062",
+    "name": "Rahul Verma",
+    "image": "assets/images/producers/producer-062.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1985-02-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_063",
+    "name": "Pooja Nair",
+    "image": "assets/images/producers/producer-063.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1993-09-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_064",
+    "name": "Vihaan Kapoor",
+    "image": "assets/images/producers/producer-064.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1960-04-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_065",
+    "name": "Aditya Roshan",
+    "image": "assets/images/producers/producer-065.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1998-05-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_066",
+    "name": "Diya Chopra",
+    "image": "assets/images/producers/producer-066.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1991-01-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_067",
+    "name": "Shaurya Nair",
+    "image": "assets/images/producers/producer-067.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1987-04-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_068",
+    "name": "Diya Menon",
+    "image": "assets/images/producers/producer-068.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1973-06-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_069",
+    "name": "Raj Sharma",
+    "image": "assets/images/producers/producer-069.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1994-03-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_070",
+    "name": "Atharva Chauhan",
+    "image": "assets/images/producers/producer-070.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1995-06-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_071",
+    "name": "Atharva Singh",
+    "image": "assets/images/producers/producer-071.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1976-08-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_072",
+    "name": "Aarav Menon",
+    "image": "assets/images/producers/producer-072.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1968-02-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_073",
+    "name": "Krishna Chauhan",
+    "image": "assets/images/producers/producer-073.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1985-07-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_074",
+    "name": "Isha Joshi",
+    "image": "assets/images/producers/producer-074.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1974-09-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_075",
+    "name": "Aditya Sharma",
+    "image": "assets/images/producers/producer-075.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1990-08-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_076",
+    "name": "Aadhya Verma",
+    "image": "assets/images/producers/producer-076.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1976-03-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_077",
+    "name": "Pooja Menon",
+    "image": "assets/images/producers/producer-077.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1961-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_078",
+    "name": "Sanya Sharma",
+    "image": "assets/images/producers/producer-078.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1985-07-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_079",
+    "name": "Ayaan Bhatt",
+    "image": "assets/images/producers/producer-079.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1962-09-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_080",
+    "name": "Vihaan Khan",
+    "image": "assets/images/producers/producer-080.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1989-08-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_081",
+    "name": "Arjun Sharma",
+    "image": "assets/images/producers/producer-081.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1976-08-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_082",
+    "name": "Meera Konidela",
+    "image": "assets/images/producers/producer-082.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1987-08-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_083",
+    "name": "Ananya Konidela",
+    "image": "assets/images/producers/producer-083.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1996-08-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_084",
+    "name": "Ishaan Sharma",
+    "image": "assets/images/producers/producer-084.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1996-04-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_085",
+    "name": "Isha Sharma",
+    "image": "assets/images/producers/producer-085.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1972-08-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_086",
+    "name": "Allu Kumar",
+    "image": "assets/images/producers/producer-086.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1996-08-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_087",
+    "name": "Neha Rao",
+    "image": "assets/images/producers/producer-087.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1962-04-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_088",
+    "name": "Pooja Patel",
+    "image": "assets/images/producers/producer-088.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1960-03-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_089",
+    "name": "Aadhya Patel",
+    "image": "assets/images/producers/producer-089.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1965-07-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_090",
+    "name": "Diya Verma",
+    "image": "assets/images/producers/producer-090.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1998-02-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_091",
+    "name": "Aditya Verma",
+    "image": "assets/images/producers/producer-091.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1994-03-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_092",
+    "name": "Sai Nair",
+    "image": "assets/images/producers/producer-092.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1992-09-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_093",
+    "name": "Sanya Kumar",
+    "image": "assets/images/producers/producer-093.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1996-05-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_094",
+    "name": "Krishna Roshan",
+    "image": "assets/images/producers/producer-094.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1967-08-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_095",
+    "name": "NTR Konidela",
+    "image": "assets/images/producers/producer-095.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1992-02-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_096",
+    "name": "Ayaan Patel",
+    "image": "assets/images/producers/producer-096.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1974-06-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_097",
+    "name": "Kavya Deshmukh",
+    "image": "assets/images/producers/producer-097.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1980-05-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_098",
+    "name": "Arjun Konidela",
+    "image": "assets/images/producers/producer-098.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1988-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_099",
+    "name": "Isha Kapoor",
+    "image": "assets/images/producers/producer-099.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1978-07-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "producer_100",
+    "name": "Yash Gupta",
+    "image": "assets/images/producers/producer-100.webp",
+    "biography": "Detailed biography of this prominent Indian producer. Known for defining cinema in their era.",
+    "birth_date": "1971-08-13",
+    "nationality": "Indian"
+  }
+]

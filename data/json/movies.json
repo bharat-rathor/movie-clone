@@ -1,0 +1,5147 @@
+[
+  {
+    "id": "mov_0000",
+    "type": "movie",
+    "title": "Pushpa",
+    "original_title": "Pushpa (Original)",
+    "tagline": "The epic saga of Pushpa",
+    "overview": "Full story and description of Pushpa. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Pushpa.",
+    "poster_path": "https://picsum.photos/seed/mov_0000_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0000_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Pushpa&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.4",
+    "user_rating": 67,
+    "votes": 86749,
+    "release_date": "2023-01-15",
+    "release_year": "2023",
+    "runtime": 104,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_026",
+      "gen_013"
+    ],
+    "language_ids": [
+      "lan_000",
+      "lan_001",
+      "lan_022"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_007"
+    ],
+    "actor_ids": [
+      "act_074",
+      "act_181",
+      "act_171",
+      "act_258",
+      "act_184",
+      "act_169",
+      "act_186",
+      "act_174"
+    ],
+    "studio_id": "stu_030",
+    "quality": "HD 1080p",
+    "view_count": 946795,
+    "like_count": 72447,
+    "trending_score": 99,
+    "ott_platform": "Netflix",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0001",
+    "type": "movie",
+    "title": "RRR",
+    "original_title": "RRR (Original)",
+    "tagline": "The epic saga of RRR",
+    "overview": "Full story and description of RRR. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of RRR.",
+    "poster_path": "https://picsum.photos/seed/mov_0001_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0001_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=RRR&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.9",
+    "user_rating": 85,
+    "votes": 483005,
+    "release_date": "2024-01-12",
+    "release_year": "2024",
+    "runtime": 161,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_007"
+    ],
+    "language_ids": [
+      "lan_013"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_065"
+    ],
+    "actor_ids": [
+      "act_127",
+      "act_002",
+      "act_066",
+      "act_011",
+      "act_034",
+      "act_041",
+      "act_013"
+    ],
+    "studio_id": "stu_009",
+    "quality": "4K",
+    "view_count": 352853,
+    "like_count": 62978,
+    "trending_score": 45,
+    "ott_platform": "JioCinema",
+    "badges": []
+  },
+  {
+    "id": "mov_0002",
+    "type": "movie",
+    "title": "KGF",
+    "original_title": "KGF (Original)",
+    "tagline": "The epic saga of KGF",
+    "overview": "Full story and description of KGF. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of KGF.",
+    "poster_path": "https://picsum.photos/seed/mov_0002_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0002_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=KGF&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "9.0",
+    "user_rating": 63,
+    "votes": 224549,
+    "release_date": "2021-02-16",
+    "release_year": "2021",
+    "runtime": 105,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_002",
+      "gen_005",
+      "gen_023"
+    ],
+    "language_ids": [
+      "lan_000"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_035"
+    ],
+    "actor_ids": [
+      "act_101",
+      "act_286",
+      "act_209",
+      "act_198",
+      "act_212",
+      "act_226",
+      "act_217",
+      "act_199"
+    ],
+    "studio_id": "stu_027",
+    "quality": "HD 1080p",
+    "view_count": 473747,
+    "like_count": 84740,
+    "trending_score": 70,
+    "ott_platform": "Disney+ Hotstar",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0003",
+    "type": "movie",
+    "title": "Kantara",
+    "original_title": "Kantara (Original)",
+    "tagline": "The epic saga of Kantara",
+    "overview": "Full story and description of Kantara. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Kantara.",
+    "poster_path": "https://picsum.photos/seed/mov_0003_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0003_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Kantara&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.0",
+    "user_rating": 93,
+    "votes": 478321,
+    "release_date": "2016-02-18",
+    "release_year": "2016",
+    "runtime": 154,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_038",
+      "gen_026",
+      "gen_011"
+    ],
+    "language_ids": [
+      "lan_000",
+      "lan_017"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_084"
+    ],
+    "actor_ids": [
+      "act_209",
+      "act_253",
+      "act_177",
+      "act_218",
+      "act_196",
+      "act_199",
+      "act_155"
+    ],
+    "studio_id": "stu_011",
+    "quality": "4K",
+    "view_count": 151134,
+    "like_count": 32476,
+    "trending_score": 3,
+    "ott_platform": "JioCinema",
+    "badges": [
+      "New",
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0004",
+    "type": "movie",
+    "title": "Leo",
+    "original_title": "Leo (Original)",
+    "tagline": "The epic saga of Leo",
+    "overview": "Full story and description of Leo. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Leo.",
+    "poster_path": "https://picsum.photos/seed/mov_0004_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0004_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Leo&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.5",
+    "user_rating": 95,
+    "votes": 152976,
+    "release_date": "2022-07-17",
+    "release_year": "2022",
+    "runtime": 100,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_001",
+      "gen_023",
+      "gen_006"
+    ],
+    "language_ids": [
+      "lan_009",
+      "lan_006",
+      "lan_023"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_050"
+    ],
+    "actor_ids": [
+      "act_259",
+      "act_069",
+      "act_000",
+      "act_080",
+      "act_029",
+      "act_019"
+    ],
+    "studio_id": "stu_023",
+    "quality": "4K",
+    "view_count": 317477,
+    "like_count": 60969,
+    "trending_score": 26,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0005",
+    "type": "movie",
+    "title": "Jawan",
+    "original_title": "Jawan (Original)",
+    "tagline": "The epic saga of Jawan",
+    "overview": "Full story and description of Jawan. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Jawan.",
+    "poster_path": "https://picsum.photos/seed/mov_0005_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0005_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Jawan&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.5",
+    "user_rating": 66,
+    "votes": 441579,
+    "release_date": "2015-08-19",
+    "release_year": "2015",
+    "runtime": 96,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_030",
+      "gen_041",
+      "gen_010"
+    ],
+    "language_ids": [
+      "lan_000"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_091"
+    ],
+    "actor_ids": [
+      "act_100",
+      "act_117",
+      "act_103",
+      "act_079",
+      "act_110"
+    ],
+    "studio_id": "stu_029",
+    "quality": "4K",
+    "view_count": 706715,
+    "like_count": 20310,
+    "trending_score": 1,
+    "ott_platform": "ZEE5",
+    "badges": [
+      "Trending",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0006",
+    "type": "movie",
+    "title": "Pathaan",
+    "original_title": "Pathaan (Original)",
+    "tagline": "The epic saga of Pathaan",
+    "overview": "Full story and description of Pathaan. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Pathaan.",
+    "poster_path": "https://picsum.photos/seed/mov_0006_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0006_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Pathaan&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.2",
+    "user_rating": 71,
+    "votes": 478783,
+    "release_date": "2021-02-10",
+    "release_year": "2021",
+    "runtime": 169,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_019"
+    ],
+    "language_ids": [
+      "lan_012",
+      "lan_004",
+      "lan_003"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_020"
+    ],
+    "actor_ids": [
+      "act_076",
+      "act_001",
+      "act_286",
+      "act_014",
+      "act_219",
+      "act_152",
+      "act_190"
+    ],
+    "studio_id": "stu_039",
+    "quality": "4K",
+    "view_count": 613065,
+    "like_count": 71602,
+    "trending_score": 30,
+    "ott_platform": "Aha",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0007",
+    "type": "movie",
+    "title": "Animal",
+    "original_title": "Animal (Original)",
+    "tagline": "The epic saga of Animal",
+    "overview": "Full story and description of Animal. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Animal.",
+    "poster_path": "https://picsum.photos/seed/mov_0007_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0007_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Animal&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.6",
+    "user_rating": 91,
+    "votes": 215378,
+    "release_date": "2018-02-13",
+    "release_year": "2018",
+    "runtime": 155,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_003"
+    ],
+    "language_ids": [
+      "lan_002",
+      "lan_000"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_006"
+    ],
+    "actor_ids": [
+      "act_054",
+      "act_146",
+      "act_050",
+      "act_083"
+    ],
+    "studio_id": "stu_001",
+    "quality": "4K",
+    "view_count": 731764,
+    "like_count": 28403,
+    "trending_score": 9,
+    "ott_platform": "JioCinema",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0008",
+    "type": "movie",
+    "title": "Stree",
+    "original_title": "Stree (Original)",
+    "tagline": "The epic saga of Stree",
+    "overview": "Full story and description of Stree. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Stree.",
+    "poster_path": "https://picsum.photos/seed/mov_0008_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0008_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Stree&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.2",
+    "user_rating": 61,
+    "votes": 218381,
+    "release_date": "2020-01-12",
+    "release_year": "2020",
+    "runtime": 136,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_006",
+      "gen_031"
+    ],
+    "language_ids": [
+      "lan_000"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_012"
+    ],
+    "actor_ids": [
+      "act_041",
+      "act_006",
+      "act_175",
+      "act_243"
+    ],
+    "studio_id": "stu_036",
+    "quality": "4K",
+    "view_count": 697265,
+    "like_count": 84851,
+    "trending_score": 40,
+    "ott_platform": "Sony LIV",
+    "badges": []
+  },
+  {
+    "id": "mov_0009",
+    "type": "movie",
+    "title": "12th Fail",
+    "original_title": "12th Fail (Original)",
+    "tagline": "The epic saga of 12th Fail",
+    "overview": "Full story and description of 12th Fail. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of 12th Fail.",
+    "poster_path": "https://picsum.photos/seed/mov_0009_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0009_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=12th%20Fail&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.4",
+    "user_rating": 63,
+    "votes": 212915,
+    "release_date": "2018-07-17",
+    "release_year": "2018",
+    "runtime": 128,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_043",
+      "gen_023",
+      "gen_008"
+    ],
+    "language_ids": [
+      "lan_018",
+      "lan_022"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_000"
+    ],
+    "actor_ids": [
+      "act_079",
+      "act_198",
+      "act_061",
+      "act_180",
+      "act_152"
+    ],
+    "studio_id": "stu_011",
+    "quality": "4K",
+    "view_count": 895830,
+    "like_count": 43463,
+    "trending_score": 89,
+    "ott_platform": "ZEE5",
+    "badges": []
+  },
+  {
+    "id": "mov_0010",
+    "type": "movie",
+    "title": "Drishyam",
+    "original_title": "Drishyam (Original)",
+    "tagline": "The epic saga of Drishyam",
+    "overview": "Full story and description of Drishyam. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Drishyam.",
+    "poster_path": "https://picsum.photos/seed/mov_0010_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0010_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Drishyam&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.3",
+    "user_rating": 76,
+    "votes": 96860,
+    "release_date": "2021-05-16",
+    "release_year": "2021",
+    "runtime": 123,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_012",
+      "gen_043"
+    ],
+    "language_ids": [
+      "lan_012",
+      "lan_013",
+      "lan_022"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_096"
+    ],
+    "actor_ids": [
+      "act_202",
+      "act_158",
+      "act_155",
+      "act_184",
+      "act_154",
+      "act_166",
+      "act_222"
+    ],
+    "studio_id": "stu_036",
+    "quality": "4K",
+    "view_count": 588294,
+    "like_count": 26233,
+    "trending_score": 75,
+    "ott_platform": "Netflix",
+    "badges": [
+      "Premium",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0011",
+    "type": "movie",
+    "title": "Brahmastra",
+    "original_title": "Brahmastra (Original)",
+    "tagline": "The epic saga of Brahmastra",
+    "overview": "Full story and description of Brahmastra. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Brahmastra.",
+    "poster_path": "https://picsum.photos/seed/mov_0011_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0011_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Brahmastra&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.2",
+    "user_rating": 78,
+    "votes": 254494,
+    "release_date": "2018-08-12",
+    "release_year": "2018",
+    "runtime": 164,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_014"
+    ],
+    "language_ids": [
+      "lan_010",
+      "lan_012",
+      "lan_003"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_088"
+    ],
+    "actor_ids": [
+      "act_198",
+      "act_284",
+      "act_229",
+      "act_252"
+    ],
+    "studio_id": "stu_025",
+    "quality": "4K",
+    "view_count": 90867,
+    "like_count": 15154,
+    "trending_score": 27,
+    "ott_platform": "Aha",
+    "badges": [
+      "Trending",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0012",
+    "type": "movie",
+    "title": "Singham",
+    "original_title": "Singham (Original)",
+    "tagline": "The epic saga of Singham",
+    "overview": "Full story and description of Singham. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Singham.",
+    "poster_path": "https://picsum.photos/seed/mov_0012_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0012_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Singham&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.6",
+    "user_rating": 81,
+    "votes": 62990,
+    "release_date": "2016-03-10",
+    "release_year": "2016",
+    "runtime": 156,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_020",
+      "gen_019"
+    ],
+    "language_ids": [
+      "lan_004"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_053"
+    ],
+    "actor_ids": [
+      "act_098",
+      "act_155",
+      "act_079",
+      "act_113",
+      "act_007",
+      "act_141"
+    ],
+    "studio_id": "stu_040",
+    "quality": "4K",
+    "view_count": 740038,
+    "like_count": 54803,
+    "trending_score": 14,
+    "ott_platform": "JioCinema",
+    "badges": []
+  },
+  {
+    "id": "mov_0013",
+    "type": "movie",
+    "title": "Baahubali",
+    "original_title": "Baahubali (Original)",
+    "tagline": "The epic saga of Baahubali",
+    "overview": "Full story and description of Baahubali. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Baahubali.",
+    "poster_path": "https://picsum.photos/seed/mov_0013_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0013_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Baahubali&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.5",
+    "user_rating": 76,
+    "votes": 300271,
+    "release_date": "2015-02-15",
+    "release_year": "2015",
+    "runtime": 158,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_019",
+      "gen_029",
+      "gen_021"
+    ],
+    "language_ids": [
+      "lan_023"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_045"
+    ],
+    "actor_ids": [
+      "act_017",
+      "act_152",
+      "act_237",
+      "act_149",
+      "act_008",
+      "act_000",
+      "act_075",
+      "act_172"
+    ],
+    "studio_id": "stu_035",
+    "quality": "4K",
+    "view_count": 832989,
+    "like_count": 91112,
+    "trending_score": 19,
+    "ott_platform": "Netflix",
+    "badges": []
+  },
+  {
+    "id": "mov_0014",
+    "type": "movie",
+    "title": "Dangal",
+    "original_title": "Dangal (Original)",
+    "tagline": "The epic saga of Dangal",
+    "overview": "Full story and description of Dangal. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Dangal.",
+    "poster_path": "https://picsum.photos/seed/mov_0014_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0014_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Dangal&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "9.0",
+    "user_rating": 72,
+    "votes": 280180,
+    "release_date": "2020-03-13",
+    "release_year": "2020",
+    "runtime": 171,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_043"
+    ],
+    "language_ids": [
+      "lan_008"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_022"
+    ],
+    "actor_ids": [
+      "act_158",
+      "act_107",
+      "act_078",
+      "act_068",
+      "act_231"
+    ],
+    "studio_id": "stu_040",
+    "quality": "HD 1080p",
+    "view_count": 475107,
+    "like_count": 41854,
+    "trending_score": 1,
+    "ott_platform": "Netflix",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0015",
+    "type": "movie",
+    "title": "War",
+    "original_title": "War (Original)",
+    "tagline": "The epic saga of War",
+    "overview": "Full story and description of War. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of War.",
+    "poster_path": "https://picsum.photos/seed/mov_0015_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0015_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=War&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.6",
+    "user_rating": 71,
+    "votes": 88689,
+    "release_date": "2024-02-19",
+    "release_year": "2024",
+    "runtime": 109,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_001"
+    ],
+    "language_ids": [
+      "lan_005",
+      "lan_020",
+      "lan_024"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_063"
+    ],
+    "actor_ids": [
+      "act_215",
+      "act_083",
+      "act_013",
+      "act_014",
+      "act_052",
+      "act_022",
+      "act_002",
+      "act_035"
+    ],
+    "studio_id": "stu_003",
+    "quality": "4K",
+    "view_count": 815416,
+    "like_count": 57281,
+    "trending_score": 100,
+    "ott_platform": "Aha",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0016",
+    "type": "movie",
+    "title": "Tiger 3",
+    "original_title": "Tiger 3 (Original)",
+    "tagline": "The epic saga of Tiger 3",
+    "overview": "Full story and description of Tiger 3. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Tiger 3.",
+    "poster_path": "https://picsum.photos/seed/mov_0016_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0016_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Tiger%203&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.1",
+    "user_rating": 88,
+    "votes": 295689,
+    "release_date": "2015-03-11",
+    "release_year": "2015",
+    "runtime": 166,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_000"
+    ],
+    "language_ids": [
+      "lan_006",
+      "lan_023",
+      "lan_005"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_007"
+    ],
+    "actor_ids": [
+      "act_095",
+      "act_246",
+      "act_000",
+      "act_147",
+      "act_120",
+      "act_135",
+      "act_177",
+      "act_092"
+    ],
+    "studio_id": "stu_018",
+    "quality": "4K",
+    "view_count": 899898,
+    "like_count": 58814,
+    "trending_score": 35,
+    "ott_platform": "Aha",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0017",
+    "type": "movie",
+    "title": "Salaar",
+    "original_title": "Salaar (Original)",
+    "tagline": "The epic saga of Salaar",
+    "overview": "Full story and description of Salaar. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Salaar.",
+    "poster_path": "https://picsum.photos/seed/mov_0017_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0017_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Salaar&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.6",
+    "user_rating": 76,
+    "votes": 247813,
+    "release_date": "2021-06-10",
+    "release_year": "2021",
+    "runtime": 108,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_015"
+    ],
+    "language_ids": [
+      "lan_015",
+      "lan_006"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_062"
+    ],
+    "actor_ids": [
+      "act_129",
+      "act_100",
+      "act_078",
+      "act_239",
+      "act_076"
+    ],
+    "studio_id": "stu_010",
+    "quality": "HD 1080p",
+    "view_count": 684648,
+    "like_count": 26678,
+    "trending_score": 61,
+    "ott_platform": "Aha",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0018",
+    "type": "movie",
+    "title": "Vikram",
+    "original_title": "Vikram (Original)",
+    "tagline": "The epic saga of Vikram",
+    "overview": "Full story and description of Vikram. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Vikram.",
+    "poster_path": "https://picsum.photos/seed/mov_0018_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0018_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Vikram&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.7",
+    "user_rating": 64,
+    "votes": 35039,
+    "release_date": "2020-02-12",
+    "release_year": "2020",
+    "runtime": 156,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_044"
+    ],
+    "language_ids": [
+      "lan_004"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_072"
+    ],
+    "actor_ids": [
+      "act_090",
+      "act_267",
+      "act_213",
+      "act_197",
+      "act_198",
+      "act_207",
+      "act_205"
+    ],
+    "studio_id": "stu_036",
+    "quality": "HD 1080p",
+    "view_count": 760640,
+    "like_count": 31158,
+    "trending_score": 45,
+    "ott_platform": "Netflix",
+    "badges": []
+  },
+  {
+    "id": "mov_0019",
+    "type": "movie",
+    "title": "Kaithi",
+    "original_title": "Kaithi (Original)",
+    "tagline": "The epic saga of Kaithi",
+    "overview": "Full story and description of Kaithi. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Kaithi.",
+    "poster_path": "https://picsum.photos/seed/mov_0019_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0019_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Kaithi&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.7",
+    "user_rating": 75,
+    "votes": 379999,
+    "release_date": "2021-05-14",
+    "release_year": "2021",
+    "runtime": 103,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_046",
+      "gen_001",
+      "gen_006"
+    ],
+    "language_ids": [
+      "lan_014",
+      "lan_003",
+      "lan_016"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_009"
+    ],
+    "actor_ids": [
+      "act_251",
+      "act_014",
+      "act_036",
+      "act_041",
+      "act_118",
+      "act_022",
+      "act_110"
+    ],
+    "studio_id": "stu_037",
+    "quality": "HD 1080p",
+    "view_count": 122385,
+    "like_count": 33277,
+    "trending_score": 84,
+    "ott_platform": "Netflix",
+    "badges": [
+      "Premium",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0020",
+    "type": "movie",
+    "title": "Movie 20",
+    "original_title": "Movie 20 (Original)",
+    "tagline": "The epic saga of Movie 20",
+    "overview": "Full story and description of Movie 20. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 20.",
+    "poster_path": "https://picsum.photos/seed/mov_0020_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0020_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2020&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.8",
+    "user_rating": 69,
+    "votes": 332133,
+    "release_date": "2018-01-17",
+    "release_year": "2018",
+    "runtime": 115,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_023",
+      "gen_001",
+      "gen_014"
+    ],
+    "language_ids": [
+      "lan_010",
+      "lan_006",
+      "lan_003"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_054"
+    ],
+    "actor_ids": [
+      "act_126",
+      "act_165",
+      "act_183",
+      "act_172",
+      "act_207",
+      "act_215",
+      "act_155",
+      "act_194"
+    ],
+    "studio_id": "stu_033",
+    "quality": "4K",
+    "view_count": 145239,
+    "like_count": 96117,
+    "trending_score": 92,
+    "ott_platform": "ZEE5",
+    "badges": []
+  },
+  {
+    "id": "mov_0021",
+    "type": "movie",
+    "title": "Movie 21",
+    "original_title": "Movie 21 (Original)",
+    "tagline": "The epic saga of Movie 21",
+    "overview": "Full story and description of Movie 21. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 21.",
+    "poster_path": "https://picsum.photos/seed/mov_0021_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0021_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2021&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.6",
+    "user_rating": 86,
+    "votes": 273297,
+    "release_date": "2021-09-11",
+    "release_year": "2021",
+    "runtime": 120,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_015",
+      "gen_008"
+    ],
+    "language_ids": [
+      "lan_017"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_000"
+    ],
+    "actor_ids": [
+      "act_047",
+      "act_240",
+      "act_127",
+      "act_026",
+      "act_090",
+      "act_006",
+      "act_016",
+      "act_083"
+    ],
+    "studio_id": "stu_004",
+    "quality": "HD 1080p",
+    "view_count": 724990,
+    "like_count": 97068,
+    "trending_score": 56,
+    "ott_platform": "JioCinema",
+    "badges": [
+      "Trending",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0022",
+    "type": "movie",
+    "title": "Movie 22",
+    "original_title": "Movie 22 (Original)",
+    "tagline": "The epic saga of Movie 22",
+    "overview": "Full story and description of Movie 22. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 22.",
+    "poster_path": "https://picsum.photos/seed/mov_0022_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0022_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2022&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.3",
+    "user_rating": 67,
+    "votes": 393157,
+    "release_date": "2017-04-10",
+    "release_year": "2017",
+    "runtime": 145,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_002"
+    ],
+    "language_ids": [
+      "lan_006",
+      "lan_010",
+      "lan_000"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_076"
+    ],
+    "actor_ids": [
+      "act_087",
+      "act_292",
+      "act_076",
+      "act_011",
+      "act_041",
+      "act_106",
+      "act_018",
+      "act_040"
+    ],
+    "studio_id": "stu_003",
+    "quality": "HD 1080p",
+    "view_count": 161082,
+    "like_count": 44615,
+    "trending_score": 86,
+    "ott_platform": "Aha",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0023",
+    "type": "movie",
+    "title": "Movie 23",
+    "original_title": "Movie 23 (Original)",
+    "tagline": "The epic saga of Movie 23",
+    "overview": "Full story and description of Movie 23. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 23.",
+    "poster_path": "https://picsum.photos/seed/mov_0023_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0023_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2023&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.8",
+    "user_rating": 85,
+    "votes": 147261,
+    "release_date": "2023-06-13",
+    "release_year": "2023",
+    "runtime": 163,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_007",
+      "gen_031",
+      "gen_000"
+    ],
+    "language_ids": [
+      "lan_003",
+      "lan_010"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_080"
+    ],
+    "actor_ids": [
+      "act_088",
+      "act_238",
+      "act_036",
+      "act_013",
+      "act_056"
+    ],
+    "studio_id": "stu_012",
+    "quality": "4K",
+    "view_count": 836131,
+    "like_count": 68072,
+    "trending_score": 95,
+    "ott_platform": "Netflix",
+    "badges": [
+      "Premium",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0024",
+    "type": "movie",
+    "title": "Movie 24",
+    "original_title": "Movie 24 (Original)",
+    "tagline": "The epic saga of Movie 24",
+    "overview": "Full story and description of Movie 24. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 24.",
+    "poster_path": "https://picsum.photos/seed/mov_0024_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0024_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2024&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.7",
+    "user_rating": 85,
+    "votes": 398190,
+    "release_date": "2018-09-11",
+    "release_year": "2018",
+    "runtime": 127,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_007"
+    ],
+    "language_ids": [
+      "lan_009",
+      "lan_004",
+      "lan_021"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_000"
+    ],
+    "actor_ids": [
+      "act_084",
+      "act_232",
+      "act_069",
+      "act_016",
+      "act_006"
+    ],
+    "studio_id": "stu_039",
+    "quality": "HD 1080p",
+    "view_count": 110653,
+    "like_count": 20330,
+    "trending_score": 32,
+    "ott_platform": "Aha",
+    "badges": []
+  },
+  {
+    "id": "mov_0025",
+    "type": "movie",
+    "title": "Movie 25",
+    "original_title": "Movie 25 (Original)",
+    "tagline": "The epic saga of Movie 25",
+    "overview": "Full story and description of Movie 25. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 25.",
+    "poster_path": "https://picsum.photos/seed/mov_0025_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0025_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2025&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.1",
+    "user_rating": 71,
+    "votes": 250118,
+    "release_date": "2016-01-10",
+    "release_year": "2016",
+    "runtime": 157,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_000",
+      "gen_007"
+    ],
+    "language_ids": [
+      "lan_001"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_080"
+    ],
+    "actor_ids": [
+      "act_272",
+      "act_107",
+      "act_100",
+      "act_144",
+      "act_279"
+    ],
+    "studio_id": "stu_015",
+    "quality": "HD 1080p",
+    "view_count": 342165,
+    "like_count": 89679,
+    "trending_score": 76,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0026",
+    "type": "movie",
+    "title": "Movie 26",
+    "original_title": "Movie 26 (Original)",
+    "tagline": "The epic saga of Movie 26",
+    "overview": "Full story and description of Movie 26. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 26.",
+    "poster_path": "https://picsum.photos/seed/mov_0026_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0026_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2026&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.3",
+    "user_rating": 92,
+    "votes": 176313,
+    "release_date": "2024-08-10",
+    "release_year": "2024",
+    "runtime": 100,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_000"
+    ],
+    "language_ids": [
+      "lan_001",
+      "lan_020",
+      "lan_000"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_089"
+    ],
+    "actor_ids": [
+      "act_035",
+      "act_295",
+      "act_102",
+      "act_028"
+    ],
+    "studio_id": "stu_046",
+    "quality": "4K",
+    "view_count": 516070,
+    "like_count": 76263,
+    "trending_score": 9,
+    "ott_platform": "Disney+ Hotstar",
+    "badges": []
+  },
+  {
+    "id": "mov_0027",
+    "type": "movie",
+    "title": "Movie 27",
+    "original_title": "Movie 27 (Original)",
+    "tagline": "The epic saga of Movie 27",
+    "overview": "Full story and description of Movie 27. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 27.",
+    "poster_path": "https://picsum.photos/seed/mov_0027_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0027_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2027&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.3",
+    "user_rating": 67,
+    "votes": 469631,
+    "release_date": "2018-05-19",
+    "release_year": "2018",
+    "runtime": 173,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_045"
+    ],
+    "language_ids": [
+      "lan_007"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_000"
+    ],
+    "actor_ids": [
+      "act_081",
+      "act_147",
+      "act_134",
+      "act_086",
+      "act_108",
+      "act_076"
+    ],
+    "studio_id": "stu_023",
+    "quality": "4K",
+    "view_count": 62785,
+    "like_count": 78595,
+    "trending_score": 18,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "Premium",
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0028",
+    "type": "movie",
+    "title": "Movie 28",
+    "original_title": "Movie 28 (Original)",
+    "tagline": "The epic saga of Movie 28",
+    "overview": "Full story and description of Movie 28. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 28.",
+    "poster_path": "https://picsum.photos/seed/mov_0028_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0028_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2028&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.4",
+    "user_rating": 95,
+    "votes": 465709,
+    "release_date": "2018-08-13",
+    "release_year": "2018",
+    "runtime": 111,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_030"
+    ],
+    "language_ids": [
+      "lan_015",
+      "lan_000",
+      "lan_001"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_065"
+    ],
+    "actor_ids": [
+      "act_196",
+      "act_056",
+      "act_014"
+    ],
+    "studio_id": "stu_016",
+    "quality": "HD 1080p",
+    "view_count": 712295,
+    "like_count": 14893,
+    "trending_score": 47,
+    "ott_platform": "Prime Video",
+    "badges": []
+  },
+  {
+    "id": "mov_0029",
+    "type": "movie",
+    "title": "Movie 29",
+    "original_title": "Movie 29 (Original)",
+    "tagline": "The epic saga of Movie 29",
+    "overview": "Full story and description of Movie 29. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 29.",
+    "poster_path": "https://picsum.photos/seed/mov_0029_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0029_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2029&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.7",
+    "user_rating": 92,
+    "votes": 214238,
+    "release_date": "2024-06-18",
+    "release_year": "2024",
+    "runtime": 120,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_013"
+    ],
+    "language_ids": [
+      "lan_017"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_023"
+    ],
+    "actor_ids": [
+      "act_101",
+      "act_178",
+      "act_016",
+      "act_068",
+      "act_272"
+    ],
+    "studio_id": "stu_030",
+    "quality": "4K",
+    "view_count": 927123,
+    "like_count": 63012,
+    "trending_score": 94,
+    "ott_platform": "JioCinema",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0030",
+    "type": "movie",
+    "title": "Movie 30",
+    "original_title": "Movie 30 (Original)",
+    "tagline": "The epic saga of Movie 30",
+    "overview": "Full story and description of Movie 30. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 30.",
+    "poster_path": "https://picsum.photos/seed/mov_0030_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0030_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2030&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.6",
+    "user_rating": 86,
+    "votes": 162590,
+    "release_date": "2021-01-19",
+    "release_year": "2021",
+    "runtime": 111,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_037",
+      "gen_006"
+    ],
+    "language_ids": [
+      "lan_002"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_076"
+    ],
+    "actor_ids": [
+      "act_098",
+      "act_171",
+      "act_199",
+      "act_194"
+    ],
+    "studio_id": "stu_007",
+    "quality": "4K",
+    "view_count": 811570,
+    "like_count": 34852,
+    "trending_score": 38,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "Trending",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0031",
+    "type": "movie",
+    "title": "Movie 31",
+    "original_title": "Movie 31 (Original)",
+    "tagline": "The epic saga of Movie 31",
+    "overview": "Full story and description of Movie 31. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 31.",
+    "poster_path": "https://picsum.photos/seed/mov_0031_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0031_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2031&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.9",
+    "user_rating": 85,
+    "votes": 429287,
+    "release_date": "2016-01-14",
+    "release_year": "2016",
+    "runtime": 135,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_030",
+      "gen_027"
+    ],
+    "language_ids": [
+      "lan_006",
+      "lan_004",
+      "lan_022"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_014"
+    ],
+    "actor_ids": [
+      "act_274",
+      "act_052",
+      "act_114",
+      "act_021",
+      "act_034",
+      "act_127",
+      "act_115",
+      "act_078"
+    ],
+    "studio_id": "stu_020",
+    "quality": "4K",
+    "view_count": 992021,
+    "like_count": 17396,
+    "trending_score": 87,
+    "ott_platform": "Netflix",
+    "badges": [
+      "Premium",
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0032",
+    "type": "movie",
+    "title": "Movie 32",
+    "original_title": "Movie 32 (Original)",
+    "tagline": "The epic saga of Movie 32",
+    "overview": "Full story and description of Movie 32. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 32.",
+    "poster_path": "https://picsum.photos/seed/mov_0032_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0032_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2032&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.0",
+    "user_rating": 91,
+    "votes": 100139,
+    "release_date": "2023-02-10",
+    "release_year": "2023",
+    "runtime": 114,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_007",
+      "gen_000"
+    ],
+    "language_ids": [
+      "lan_006"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_028"
+    ],
+    "actor_ids": [
+      "act_065",
+      "act_088",
+      "act_243",
+      "act_007",
+      "act_112",
+      "act_010",
+      "act_090",
+      "act_101"
+    ],
+    "studio_id": "stu_046",
+    "quality": "HD 1080p",
+    "view_count": 149371,
+    "like_count": 33835,
+    "trending_score": 76,
+    "ott_platform": "Netflix",
+    "badges": []
+  },
+  {
+    "id": "mov_0033",
+    "type": "movie",
+    "title": "Movie 33",
+    "original_title": "Movie 33 (Original)",
+    "tagline": "The epic saga of Movie 33",
+    "overview": "Full story and description of Movie 33. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 33.",
+    "poster_path": "https://picsum.photos/seed/mov_0033_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0033_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2033&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.6",
+    "user_rating": 92,
+    "votes": 30035,
+    "release_date": "2019-05-14",
+    "release_year": "2019",
+    "runtime": 150,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_031",
+      "gen_006",
+      "gen_045"
+    ],
+    "language_ids": [
+      "lan_006",
+      "lan_023",
+      "lan_015"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_071"
+    ],
+    "actor_ids": [
+      "act_174",
+      "act_242",
+      "act_241"
+    ],
+    "studio_id": "stu_014",
+    "quality": "HD 1080p",
+    "view_count": 894824,
+    "like_count": 68535,
+    "trending_score": 86,
+    "ott_platform": "Netflix",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0034",
+    "type": "movie",
+    "title": "Movie 34",
+    "original_title": "Movie 34 (Original)",
+    "tagline": "The epic saga of Movie 34",
+    "overview": "Full story and description of Movie 34. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 34.",
+    "poster_path": "https://picsum.photos/seed/mov_0034_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0034_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2034&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.1",
+    "user_rating": 60,
+    "votes": 312788,
+    "release_date": "2020-08-18",
+    "release_year": "2020",
+    "runtime": 136,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_015"
+    ],
+    "language_ids": [
+      "lan_001"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_005"
+    ],
+    "actor_ids": [
+      "act_083",
+      "act_222",
+      "act_063",
+      "act_066",
+      "act_005",
+      "act_084"
+    ],
+    "studio_id": "stu_023",
+    "quality": "4K",
+    "view_count": 281288,
+    "like_count": 6150,
+    "trending_score": 21,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "New",
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0035",
+    "type": "movie",
+    "title": "Movie 35",
+    "original_title": "Movie 35 (Original)",
+    "tagline": "The epic saga of Movie 35",
+    "overview": "Full story and description of Movie 35. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 35.",
+    "poster_path": "https://picsum.photos/seed/mov_0035_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0035_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2035&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.7",
+    "user_rating": 82,
+    "votes": 421100,
+    "release_date": "2023-09-16",
+    "release_year": "2023",
+    "runtime": 142,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_014"
+    ],
+    "language_ids": [
+      "lan_024"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_047"
+    ],
+    "actor_ids": [
+      "act_231",
+      "act_051",
+      "act_038",
+      "act_020",
+      "act_145",
+      "act_015",
+      "act_136"
+    ],
+    "studio_id": "stu_035",
+    "quality": "4K",
+    "view_count": 994254,
+    "like_count": 18245,
+    "trending_score": 6,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0036",
+    "type": "movie",
+    "title": "Movie 36",
+    "original_title": "Movie 36 (Original)",
+    "tagline": "The epic saga of Movie 36",
+    "overview": "Full story and description of Movie 36. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 36.",
+    "poster_path": "https://picsum.photos/seed/mov_0036_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0036_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2036&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.5",
+    "user_rating": 93,
+    "votes": 320709,
+    "release_date": "2017-09-17",
+    "release_year": "2017",
+    "runtime": 96,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_024",
+      "gen_013"
+    ],
+    "language_ids": [
+      "lan_006"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_035"
+    ],
+    "actor_ids": [
+      "act_007",
+      "act_219",
+      "act_091",
+      "act_079",
+      "act_038",
+      "act_013",
+      "act_025"
+    ],
+    "studio_id": "stu_036",
+    "quality": "4K",
+    "view_count": 556003,
+    "like_count": 6242,
+    "trending_score": 92,
+    "ott_platform": "JioCinema",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0037",
+    "type": "movie",
+    "title": "Movie 37",
+    "original_title": "Movie 37 (Original)",
+    "tagline": "The epic saga of Movie 37",
+    "overview": "Full story and description of Movie 37. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 37.",
+    "poster_path": "https://picsum.photos/seed/mov_0037_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0037_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2037&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.5",
+    "user_rating": 69,
+    "votes": 290284,
+    "release_date": "2015-03-16",
+    "release_year": "2015",
+    "runtime": 139,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_048"
+    ],
+    "language_ids": [
+      "lan_015",
+      "lan_014"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_054"
+    ],
+    "actor_ids": [
+      "act_006",
+      "act_200",
+      "act_194",
+      "act_169",
+      "act_223",
+      "act_214",
+      "act_222"
+    ],
+    "studio_id": "stu_033",
+    "quality": "4K",
+    "view_count": 74918,
+    "like_count": 20536,
+    "trending_score": 17,
+    "ott_platform": "ZEE5",
+    "badges": []
+  },
+  {
+    "id": "mov_0038",
+    "type": "movie",
+    "title": "Movie 38",
+    "original_title": "Movie 38 (Original)",
+    "tagline": "The epic saga of Movie 38",
+    "overview": "Full story and description of Movie 38. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 38.",
+    "poster_path": "https://picsum.photos/seed/mov_0038_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0038_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2038&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.5",
+    "user_rating": 85,
+    "votes": 336831,
+    "release_date": "2015-06-15",
+    "release_year": "2015",
+    "runtime": 120,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_026",
+      "gen_009",
+      "gen_036"
+    ],
+    "language_ids": [
+      "lan_011",
+      "lan_024"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_037"
+    ],
+    "actor_ids": [
+      "act_059",
+      "act_071",
+      "act_055",
+      "act_024",
+      "act_117"
+    ],
+    "studio_id": "stu_044",
+    "quality": "HD 1080p",
+    "view_count": 449941,
+    "like_count": 5239,
+    "trending_score": 4,
+    "ott_platform": "Aha",
+    "badges": [
+      "Premium",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0039",
+    "type": "movie",
+    "title": "Movie 39",
+    "original_title": "Movie 39 (Original)",
+    "tagline": "The epic saga of Movie 39",
+    "overview": "Full story and description of Movie 39. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 39.",
+    "poster_path": "https://picsum.photos/seed/mov_0039_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0039_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2039&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.3",
+    "user_rating": 72,
+    "votes": 422770,
+    "release_date": "2016-04-11",
+    "release_year": "2016",
+    "runtime": 113,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_047"
+    ],
+    "language_ids": [
+      "lan_003",
+      "lan_005",
+      "lan_022"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_013"
+    ],
+    "actor_ids": [
+      "act_052",
+      "act_038",
+      "act_039",
+      "act_000",
+      "act_015",
+      "act_017",
+      "act_143"
+    ],
+    "studio_id": "stu_022",
+    "quality": "HD 1080p",
+    "view_count": 917173,
+    "like_count": 67029,
+    "trending_score": 71,
+    "ott_platform": "Netflix",
+    "badges": [
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0040",
+    "type": "movie",
+    "title": "Movie 40",
+    "original_title": "Movie 40 (Original)",
+    "tagline": "The epic saga of Movie 40",
+    "overview": "Full story and description of Movie 40. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 40.",
+    "poster_path": "https://picsum.photos/seed/mov_0040_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0040_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2040&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.8",
+    "user_rating": 81,
+    "votes": 480132,
+    "release_date": "2016-04-18",
+    "release_year": "2016",
+    "runtime": 150,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_046",
+      "gen_013"
+    ],
+    "language_ids": [
+      "lan_012"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_057"
+    ],
+    "actor_ids": [
+      "act_119",
+      "act_155",
+      "act_212",
+      "act_197",
+      "act_275"
+    ],
+    "studio_id": "stu_029",
+    "quality": "4K",
+    "view_count": 410784,
+    "like_count": 77949,
+    "trending_score": 17,
+    "ott_platform": "ZEE5",
+    "badges": []
+  },
+  {
+    "id": "mov_0041",
+    "type": "movie",
+    "title": "Movie 41",
+    "original_title": "Movie 41 (Original)",
+    "tagline": "The epic saga of Movie 41",
+    "overview": "Full story and description of Movie 41. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 41.",
+    "poster_path": "https://picsum.photos/seed/mov_0041_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0041_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2041&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.4",
+    "user_rating": 74,
+    "votes": 362098,
+    "release_date": "2023-04-16",
+    "release_year": "2023",
+    "runtime": 172,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_024",
+      "gen_010",
+      "gen_044"
+    ],
+    "language_ids": [
+      "lan_010",
+      "lan_011",
+      "lan_009"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_061"
+    ],
+    "actor_ids": [
+      "act_196",
+      "act_046",
+      "act_124",
+      "act_011",
+      "act_009",
+      "act_029",
+      "act_022"
+    ],
+    "studio_id": "stu_003",
+    "quality": "HD 1080p",
+    "view_count": 356674,
+    "like_count": 53428,
+    "trending_score": 23,
+    "ott_platform": "Disney+ Hotstar",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0042",
+    "type": "movie",
+    "title": "Movie 42",
+    "original_title": "Movie 42 (Original)",
+    "tagline": "The epic saga of Movie 42",
+    "overview": "Full story and description of Movie 42. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 42.",
+    "poster_path": "https://picsum.photos/seed/mov_0042_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0042_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2042&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.8",
+    "user_rating": 96,
+    "votes": 336812,
+    "release_date": "2017-01-18",
+    "release_year": "2017",
+    "runtime": 106,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_000",
+      "gen_028"
+    ],
+    "language_ids": [
+      "lan_002",
+      "lan_015",
+      "lan_016"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_050"
+    ],
+    "actor_ids": [
+      "act_076",
+      "act_203",
+      "act_167"
+    ],
+    "studio_id": "stu_031",
+    "quality": "HD 1080p",
+    "view_count": 885725,
+    "like_count": 92527,
+    "trending_score": 3,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0043",
+    "type": "movie",
+    "title": "Movie 43",
+    "original_title": "Movie 43 (Original)",
+    "tagline": "The epic saga of Movie 43",
+    "overview": "Full story and description of Movie 43. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 43.",
+    "poster_path": "https://picsum.photos/seed/mov_0043_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0043_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2043&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.6",
+    "user_rating": 83,
+    "votes": 338830,
+    "release_date": "2023-04-15",
+    "release_year": "2023",
+    "runtime": 167,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_018",
+      "gen_003",
+      "gen_021"
+    ],
+    "language_ids": [
+      "lan_007",
+      "lan_003",
+      "lan_010"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_081"
+    ],
+    "actor_ids": [
+      "act_135",
+      "act_174",
+      "act_052",
+      "act_046",
+      "act_047",
+      "act_134"
+    ],
+    "studio_id": "stu_046",
+    "quality": "HD 1080p",
+    "view_count": 313778,
+    "like_count": 19834,
+    "trending_score": 35,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0044",
+    "type": "movie",
+    "title": "Movie 44",
+    "original_title": "Movie 44 (Original)",
+    "tagline": "The epic saga of Movie 44",
+    "overview": "Full story and description of Movie 44. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 44.",
+    "poster_path": "https://picsum.photos/seed/mov_0044_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0044_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2044&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "9.0",
+    "user_rating": 66,
+    "votes": 350769,
+    "release_date": "2018-02-12",
+    "release_year": "2018",
+    "runtime": 121,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_045"
+    ],
+    "language_ids": [
+      "lan_000"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_038"
+    ],
+    "actor_ids": [
+      "act_117",
+      "act_183",
+      "act_180",
+      "act_158",
+      "act_152",
+      "act_182",
+      "act_194",
+      "act_162"
+    ],
+    "studio_id": "stu_025",
+    "quality": "4K",
+    "view_count": 597033,
+    "like_count": 80329,
+    "trending_score": 94,
+    "ott_platform": "Aha",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0045",
+    "type": "movie",
+    "title": "Movie 45",
+    "original_title": "Movie 45 (Original)",
+    "tagline": "The epic saga of Movie 45",
+    "overview": "Full story and description of Movie 45. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 45.",
+    "poster_path": "https://picsum.photos/seed/mov_0045_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0045_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2045&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.9",
+    "user_rating": 63,
+    "votes": 168433,
+    "release_date": "2022-07-19",
+    "release_year": "2022",
+    "runtime": 104,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_016"
+    ],
+    "language_ids": [
+      "lan_003",
+      "lan_019"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_022"
+    ],
+    "actor_ids": [
+      "act_118",
+      "act_116",
+      "act_125",
+      "act_037"
+    ],
+    "studio_id": "stu_001",
+    "quality": "4K",
+    "view_count": 967765,
+    "like_count": 27760,
+    "trending_score": 38,
+    "ott_platform": "JioCinema",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0046",
+    "type": "movie",
+    "title": "Movie 46",
+    "original_title": "Movie 46 (Original)",
+    "tagline": "The epic saga of Movie 46",
+    "overview": "Full story and description of Movie 46. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 46.",
+    "poster_path": "https://picsum.photos/seed/mov_0046_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0046_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2046&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.8",
+    "user_rating": 80,
+    "votes": 488000,
+    "release_date": "2023-07-14",
+    "release_year": "2023",
+    "runtime": 120,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_004",
+      "gen_003",
+      "gen_014"
+    ],
+    "language_ids": [
+      "lan_020",
+      "lan_024"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_072"
+    ],
+    "actor_ids": [
+      "act_005",
+      "act_167",
+      "act_003"
+    ],
+    "studio_id": "stu_032",
+    "quality": "HD 1080p",
+    "view_count": 745994,
+    "like_count": 16046,
+    "trending_score": 13,
+    "ott_platform": "Prime Video",
+    "badges": []
+  },
+  {
+    "id": "mov_0047",
+    "type": "movie",
+    "title": "Movie 47",
+    "original_title": "Movie 47 (Original)",
+    "tagline": "The epic saga of Movie 47",
+    "overview": "Full story and description of Movie 47. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 47.",
+    "poster_path": "https://picsum.photos/seed/mov_0047_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0047_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2047&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.3",
+    "user_rating": 61,
+    "votes": 285812,
+    "release_date": "2020-08-12",
+    "release_year": "2020",
+    "runtime": 100,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_000",
+      "gen_006"
+    ],
+    "language_ids": [
+      "lan_000",
+      "lan_007"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_040"
+    ],
+    "actor_ids": [
+      "act_188",
+      "act_009",
+      "act_133",
+      "act_131",
+      "act_011"
+    ],
+    "studio_id": "stu_017",
+    "quality": "HD 1080p",
+    "view_count": 854977,
+    "like_count": 85029,
+    "trending_score": 94,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "Trending",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0048",
+    "type": "movie",
+    "title": "Movie 48",
+    "original_title": "Movie 48 (Original)",
+    "tagline": "The epic saga of Movie 48",
+    "overview": "Full story and description of Movie 48. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 48.",
+    "poster_path": "https://picsum.photos/seed/mov_0048_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0048_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2048&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.8",
+    "user_rating": 64,
+    "votes": 3714,
+    "release_date": "2019-02-15",
+    "release_year": "2019",
+    "runtime": 173,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_018",
+      "gen_013"
+    ],
+    "language_ids": [
+      "lan_013",
+      "lan_010"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_080"
+    ],
+    "actor_ids": [
+      "act_173",
+      "act_021",
+      "act_141",
+      "act_000",
+      "act_013",
+      "act_049",
+      "act_054"
+    ],
+    "studio_id": "stu_019",
+    "quality": "4K",
+    "view_count": 828483,
+    "like_count": 22023,
+    "trending_score": 61,
+    "ott_platform": "JioCinema",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0049",
+    "type": "movie",
+    "title": "Movie 49",
+    "original_title": "Movie 49 (Original)",
+    "tagline": "The epic saga of Movie 49",
+    "overview": "Full story and description of Movie 49. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 49.",
+    "poster_path": "https://picsum.photos/seed/mov_0049_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0049_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2049&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.4",
+    "user_rating": 91,
+    "votes": 241530,
+    "release_date": "2023-06-19",
+    "release_year": "2023",
+    "runtime": 122,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_046",
+      "gen_018"
+    ],
+    "language_ids": [
+      "lan_015",
+      "lan_000",
+      "lan_014"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_050"
+    ],
+    "actor_ids": [
+      "act_046",
+      "act_008",
+      "act_179",
+      "act_152"
+    ],
+    "studio_id": "stu_019",
+    "quality": "4K",
+    "view_count": 408325,
+    "like_count": 30012,
+    "trending_score": 66,
+    "ott_platform": "Aha",
+    "badges": []
+  },
+  {
+    "id": "mov_0050",
+    "type": "movie",
+    "title": "Movie 50",
+    "original_title": "Movie 50 (Original)",
+    "tagline": "The epic saga of Movie 50",
+    "overview": "Full story and description of Movie 50. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 50.",
+    "poster_path": "https://picsum.photos/seed/mov_0050_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0050_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2050&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.9",
+    "user_rating": 66,
+    "votes": 308825,
+    "release_date": "2021-06-18",
+    "release_year": "2021",
+    "runtime": 161,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_017",
+      "gen_048",
+      "gen_013"
+    ],
+    "language_ids": [
+      "lan_018"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_017"
+    ],
+    "actor_ids": [
+      "act_170",
+      "act_154",
+      "act_194",
+      "act_155",
+      "act_196",
+      "act_213",
+      "act_195",
+      "act_185"
+    ],
+    "studio_id": "stu_013",
+    "quality": "4K",
+    "view_count": 883012,
+    "like_count": 65142,
+    "trending_score": 94,
+    "ott_platform": "Aha",
+    "badges": []
+  },
+  {
+    "id": "mov_0051",
+    "type": "movie",
+    "title": "Movie 51",
+    "original_title": "Movie 51 (Original)",
+    "tagline": "The epic saga of Movie 51",
+    "overview": "Full story and description of Movie 51. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 51.",
+    "poster_path": "https://picsum.photos/seed/mov_0051_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0051_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2051&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.0",
+    "user_rating": 88,
+    "votes": 401044,
+    "release_date": "2018-07-17",
+    "release_year": "2018",
+    "runtime": 98,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_003"
+    ],
+    "language_ids": [
+      "lan_006",
+      "lan_003"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_001"
+    ],
+    "actor_ids": [
+      "act_046",
+      "act_266",
+      "act_128",
+      "act_038",
+      "act_060"
+    ],
+    "studio_id": "stu_046",
+    "quality": "4K",
+    "view_count": 688496,
+    "like_count": 50641,
+    "trending_score": 49,
+    "ott_platform": "Netflix",
+    "badges": [
+      "New",
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0052",
+    "type": "movie",
+    "title": "Movie 52",
+    "original_title": "Movie 52 (Original)",
+    "tagline": "The epic saga of Movie 52",
+    "overview": "Full story and description of Movie 52. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 52.",
+    "poster_path": "https://picsum.photos/seed/mov_0052_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0052_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2052&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.6",
+    "user_rating": 99,
+    "votes": 26036,
+    "release_date": "2022-07-17",
+    "release_year": "2022",
+    "runtime": 149,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_025",
+      "gen_002"
+    ],
+    "language_ids": [
+      "lan_000",
+      "lan_009",
+      "lan_020"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_083"
+    ],
+    "actor_ids": [
+      "act_240",
+      "act_152",
+      "act_160",
+      "act_170",
+      "act_155",
+      "act_066"
+    ],
+    "studio_id": "stu_009",
+    "quality": "4K",
+    "view_count": 749640,
+    "like_count": 64723,
+    "trending_score": 97,
+    "ott_platform": "Aha",
+    "badges": [
+      "New",
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0053",
+    "type": "movie",
+    "title": "Movie 53",
+    "original_title": "Movie 53 (Original)",
+    "tagline": "The epic saga of Movie 53",
+    "overview": "Full story and description of Movie 53. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 53.",
+    "poster_path": "https://picsum.photos/seed/mov_0053_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0053_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2053&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.9",
+    "user_rating": 89,
+    "votes": 187675,
+    "release_date": "2015-04-12",
+    "release_year": "2015",
+    "runtime": 168,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_046",
+      "gen_024"
+    ],
+    "language_ids": [
+      "lan_015",
+      "lan_007",
+      "lan_009"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_049"
+    ],
+    "actor_ids": [
+      "act_194",
+      "act_111",
+      "act_119"
+    ],
+    "studio_id": "stu_020",
+    "quality": "HD 1080p",
+    "view_count": 324620,
+    "like_count": 62727,
+    "trending_score": 64,
+    "ott_platform": "Aha",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0054",
+    "type": "movie",
+    "title": "Movie 54",
+    "original_title": "Movie 54 (Original)",
+    "tagline": "The epic saga of Movie 54",
+    "overview": "Full story and description of Movie 54. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 54.",
+    "poster_path": "https://picsum.photos/seed/mov_0054_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0054_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2054&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.0",
+    "user_rating": 90,
+    "votes": 273308,
+    "release_date": "2019-09-12",
+    "release_year": "2019",
+    "runtime": 106,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_017"
+    ],
+    "language_ids": [
+      "lan_015",
+      "lan_005"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_087"
+    ],
+    "actor_ids": [
+      "act_131",
+      "act_258",
+      "act_004",
+      "act_114",
+      "act_070"
+    ],
+    "studio_id": "stu_046",
+    "quality": "HD 1080p",
+    "view_count": 532062,
+    "like_count": 43746,
+    "trending_score": 10,
+    "ott_platform": "JioCinema",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0055",
+    "type": "movie",
+    "title": "Movie 55",
+    "original_title": "Movie 55 (Original)",
+    "tagline": "The epic saga of Movie 55",
+    "overview": "Full story and description of Movie 55. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 55.",
+    "poster_path": "https://picsum.photos/seed/mov_0055_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0055_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2055&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.7",
+    "user_rating": 87,
+    "votes": 269705,
+    "release_date": "2024-08-17",
+    "release_year": "2024",
+    "runtime": 97,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_042",
+      "gen_020",
+      "gen_041"
+    ],
+    "language_ids": [
+      "lan_022",
+      "lan_000",
+      "lan_019"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_011"
+    ],
+    "actor_ids": [
+      "act_207",
+      "act_241",
+      "act_179",
+      "act_227"
+    ],
+    "studio_id": "stu_016",
+    "quality": "HD 1080p",
+    "view_count": 519228,
+    "like_count": 92819,
+    "trending_score": 1,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0056",
+    "type": "movie",
+    "title": "Movie 56",
+    "original_title": "Movie 56 (Original)",
+    "tagline": "The epic saga of Movie 56",
+    "overview": "Full story and description of Movie 56. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 56.",
+    "poster_path": "https://picsum.photos/seed/mov_0056_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0056_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2056&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.9",
+    "user_rating": 71,
+    "votes": 477617,
+    "release_date": "2024-08-16",
+    "release_year": "2024",
+    "runtime": 108,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_023",
+      "gen_019",
+      "gen_015"
+    ],
+    "language_ids": [
+      "lan_000",
+      "lan_022",
+      "lan_004"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_011"
+    ],
+    "actor_ids": [
+      "act_234",
+      "act_295",
+      "act_266",
+      "act_283"
+    ],
+    "studio_id": "stu_024",
+    "quality": "HD 1080p",
+    "view_count": 805213,
+    "like_count": 17611,
+    "trending_score": 63,
+    "ott_platform": "Netflix",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0057",
+    "type": "movie",
+    "title": "Movie 57",
+    "original_title": "Movie 57 (Original)",
+    "tagline": "The epic saga of Movie 57",
+    "overview": "Full story and description of Movie 57. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 57.",
+    "poster_path": "https://picsum.photos/seed/mov_0057_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0057_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2057&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.6",
+    "user_rating": 64,
+    "votes": 117285,
+    "release_date": "2018-01-18",
+    "release_year": "2018",
+    "runtime": 152,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_016",
+      "gen_031",
+      "gen_049"
+    ],
+    "language_ids": [
+      "lan_009"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_077"
+    ],
+    "actor_ids": [
+      "act_079",
+      "act_006",
+      "act_047",
+      "act_024",
+      "act_002",
+      "act_018"
+    ],
+    "studio_id": "stu_027",
+    "quality": "4K",
+    "view_count": 981397,
+    "like_count": 51867,
+    "trending_score": 50,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0058",
+    "type": "movie",
+    "title": "Movie 58",
+    "original_title": "Movie 58 (Original)",
+    "tagline": "The epic saga of Movie 58",
+    "overview": "Full story and description of Movie 58. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 58.",
+    "poster_path": "https://picsum.photos/seed/mov_0058_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0058_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2058&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.6",
+    "user_rating": 89,
+    "votes": 117099,
+    "release_date": "2015-07-11",
+    "release_year": "2015",
+    "runtime": 99,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_000",
+      "gen_008"
+    ],
+    "language_ids": [
+      "lan_011",
+      "lan_001",
+      "lan_003"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_003"
+    ],
+    "actor_ids": [
+      "act_045",
+      "act_154",
+      "act_062",
+      "act_129",
+      "act_007"
+    ],
+    "studio_id": "stu_045",
+    "quality": "4K",
+    "view_count": 522603,
+    "like_count": 39086,
+    "trending_score": 3,
+    "ott_platform": "Aha",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0059",
+    "type": "movie",
+    "title": "Movie 59",
+    "original_title": "Movie 59 (Original)",
+    "tagline": "The epic saga of Movie 59",
+    "overview": "Full story and description of Movie 59. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 59.",
+    "poster_path": "https://picsum.photos/seed/mov_0059_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0059_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2059&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.2",
+    "user_rating": 78,
+    "votes": 367596,
+    "release_date": "2021-04-15",
+    "release_year": "2021",
+    "runtime": 151,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_003"
+    ],
+    "language_ids": [
+      "lan_014",
+      "lan_006",
+      "lan_013"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_062"
+    ],
+    "actor_ids": [
+      "act_006",
+      "act_014",
+      "act_208",
+      "act_299"
+    ],
+    "studio_id": "stu_045",
+    "quality": "4K",
+    "view_count": 546760,
+    "like_count": 84644,
+    "trending_score": 76,
+    "ott_platform": "ZEE5",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0060",
+    "type": "movie",
+    "title": "Movie 60",
+    "original_title": "Movie 60 (Original)",
+    "tagline": "The epic saga of Movie 60",
+    "overview": "Full story and description of Movie 60. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 60.",
+    "poster_path": "https://picsum.photos/seed/mov_0060_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0060_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2060&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.7",
+    "user_rating": 96,
+    "votes": 382304,
+    "release_date": "2017-07-12",
+    "release_year": "2017",
+    "runtime": 130,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_023"
+    ],
+    "language_ids": [
+      "lan_010",
+      "lan_005",
+      "lan_004"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_065"
+    ],
+    "actor_ids": [
+      "act_272",
+      "act_121",
+      "act_079",
+      "act_149",
+      "act_080",
+      "act_114",
+      "act_127",
+      "act_106"
+    ],
+    "studio_id": "stu_048",
+    "quality": "HD 1080p",
+    "view_count": 837975,
+    "like_count": 53615,
+    "trending_score": 72,
+    "ott_platform": "ZEE5",
+    "badges": []
+  },
+  {
+    "id": "mov_0061",
+    "type": "movie",
+    "title": "Movie 61",
+    "original_title": "Movie 61 (Original)",
+    "tagline": "The epic saga of Movie 61",
+    "overview": "Full story and description of Movie 61. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 61.",
+    "poster_path": "https://picsum.photos/seed/mov_0061_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0061_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2061&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.6",
+    "user_rating": 83,
+    "votes": 95037,
+    "release_date": "2015-07-14",
+    "release_year": "2015",
+    "runtime": 113,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_004"
+    ],
+    "language_ids": [
+      "lan_013",
+      "lan_016"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_007"
+    ],
+    "actor_ids": [
+      "act_114",
+      "act_246",
+      "act_078"
+    ],
+    "studio_id": "stu_025",
+    "quality": "4K",
+    "view_count": 979466,
+    "like_count": 25912,
+    "trending_score": 30,
+    "ott_platform": "Aha",
+    "badges": []
+  },
+  {
+    "id": "mov_0062",
+    "type": "movie",
+    "title": "Movie 62",
+    "original_title": "Movie 62 (Original)",
+    "tagline": "The epic saga of Movie 62",
+    "overview": "Full story and description of Movie 62. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 62.",
+    "poster_path": "https://picsum.photos/seed/mov_0062_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0062_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2062&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.2",
+    "user_rating": 87,
+    "votes": 2272,
+    "release_date": "2018-01-16",
+    "release_year": "2018",
+    "runtime": 113,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_030"
+    ],
+    "language_ids": [
+      "lan_001"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_004"
+    ],
+    "actor_ids": [
+      "act_208",
+      "act_121",
+      "act_022",
+      "act_151",
+      "act_051",
+      "act_026",
+      "act_131",
+      "act_133"
+    ],
+    "studio_id": "stu_005",
+    "quality": "4K",
+    "view_count": 988313,
+    "like_count": 54074,
+    "trending_score": 51,
+    "ott_platform": "Aha",
+    "badges": []
+  },
+  {
+    "id": "mov_0063",
+    "type": "movie",
+    "title": "Movie 63",
+    "original_title": "Movie 63 (Original)",
+    "tagline": "The epic saga of Movie 63",
+    "overview": "Full story and description of Movie 63. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 63.",
+    "poster_path": "https://picsum.photos/seed/mov_0063_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0063_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2063&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.8",
+    "user_rating": 68,
+    "votes": 54141,
+    "release_date": "2024-01-18",
+    "release_year": "2024",
+    "runtime": 178,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_013",
+      "gen_009"
+    ],
+    "language_ids": [
+      "lan_014",
+      "lan_016"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_050"
+    ],
+    "actor_ids": [
+      "act_253",
+      "act_176",
+      "act_200",
+      "act_162",
+      "act_195",
+      "act_207"
+    ],
+    "studio_id": "stu_004",
+    "quality": "HD 1080p",
+    "view_count": 543540,
+    "like_count": 58143,
+    "trending_score": 3,
+    "ott_platform": "ZEE5",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0064",
+    "type": "movie",
+    "title": "Movie 64",
+    "original_title": "Movie 64 (Original)",
+    "tagline": "The epic saga of Movie 64",
+    "overview": "Full story and description of Movie 64. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 64.",
+    "poster_path": "https://picsum.photos/seed/mov_0064_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0064_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2064&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.1",
+    "user_rating": 84,
+    "votes": 288170,
+    "release_date": "2017-04-16",
+    "release_year": "2017",
+    "runtime": 113,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_004",
+      "gen_017",
+      "gen_003"
+    ],
+    "language_ids": [
+      "lan_011",
+      "lan_012",
+      "lan_018"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_073"
+    ],
+    "actor_ids": [
+      "act_198",
+      "act_243",
+      "act_159",
+      "act_189",
+      "act_221",
+      "act_178",
+      "act_222"
+    ],
+    "studio_id": "stu_049",
+    "quality": "HD 1080p",
+    "view_count": 894968,
+    "like_count": 36574,
+    "trending_score": 4,
+    "ott_platform": "Aha",
+    "badges": []
+  },
+  {
+    "id": "mov_0065",
+    "type": "movie",
+    "title": "Movie 65",
+    "original_title": "Movie 65 (Original)",
+    "tagline": "The epic saga of Movie 65",
+    "overview": "Full story and description of Movie 65. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 65.",
+    "poster_path": "https://picsum.photos/seed/mov_0065_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0065_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2065&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.6",
+    "user_rating": 66,
+    "votes": 478303,
+    "release_date": "2018-06-19",
+    "release_year": "2018",
+    "runtime": 177,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_044",
+      "gen_025",
+      "gen_001"
+    ],
+    "language_ids": [
+      "lan_002"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_001"
+    ],
+    "actor_ids": [
+      "act_171",
+      "act_169",
+      "act_265",
+      "act_221",
+      "act_193"
+    ],
+    "studio_id": "stu_033",
+    "quality": "HD 1080p",
+    "view_count": 159816,
+    "like_count": 10767,
+    "trending_score": 98,
+    "ott_platform": "Sony LIV",
+    "badges": []
+  },
+  {
+    "id": "mov_0066",
+    "type": "movie",
+    "title": "Movie 66",
+    "original_title": "Movie 66 (Original)",
+    "tagline": "The epic saga of Movie 66",
+    "overview": "Full story and description of Movie 66. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 66.",
+    "poster_path": "https://picsum.photos/seed/mov_0066_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0066_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2066&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.1",
+    "user_rating": 73,
+    "votes": 213946,
+    "release_date": "2018-06-17",
+    "release_year": "2018",
+    "runtime": 160,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_010",
+      "gen_028"
+    ],
+    "language_ids": [
+      "lan_012",
+      "lan_010"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_047"
+    ],
+    "actor_ids": [
+      "act_094",
+      "act_042",
+      "act_017",
+      "act_267",
+      "act_161",
+      "act_223",
+      "act_158"
+    ],
+    "studio_id": "stu_023",
+    "quality": "4K",
+    "view_count": 706811,
+    "like_count": 95128,
+    "trending_score": 42,
+    "ott_platform": "Aha",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0067",
+    "type": "movie",
+    "title": "Movie 67",
+    "original_title": "Movie 67 (Original)",
+    "tagline": "The epic saga of Movie 67",
+    "overview": "Full story and description of Movie 67. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 67.",
+    "poster_path": "https://picsum.photos/seed/mov_0067_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0067_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2067&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.9",
+    "user_rating": 73,
+    "votes": 87651,
+    "release_date": "2024-04-10",
+    "release_year": "2024",
+    "runtime": 153,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_019"
+    ],
+    "language_ids": [
+      "lan_023",
+      "lan_014"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_057"
+    ],
+    "actor_ids": [
+      "act_236",
+      "act_069",
+      "act_048",
+      "act_045",
+      "act_266",
+      "act_055",
+      "act_247",
+      "act_041"
+    ],
+    "studio_id": "stu_049",
+    "quality": "HD 1080p",
+    "view_count": 619670,
+    "like_count": 97470,
+    "trending_score": 69,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "Trending",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0068",
+    "type": "movie",
+    "title": "Movie 68",
+    "original_title": "Movie 68 (Original)",
+    "tagline": "The epic saga of Movie 68",
+    "overview": "Full story and description of Movie 68. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 68.",
+    "poster_path": "https://picsum.photos/seed/mov_0068_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0068_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2068&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.3",
+    "user_rating": 61,
+    "votes": 75959,
+    "release_date": "2021-04-19",
+    "release_year": "2021",
+    "runtime": 99,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_006",
+      "gen_005",
+      "gen_029"
+    ],
+    "language_ids": [
+      "lan_013",
+      "lan_003"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_038"
+    ],
+    "actor_ids": [
+      "act_127",
+      "act_071",
+      "act_021",
+      "act_014"
+    ],
+    "studio_id": "stu_031",
+    "quality": "4K",
+    "view_count": 359528,
+    "like_count": 63610,
+    "trending_score": 16,
+    "ott_platform": "Disney+ Hotstar",
+    "badges": [
+      "Premium",
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0069",
+    "type": "movie",
+    "title": "Movie 69",
+    "original_title": "Movie 69 (Original)",
+    "tagline": "The epic saga of Movie 69",
+    "overview": "Full story and description of Movie 69. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 69.",
+    "poster_path": "https://picsum.photos/seed/mov_0069_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0069_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2069&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.8",
+    "user_rating": 74,
+    "votes": 410243,
+    "release_date": "2023-08-15",
+    "release_year": "2023",
+    "runtime": 172,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_003"
+    ],
+    "language_ids": [
+      "lan_021"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_000"
+    ],
+    "actor_ids": [
+      "act_169",
+      "act_074",
+      "act_091",
+      "act_015",
+      "act_000",
+      "act_057",
+      "act_029"
+    ],
+    "studio_id": "stu_033",
+    "quality": "HD 1080p",
+    "view_count": 922779,
+    "like_count": 6991,
+    "trending_score": 63,
+    "ott_platform": "ZEE5",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0070",
+    "type": "movie",
+    "title": "Movie 70",
+    "original_title": "Movie 70 (Original)",
+    "tagline": "The epic saga of Movie 70",
+    "overview": "Full story and description of Movie 70. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 70.",
+    "poster_path": "https://picsum.photos/seed/mov_0070_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0070_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2070&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.7",
+    "user_rating": 71,
+    "votes": 428413,
+    "release_date": "2019-04-16",
+    "release_year": "2019",
+    "runtime": 99,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_017",
+      "gen_041"
+    ],
+    "language_ids": [
+      "lan_020"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_000"
+    ],
+    "actor_ids": [
+      "act_114",
+      "act_171",
+      "act_269",
+      "act_156",
+      "act_168"
+    ],
+    "studio_id": "stu_046",
+    "quality": "4K",
+    "view_count": 135376,
+    "like_count": 75690,
+    "trending_score": 36,
+    "ott_platform": "Disney+ Hotstar",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0071",
+    "type": "movie",
+    "title": "Movie 71",
+    "original_title": "Movie 71 (Original)",
+    "tagline": "The epic saga of Movie 71",
+    "overview": "Full story and description of Movie 71. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 71.",
+    "poster_path": "https://picsum.photos/seed/mov_0071_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0071_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2071&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.0",
+    "user_rating": 85,
+    "votes": 431932,
+    "release_date": "2016-05-17",
+    "release_year": "2016",
+    "runtime": 94,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_025"
+    ],
+    "language_ids": [
+      "lan_000",
+      "lan_023",
+      "lan_020"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_097"
+    ],
+    "actor_ids": [
+      "act_048",
+      "act_278",
+      "act_090",
+      "act_093",
+      "act_080"
+    ],
+    "studio_id": "stu_031",
+    "quality": "HD 1080p",
+    "view_count": 102031,
+    "like_count": 47041,
+    "trending_score": 69,
+    "ott_platform": "Aha",
+    "badges": [
+      "Trending",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0072",
+    "type": "movie",
+    "title": "Movie 72",
+    "original_title": "Movie 72 (Original)",
+    "tagline": "The epic saga of Movie 72",
+    "overview": "Full story and description of Movie 72. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 72.",
+    "poster_path": "https://picsum.photos/seed/mov_0072_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0072_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2072&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.4",
+    "user_rating": 95,
+    "votes": 78502,
+    "release_date": "2022-09-19",
+    "release_year": "2022",
+    "runtime": 170,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_014"
+    ],
+    "language_ids": [
+      "lan_010",
+      "lan_003",
+      "lan_022"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_012"
+    ],
+    "actor_ids": [
+      "act_230",
+      "act_037",
+      "act_152",
+      "act_015",
+      "act_217",
+      "act_083",
+      "act_157"
+    ],
+    "studio_id": "stu_038",
+    "quality": "4K",
+    "view_count": 142218,
+    "like_count": 8849,
+    "trending_score": 62,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0073",
+    "type": "movie",
+    "title": "Movie 73",
+    "original_title": "Movie 73 (Original)",
+    "tagline": "The epic saga of Movie 73",
+    "overview": "Full story and description of Movie 73. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 73.",
+    "poster_path": "https://picsum.photos/seed/mov_0073_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0073_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2073&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.9",
+    "user_rating": 84,
+    "votes": 307028,
+    "release_date": "2016-01-18",
+    "release_year": "2016",
+    "runtime": 162,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_007",
+      "gen_000"
+    ],
+    "language_ids": [
+      "lan_005",
+      "lan_012"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_035"
+    ],
+    "actor_ids": [
+      "act_257",
+      "act_080",
+      "act_007",
+      "act_049",
+      "act_000",
+      "act_051"
+    ],
+    "studio_id": "stu_047",
+    "quality": "HD 1080p",
+    "view_count": 425114,
+    "like_count": 87139,
+    "trending_score": 23,
+    "ott_platform": "Aha",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0074",
+    "type": "movie",
+    "title": "Movie 74",
+    "original_title": "Movie 74 (Original)",
+    "tagline": "The epic saga of Movie 74",
+    "overview": "Full story and description of Movie 74. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 74.",
+    "poster_path": "https://picsum.photos/seed/mov_0074_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0074_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2074&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.5",
+    "user_rating": 66,
+    "votes": 487927,
+    "release_date": "2016-09-17",
+    "release_year": "2016",
+    "runtime": 124,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_017",
+      "gen_016"
+    ],
+    "language_ids": [
+      "lan_010"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_069"
+    ],
+    "actor_ids": [
+      "act_299",
+      "act_052",
+      "act_009"
+    ],
+    "studio_id": "stu_043",
+    "quality": "HD 1080p",
+    "view_count": 79451,
+    "like_count": 67918,
+    "trending_score": 82,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "Trending",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0075",
+    "type": "movie",
+    "title": "Movie 75",
+    "original_title": "Movie 75 (Original)",
+    "tagline": "The epic saga of Movie 75",
+    "overview": "Full story and description of Movie 75. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 75.",
+    "poster_path": "https://picsum.photos/seed/mov_0075_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0075_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2075&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.0",
+    "user_rating": 88,
+    "votes": 104426,
+    "release_date": "2020-07-18",
+    "release_year": "2020",
+    "runtime": 159,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_011"
+    ],
+    "language_ids": [
+      "lan_015"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_054"
+    ],
+    "actor_ids": [
+      "act_136",
+      "act_014",
+      "act_165",
+      "act_053",
+      "act_112",
+      "act_008"
+    ],
+    "studio_id": "stu_024",
+    "quality": "HD 1080p",
+    "view_count": 644685,
+    "like_count": 25841,
+    "trending_score": 15,
+    "ott_platform": "Disney+ Hotstar",
+    "badges": [
+      "Trending",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0076",
+    "type": "movie",
+    "title": "Movie 76",
+    "original_title": "Movie 76 (Original)",
+    "tagline": "The epic saga of Movie 76",
+    "overview": "Full story and description of Movie 76. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 76.",
+    "poster_path": "https://picsum.photos/seed/mov_0076_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0076_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2076&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.1",
+    "user_rating": 82,
+    "votes": 447566,
+    "release_date": "2018-06-18",
+    "release_year": "2018",
+    "runtime": 148,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_031",
+      "gen_003",
+      "gen_023"
+    ],
+    "language_ids": [
+      "lan_020",
+      "lan_023",
+      "lan_002"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_061"
+    ],
+    "actor_ids": [
+      "act_008",
+      "act_128",
+      "act_079",
+      "act_104",
+      "act_027",
+      "act_253",
+      "act_169",
+      "act_209"
+    ],
+    "studio_id": "stu_025",
+    "quality": "4K",
+    "view_count": 332898,
+    "like_count": 90778,
+    "trending_score": 37,
+    "ott_platform": "JioCinema",
+    "badges": []
+  },
+  {
+    "id": "mov_0077",
+    "type": "movie",
+    "title": "Movie 77",
+    "original_title": "Movie 77 (Original)",
+    "tagline": "The epic saga of Movie 77",
+    "overview": "Full story and description of Movie 77. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 77.",
+    "poster_path": "https://picsum.photos/seed/mov_0077_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0077_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2077&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.4",
+    "user_rating": 77,
+    "votes": 475682,
+    "release_date": "2023-03-14",
+    "release_year": "2023",
+    "runtime": 177,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_039",
+      "gen_018",
+      "gen_007"
+    ],
+    "language_ids": [
+      "lan_017"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_026"
+    ],
+    "actor_ids": [
+      "act_200",
+      "act_060",
+      "act_126"
+    ],
+    "studio_id": "stu_025",
+    "quality": "HD 1080p",
+    "view_count": 978505,
+    "like_count": 93314,
+    "trending_score": 18,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "Trending",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0078",
+    "type": "movie",
+    "title": "Movie 78",
+    "original_title": "Movie 78 (Original)",
+    "tagline": "The epic saga of Movie 78",
+    "overview": "Full story and description of Movie 78. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 78.",
+    "poster_path": "https://picsum.photos/seed/mov_0078_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0078_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2078&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.0",
+    "user_rating": 95,
+    "votes": 273070,
+    "release_date": "2017-05-17",
+    "release_year": "2017",
+    "runtime": 115,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_000",
+      "gen_010"
+    ],
+    "language_ids": [
+      "lan_007",
+      "lan_000",
+      "lan_014"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_093"
+    ],
+    "actor_ids": [
+      "act_270",
+      "act_156",
+      "act_152",
+      "act_155",
+      "act_153"
+    ],
+    "studio_id": "stu_006",
+    "quality": "HD 1080p",
+    "view_count": 96984,
+    "like_count": 6237,
+    "trending_score": 18,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0079",
+    "type": "movie",
+    "title": "Movie 79",
+    "original_title": "Movie 79 (Original)",
+    "tagline": "The epic saga of Movie 79",
+    "overview": "Full story and description of Movie 79. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 79.",
+    "poster_path": "https://picsum.photos/seed/mov_0079_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0079_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2079&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.0",
+    "user_rating": 95,
+    "votes": 238853,
+    "release_date": "2018-06-16",
+    "release_year": "2018",
+    "runtime": 152,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_003"
+    ],
+    "language_ids": [
+      "lan_002",
+      "lan_022",
+      "lan_014"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_090"
+    ],
+    "actor_ids": [
+      "act_052",
+      "act_114",
+      "act_121",
+      "act_268",
+      "act_217",
+      "act_174",
+      "act_218"
+    ],
+    "studio_id": "stu_033",
+    "quality": "HD 1080p",
+    "view_count": 953327,
+    "like_count": 21828,
+    "trending_score": 33,
+    "ott_platform": "Aha",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0080",
+    "type": "movie",
+    "title": "Movie 80",
+    "original_title": "Movie 80 (Original)",
+    "tagline": "The epic saga of Movie 80",
+    "overview": "Full story and description of Movie 80. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 80.",
+    "poster_path": "https://picsum.photos/seed/mov_0080_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0080_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2080&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.6",
+    "user_rating": 63,
+    "votes": 251913,
+    "release_date": "2016-04-14",
+    "release_year": "2016",
+    "runtime": 162,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_012"
+    ],
+    "language_ids": [
+      "lan_022",
+      "lan_015"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_019"
+    ],
+    "actor_ids": [
+      "act_227",
+      "act_277",
+      "act_168",
+      "act_175",
+      "act_182",
+      "act_197",
+      "act_207"
+    ],
+    "studio_id": "stu_040",
+    "quality": "4K",
+    "view_count": 238858,
+    "like_count": 16923,
+    "trending_score": 80,
+    "ott_platform": "JioCinema",
+    "badges": []
+  },
+  {
+    "id": "mov_0081",
+    "type": "movie",
+    "title": "Movie 81",
+    "original_title": "Movie 81 (Original)",
+    "tagline": "The epic saga of Movie 81",
+    "overview": "Full story and description of Movie 81. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 81.",
+    "poster_path": "https://picsum.photos/seed/mov_0081_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0081_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2081&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.2",
+    "user_rating": 72,
+    "votes": 367914,
+    "release_date": "2022-07-10",
+    "release_year": "2022",
+    "runtime": 125,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_006",
+      "gen_038",
+      "gen_003"
+    ],
+    "language_ids": [
+      "lan_004"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_055"
+    ],
+    "actor_ids": [
+      "act_093",
+      "act_114",
+      "act_271",
+      "act_151",
+      "act_094",
+      "act_182",
+      "act_115"
+    ],
+    "studio_id": "stu_044",
+    "quality": "HD 1080p",
+    "view_count": 383561,
+    "like_count": 68451,
+    "trending_score": 100,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0082",
+    "type": "movie",
+    "title": "Movie 82",
+    "original_title": "Movie 82 (Original)",
+    "tagline": "The epic saga of Movie 82",
+    "overview": "Full story and description of Movie 82. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 82.",
+    "poster_path": "https://picsum.photos/seed/mov_0082_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0082_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2082&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.5",
+    "user_rating": 85,
+    "votes": 485593,
+    "release_date": "2024-09-13",
+    "release_year": "2024",
+    "runtime": 134,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_038"
+    ],
+    "language_ids": [
+      "lan_007",
+      "lan_002"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_045"
+    ],
+    "actor_ids": [
+      "act_123",
+      "act_053",
+      "act_272",
+      "act_014",
+      "act_009",
+      "act_011",
+      "act_000",
+      "act_007"
+    ],
+    "studio_id": "stu_043",
+    "quality": "HD 1080p",
+    "view_count": 475384,
+    "like_count": 86493,
+    "trending_score": 84,
+    "ott_platform": "Sony LIV",
+    "badges": []
+  },
+  {
+    "id": "mov_0083",
+    "type": "movie",
+    "title": "Movie 83",
+    "original_title": "Movie 83 (Original)",
+    "tagline": "The epic saga of Movie 83",
+    "overview": "Full story and description of Movie 83. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 83.",
+    "poster_path": "https://picsum.photos/seed/mov_0083_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0083_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2083&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "6.8",
+    "user_rating": 76,
+    "votes": 212957,
+    "release_date": "2015-08-17",
+    "release_year": "2015",
+    "runtime": 177,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_014"
+    ],
+    "language_ids": [
+      "lan_001"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_006"
+    ],
+    "actor_ids": [
+      "act_259",
+      "act_278",
+      "act_276"
+    ],
+    "studio_id": "stu_038",
+    "quality": "4K",
+    "view_count": 359953,
+    "like_count": 28710,
+    "trending_score": 22,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0084",
+    "type": "movie",
+    "title": "Movie 84",
+    "original_title": "Movie 84 (Original)",
+    "tagline": "The epic saga of Movie 84",
+    "overview": "Full story and description of Movie 84. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 84.",
+    "poster_path": "https://picsum.photos/seed/mov_0084_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0084_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2084&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.0",
+    "user_rating": 72,
+    "votes": 211887,
+    "release_date": "2024-01-18",
+    "release_year": "2024",
+    "runtime": 144,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_007",
+      "gen_012"
+    ],
+    "language_ids": [
+      "lan_000"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_028"
+    ],
+    "actor_ids": [
+      "act_242",
+      "act_116",
+      "act_040",
+      "act_079",
+      "act_032",
+      "act_062"
+    ],
+    "studio_id": "stu_048",
+    "quality": "4K",
+    "view_count": 538442,
+    "like_count": 58147,
+    "trending_score": 56,
+    "ott_platform": "Aha",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0085",
+    "type": "movie",
+    "title": "Movie 85",
+    "original_title": "Movie 85 (Original)",
+    "tagline": "The epic saga of Movie 85",
+    "overview": "Full story and description of Movie 85. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 85.",
+    "poster_path": "https://picsum.photos/seed/mov_0085_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0085_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2085&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.8",
+    "user_rating": 99,
+    "votes": 44467,
+    "release_date": "2019-05-15",
+    "release_year": "2019",
+    "runtime": 174,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_021"
+    ],
+    "language_ids": [
+      "lan_001",
+      "lan_015"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_074"
+    ],
+    "actor_ids": [
+      "act_139",
+      "act_136",
+      "act_246",
+      "act_038",
+      "act_071",
+      "act_116",
+      "act_089"
+    ],
+    "studio_id": "stu_043",
+    "quality": "HD 1080p",
+    "view_count": 809245,
+    "like_count": 23071,
+    "trending_score": 65,
+    "ott_platform": "Prime Video",
+    "badges": []
+  },
+  {
+    "id": "mov_0086",
+    "type": "movie",
+    "title": "Movie 86",
+    "original_title": "Movie 86 (Original)",
+    "tagline": "The epic saga of Movie 86",
+    "overview": "Full story and description of Movie 86. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 86.",
+    "poster_path": "https://picsum.photos/seed/mov_0086_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0086_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2086&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.8",
+    "user_rating": 86,
+    "votes": 234591,
+    "release_date": "2022-08-13",
+    "release_year": "2022",
+    "runtime": 164,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_048",
+      "gen_013"
+    ],
+    "language_ids": [
+      "lan_008",
+      "lan_007"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_013"
+    ],
+    "actor_ids": [
+      "act_057",
+      "act_040",
+      "act_250",
+      "act_068",
+      "act_074",
+      "act_044"
+    ],
+    "studio_id": "stu_041",
+    "quality": "HD 1080p",
+    "view_count": 827038,
+    "like_count": 32719,
+    "trending_score": 86,
+    "ott_platform": "Prime Video",
+    "badges": [
+      "Trending",
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0087",
+    "type": "movie",
+    "title": "Movie 87",
+    "original_title": "Movie 87 (Original)",
+    "tagline": "The epic saga of Movie 87",
+    "overview": "Full story and description of Movie 87. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 87.",
+    "poster_path": "https://picsum.photos/seed/mov_0087_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0087_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2087&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.1",
+    "user_rating": 89,
+    "votes": 27069,
+    "release_date": "2018-03-17",
+    "release_year": "2018",
+    "runtime": 178,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_003",
+      "gen_020",
+      "gen_000"
+    ],
+    "language_ids": [
+      "lan_005",
+      "lan_009",
+      "lan_013"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_096"
+    ],
+    "actor_ids": [
+      "act_048",
+      "act_105",
+      "act_101",
+      "act_202",
+      "act_124",
+      "act_065",
+      "act_020"
+    ],
+    "studio_id": "stu_018",
+    "quality": "4K",
+    "view_count": 786990,
+    "like_count": 10522,
+    "trending_score": 13,
+    "ott_platform": "Prime Video",
+    "badges": []
+  },
+  {
+    "id": "mov_0088",
+    "type": "movie",
+    "title": "Movie 88",
+    "original_title": "Movie 88 (Original)",
+    "tagline": "The epic saga of Movie 88",
+    "overview": "Full story and description of Movie 88. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 88.",
+    "poster_path": "https://picsum.photos/seed/mov_0088_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0088_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2088&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.9",
+    "user_rating": 70,
+    "votes": 364401,
+    "release_date": "2015-04-10",
+    "release_year": "2015",
+    "runtime": 106,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_001",
+      "gen_004",
+      "gen_032"
+    ],
+    "language_ids": [
+      "lan_017",
+      "lan_023",
+      "lan_012"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_030"
+    ],
+    "actor_ids": [
+      "act_223",
+      "act_116",
+      "act_074",
+      "act_031",
+      "act_013"
+    ],
+    "studio_id": "stu_012",
+    "quality": "4K",
+    "view_count": 886286,
+    "like_count": 43297,
+    "trending_score": 29,
+    "ott_platform": "Aha",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0089",
+    "type": "movie",
+    "title": "Movie 89",
+    "original_title": "Movie 89 (Original)",
+    "tagline": "The epic saga of Movie 89",
+    "overview": "Full story and description of Movie 89. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 89.",
+    "poster_path": "https://picsum.photos/seed/mov_0089_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0089_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2089&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.0",
+    "user_rating": 92,
+    "votes": 260188,
+    "release_date": "2021-01-14",
+    "release_year": "2021",
+    "runtime": 159,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_019",
+      "gen_041",
+      "gen_023"
+    ],
+    "language_ids": [
+      "lan_001",
+      "lan_003"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_076"
+    ],
+    "actor_ids": [
+      "act_278",
+      "act_193",
+      "act_252",
+      "act_257"
+    ],
+    "studio_id": "stu_044",
+    "quality": "HD 1080p",
+    "view_count": 305544,
+    "like_count": 17874,
+    "trending_score": 61,
+    "ott_platform": "Disney+ Hotstar",
+    "badges": [
+      "Trending",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0090",
+    "type": "movie",
+    "title": "Movie 90",
+    "original_title": "Movie 90 (Original)",
+    "tagline": "The epic saga of Movie 90",
+    "overview": "Full story and description of Movie 90. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 90.",
+    "poster_path": "https://picsum.photos/seed/mov_0090_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0090_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2090&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.1",
+    "user_rating": 68,
+    "votes": 257953,
+    "release_date": "2022-06-12",
+    "release_year": "2022",
+    "runtime": 174,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_012",
+      "gen_026",
+      "gen_044"
+    ],
+    "language_ids": [
+      "lan_024"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_006"
+    ],
+    "actor_ids": [
+      "act_077",
+      "act_022",
+      "act_141",
+      "act_133",
+      "act_096"
+    ],
+    "studio_id": "stu_005",
+    "quality": "4K",
+    "view_count": 489364,
+    "like_count": 11546,
+    "trending_score": 21,
+    "ott_platform": "JioCinema",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0091",
+    "type": "movie",
+    "title": "Movie 91",
+    "original_title": "Movie 91 (Original)",
+    "tagline": "The epic saga of Movie 91",
+    "overview": "Full story and description of Movie 91. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 91.",
+    "poster_path": "https://picsum.photos/seed/mov_0091_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0091_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2091&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.3",
+    "user_rating": 89,
+    "votes": 426375,
+    "release_date": "2021-01-15",
+    "release_year": "2021",
+    "runtime": 91,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_000"
+    ],
+    "language_ids": [
+      "lan_008"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_019"
+    ],
+    "actor_ids": [
+      "act_138",
+      "act_003",
+      "act_037",
+      "act_186"
+    ],
+    "studio_id": "stu_018",
+    "quality": "4K",
+    "view_count": 250394,
+    "like_count": 96995,
+    "trending_score": 1,
+    "ott_platform": "Sony LIV",
+    "badges": []
+  },
+  {
+    "id": "mov_0092",
+    "type": "movie",
+    "title": "Movie 92",
+    "original_title": "Movie 92 (Original)",
+    "tagline": "The epic saga of Movie 92",
+    "overview": "Full story and description of Movie 92. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 92.",
+    "poster_path": "https://picsum.photos/seed/mov_0092_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0092_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2092&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.8",
+    "user_rating": 91,
+    "votes": 444353,
+    "release_date": "2022-02-13",
+    "release_year": "2022",
+    "runtime": 133,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U",
+    "genre_ids": [
+      "gen_031",
+      "gen_007",
+      "gen_038"
+    ],
+    "language_ids": [
+      "lan_001",
+      "lan_009",
+      "lan_021"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_053"
+    ],
+    "actor_ids": [
+      "act_007",
+      "act_023",
+      "act_000",
+      "act_027",
+      "act_030",
+      "act_024",
+      "act_147"
+    ],
+    "studio_id": "stu_000",
+    "quality": "4K",
+    "view_count": 772682,
+    "like_count": 49722,
+    "trending_score": 88,
+    "ott_platform": "Disney+ Hotstar",
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "mov_0093",
+    "type": "movie",
+    "title": "Movie 93",
+    "original_title": "Movie 93 (Original)",
+    "tagline": "The epic saga of Movie 93",
+    "overview": "Full story and description of Movie 93. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 93.",
+    "poster_path": "https://picsum.photos/seed/mov_0093_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0093_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2093&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.7",
+    "user_rating": 80,
+    "votes": 397078,
+    "release_date": "2022-01-11",
+    "release_year": "2022",
+    "runtime": 178,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_002",
+      "gen_003",
+      "gen_016"
+    ],
+    "language_ids": [
+      "lan_010",
+      "lan_000",
+      "lan_013"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_026"
+    ],
+    "actor_ids": [
+      "act_112",
+      "act_205",
+      "act_193",
+      "act_202",
+      "act_190"
+    ],
+    "studio_id": "stu_013",
+    "quality": "HD 1080p",
+    "view_count": 924738,
+    "like_count": 44357,
+    "trending_score": 48,
+    "ott_platform": "Sony LIV",
+    "badges": []
+  },
+  {
+    "id": "mov_0094",
+    "type": "movie",
+    "title": "Movie 94",
+    "original_title": "Movie 94 (Original)",
+    "tagline": "The epic saga of Movie 94",
+    "overview": "Full story and description of Movie 94. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 94.",
+    "poster_path": "https://picsum.photos/seed/mov_0094_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0094_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2094&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.3",
+    "user_rating": 73,
+    "votes": 78845,
+    "release_date": "2017-06-10",
+    "release_year": "2017",
+    "runtime": 145,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_010"
+    ],
+    "language_ids": [
+      "lan_002",
+      "lan_003"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_099"
+    ],
+    "actor_ids": [
+      "act_007",
+      "act_101",
+      "act_119",
+      "act_013",
+      "act_082",
+      "act_194"
+    ],
+    "studio_id": "stu_040",
+    "quality": "4K",
+    "view_count": 539695,
+    "like_count": 75294,
+    "trending_score": 17,
+    "ott_platform": "Aha",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0095",
+    "type": "movie",
+    "title": "Movie 95",
+    "original_title": "Movie 95 (Original)",
+    "tagline": "The epic saga of Movie 95",
+    "overview": "Full story and description of Movie 95. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 95.",
+    "poster_path": "https://picsum.photos/seed/mov_0095_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0095_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2095&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "5.7",
+    "user_rating": 96,
+    "votes": 190211,
+    "release_date": "2019-01-16",
+    "release_year": "2019",
+    "runtime": 93,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 16+",
+    "genre_ids": [
+      "gen_003"
+    ],
+    "language_ids": [
+      "lan_008"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_003"
+    ],
+    "actor_ids": [
+      "act_287",
+      "act_129",
+      "act_046",
+      "act_110",
+      "act_104",
+      "act_019"
+    ],
+    "studio_id": "stu_003",
+    "quality": "HD 1080p",
+    "view_count": 443927,
+    "like_count": 44298,
+    "trending_score": 98,
+    "ott_platform": "Aha",
+    "badges": [
+      "Trending"
+    ]
+  },
+  {
+    "id": "mov_0096",
+    "type": "movie",
+    "title": "Movie 96",
+    "original_title": "Movie 96 (Original)",
+    "tagline": "The epic saga of Movie 96",
+    "overview": "Full story and description of Movie 96. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 96.",
+    "poster_path": "https://picsum.photos/seed/mov_0096_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0096_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2096&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.7",
+    "user_rating": 88,
+    "votes": 13085,
+    "release_date": "2018-07-15",
+    "release_year": "2018",
+    "runtime": 105,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_042",
+      "gen_006"
+    ],
+    "language_ids": [
+      "lan_005",
+      "lan_019"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_033"
+    ],
+    "actor_ids": [
+      "act_228",
+      "act_152",
+      "act_280",
+      "act_242",
+      "act_218",
+      "act_266"
+    ],
+    "studio_id": "stu_007",
+    "quality": "4K",
+    "view_count": 249527,
+    "like_count": 87729,
+    "trending_score": 5,
+    "ott_platform": "ZEE5",
+    "badges": []
+  },
+  {
+    "id": "mov_0097",
+    "type": "movie",
+    "title": "Movie 97",
+    "original_title": "Movie 97 (Original)",
+    "tagline": "The epic saga of Movie 97",
+    "overview": "Full story and description of Movie 97. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 97.",
+    "poster_path": "https://picsum.photos/seed/mov_0097_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0097_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2097&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.6",
+    "user_rating": 83,
+    "votes": 290379,
+    "release_date": "2018-03-17",
+    "release_year": "2018",
+    "runtime": 161,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_001",
+      "gen_033",
+      "gen_040"
+    ],
+    "language_ids": [
+      "lan_007",
+      "lan_004",
+      "lan_008"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_064"
+    ],
+    "actor_ids": [
+      "act_000",
+      "act_090",
+      "act_071",
+      "act_045",
+      "act_077",
+      "act_016",
+      "act_113",
+      "act_117"
+    ],
+    "studio_id": "stu_014",
+    "quality": "HD 1080p",
+    "view_count": 267610,
+    "like_count": 64096,
+    "trending_score": 27,
+    "ott_platform": "ZEE5",
+    "badges": []
+  },
+  {
+    "id": "mov_0098",
+    "type": "movie",
+    "title": "Movie 98",
+    "original_title": "Movie 98 (Original)",
+    "tagline": "The epic saga of Movie 98",
+    "overview": "Full story and description of Movie 98. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 98.",
+    "poster_path": "https://picsum.photos/seed/mov_0098_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0098_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2098&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "8.2",
+    "user_rating": 77,
+    "votes": 247293,
+    "release_date": "2015-08-13",
+    "release_year": "2015",
+    "runtime": 137,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "U/A 13+",
+    "genre_ids": [
+      "gen_029"
+    ],
+    "language_ids": [
+      "lan_005",
+      "lan_006",
+      "lan_009"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_010"
+    ],
+    "actor_ids": [
+      "act_132",
+      "act_117",
+      "act_259",
+      "act_004",
+      "act_116",
+      "act_050"
+    ],
+    "studio_id": "stu_015",
+    "quality": "HD 1080p",
+    "view_count": 774689,
+    "like_count": 22099,
+    "trending_score": 15,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "Trending",
+      "Premium"
+    ]
+  },
+  {
+    "id": "mov_0099",
+    "type": "movie",
+    "title": "Movie 99",
+    "original_title": "Movie 99 (Original)",
+    "tagline": "The epic saga of Movie 99",
+    "overview": "Full story and description of Movie 99. It is an amazing journey full of twists and turns.",
+    "short_description": "Short summary of Movie 99.",
+    "poster_path": "https://picsum.photos/seed/mov_0099_p/400/600",
+    "backdrop_path": "https://picsum.photos/seed/mov_0099_b/1280/720",
+    "logo_path": "https://ui-avatars.com/api/?name=Movie%2099&background=transparent&color=fff&size=200",
+    "trailer_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "imdb_rating": "7.9",
+    "user_rating": 97,
+    "votes": 30265,
+    "release_date": "2023-01-11",
+    "release_year": "2023",
+    "runtime": 115,
+    "seasons": null,
+    "episodes": null,
+    "age_rating": "A 18+",
+    "genre_ids": [
+      "gen_019",
+      "gen_026"
+    ],
+    "language_ids": [
+      "lan_000",
+      "lan_007"
+    ],
+    "country": "India",
+    "director_ids": [
+      "dir_095"
+    ],
+    "actor_ids": [
+      "act_296",
+      "act_053",
+      "act_013",
+      "act_079"
+    ],
+    "studio_id": "stu_019",
+    "quality": "HD 1080p",
+    "view_count": 947841,
+    "like_count": 99493,
+    "trending_score": 54,
+    "ott_platform": "Sony LIV",
+    "badges": [
+      "New",
+      "Trending"
+    ]
+  }
+]

@@ -1,0 +1,310 @@
+/* ============================================================
+   MovieVerse — Movies Page Specific CSS
+============================================================ */
+
+/* ── Movies Page Header ──────────────────────────────────── */
+.movies-page-header {
+  padding: 120px 0 40px;
+  background: radial-gradient(circle at top right, rgba(229,9,20,0.1) 0%, transparent 50%),
+              radial-gradient(circle at top left, rgba(59,130,246,0.05) 0%, transparent 50%);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.movies-header-content {
+  max-width: 800px;
+}
+
+.movies-title {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 8vw, 80px);
+  line-height: 1.1;
+  margin-bottom: 16px;
+  background: linear-gradient(180deg, #fff 0%, #a0a8c0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.movies-subtitle {
+  font-size: 16px;
+  color: var(--clr-text-2);
+  line-height: 1.6;
+}
+
+/* ── Filter Bar ──────────────────────────────────────────── */
+.filter-bar {
+  position: sticky;
+  top: var(--navbar-h);
+  z-index: 400;
+  background: rgba(6,7,15,0.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--glass-border);
+  padding: 16px 0;
+  transition: transform var(--t-base);
+}
+
+.filter-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-select {
+  appearance: none;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--glass-border);
+  color: var(--clr-text);
+  padding: 10px 36px 10px 16px;
+  border-radius: var(--r-full);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  transition: all var(--t-base);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='16' height='16'%3E%3Cpath fill='none' d='M0 0h24v24H0z'/%3E%3Cpath d='M12 13.172l4.95-4.95 1.414 1.414L12 16 5.636 9.636 7.05 8.222z' fill='rgba(255,255,255,0.6)'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+.filter-select:hover,
+.filter-select:focus {
+  background-color: rgba(255,255,255,0.1);
+  border-color: var(--clr-text-3);
+}
+
+.filter-select option {
+  background: var(--clr-card);
+  color: var(--clr-text);
+}
+
+.active-filters {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.active-filter-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  background: rgba(229,9,20,0.15);
+  border: 1px solid rgba(229,9,20,0.3);
+  border-radius: var(--r-full);
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.active-filter-tag button {
+  color: rgba(255,255,255,0.6);
+  font-size: 14px;
+  transition: color var(--t-fast);
+}
+.active-filter-tag button:hover { color: #fff; }
+
+/* ── Movies Grid Layout ──────────────────────────────────── */
+.movies-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+/* Sidebar Filters (Desktop) */
+.sidebar-filters {
+  background: var(--clr-card);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--r-lg);
+  padding: 24px;
+  position: sticky;
+  top: calc(var(--navbar-h) + 90px);
+  height: fit-content;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+}
+
+.sidebar-filters::-webkit-scrollbar { width: 4px; }
+
+.filter-widget {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--glass-border);
+}
+.filter-widget:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+
+.filter-widget-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--clr-text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.filter-checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.custom-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--clr-text-2);
+  transition: color var(--t-fast);
+}
+.custom-checkbox:hover { color: var(--clr-text); }
+
+.custom-checkbox input { display: none; }
+
+.checkbox-box {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--clr-text-3);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--t-fast);
+}
+
+.custom-checkbox input:checked + .checkbox-box {
+  background: var(--clr-primary);
+  border-color: var(--clr-primary);
+}
+
+.custom-checkbox input:checked + .checkbox-box::after {
+  content: '\eb7b'; /* remixicon check */
+  font-family: 'remixicon';
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ── Results Area ────────────────────────────────────────── */
+.results-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.results-count {
+  font-size: 14px;
+  color: var(--clr-text-2);
+  font-weight: 600;
+}
+
+.view-toggle {
+  display: flex;
+  background: rgba(255,255,255,0.05);
+  border-radius: var(--r-md);
+  padding: 4px;
+}
+
+.view-toggle-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--r-sm);
+  color: var(--clr-text-3);
+  font-size: 16px;
+  transition: all var(--t-fast);
+}
+
+.view-toggle-btn.active {
+  background: var(--clr-card-2);
+  color: var(--clr-text);
+  box-shadow: var(--shadow-sm);
+}
+
+/* List View Overrides */
+.movies-grid-container.list-view .cards-grid {
+  grid-template-columns: 1fr;
+}
+
+.movies-grid-container.list-view .movie-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.movies-grid-container.list-view .card-poster {
+  width: 140px;
+  height: 210px;
+  flex-shrink: 0;
+}
+
+.movies-grid-container.list-view .card-meta {
+  padding: 24px;
+  flex: 1;
+}
+
+.movies-grid-container.list-view .card-title {
+  font-size: 20px;
+  margin-bottom: 8px;
+  white-space: normal;
+}
+
+.movies-grid-container.list-view .card-sub {
+  margin-bottom: 12px;
+}
+
+.movies-grid-container.list-view .card-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 14px;
+  color: var(--clr-text-2);
+  margin-bottom: 16px;
+}
+
+.movies-grid-container.list-view .card-actions {
+  position: static;
+  transform: none;
+  padding: 0;
+  width: max-content;
+}
+
+.movies-grid-container:not(.list-view) .card-desc {
+  display: none;
+}
+
+/* ── Mobile Filter Toggle ────────────────────────────────── */
+.mobile-filter-btn {
+  display: none;
+}
+
+@media (max-width: 992px) {
+  .movies-layout { grid-template-columns: 1fr; }
+  .sidebar-filters {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 300px;
+    height: 100vh;
+    z-index: 1000;
+    border-radius: 0;
+    transform: translateX(-100%);
+    transition: transform var(--t-slow);
+  }
+  .sidebar-filters.open { transform: translateX(0); }
+  .mobile-filter-btn { display: flex; }
+}

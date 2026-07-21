@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix - My Watchlist</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../../assets/css/core/variables.css">
+    <link rel="stylesheet" href="../../assets/css/core/global.css">
+    <link rel="stylesheet" href="../../assets/css/components/navbar.css">
+    <link rel="stylesheet" href="../../assets/css/components/cards.css">
+    <style>
+        .page-header {
+            padding: var(--sp-12) 0 var(--sp-6) 0;
+            margin-top: var(--topbar-h);
+            background: linear-gradient(180deg, rgba(139, 92, 246, 0.05) 0%, var(--bg-base) 100%);
+        }
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: var(--sp-4);
+        }
+        .empty-state {
+            text-align: center;
+            padding: var(--sp-16) 0;
+            color: var(--text-muted);
+        }
+        .empty-state i {
+            font-size: 5rem;
+            margin-bottom: var(--sp-4);
+            color: var(--border);
+        }
+    </style>
+</head>
+<body>
+
+    
+
+    <div class="page-header">
+        <div class="container-fluid px-5">
+            <h1 style="font-family: var(--font-primary); font-weight:800; font-size:3rem;"><i class="fas fa-bookmark me-3 text-primary"></i>My Watchlist</h1>
+            <p class="text-muted">Your curated list of movies and series to watch later.</p>
+        </div>
+    </div>
+
+    <main class="container-fluid px-5 pb-5">
+        
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4 id="results-count" class="m-0 text-muted" style="font-size:1rem;">Loading...</h4>
+            <button class="btn btn-outline-danger btn-sm" id="btn-clear" style="display:none;"><i class="fas fa-trash me-2"></i>Clear List</button>
+        </div>
+
+        <div class="catalog-grid" id="watchlist-grid">
+            <!-- Rendered via JS -->
+        </div>
+
+    </main>
+
+    <script type="module" src="../../js/app.js"></script>
+</body>
+</html>

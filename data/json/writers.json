@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "writer_001",
+    "name": "Neha Menon",
+    "image": "assets/images/writers/writer-001.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1974-03-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_002",
+    "name": "Aadhya Rao",
+    "image": "assets/images/writers/writer-002.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1979-02-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_003",
+    "name": "Sai Nair",
+    "image": "assets/images/writers/writer-003.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1986-02-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_004",
+    "name": "Surya Patel",
+    "image": "assets/images/writers/writer-004.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1989-07-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_005",
+    "name": "Aadhya Bhatt",
+    "image": "assets/images/writers/writer-005.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1969-05-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_006",
+    "name": "Krishna Bhatt",
+    "image": "assets/images/writers/writer-006.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1996-06-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_007",
+    "name": "NTR Bachchan",
+    "image": "assets/images/writers/writer-007.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1960-09-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_008",
+    "name": "Isha Bachchan",
+    "image": "assets/images/writers/writer-008.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1982-09-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_009",
+    "name": "Surya Nair",
+    "image": "assets/images/writers/writer-009.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1999-04-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_010",
+    "name": "Prabhas Gupta",
+    "image": "assets/images/writers/writer-010.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1988-04-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_011",
+    "name": "Aditya Iyer",
+    "image": "assets/images/writers/writer-011.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1997-07-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_012",
+    "name": "Ayaan Kapoor",
+    "image": "assets/images/writers/writer-012.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1993-07-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_013",
+    "name": "Atharva Menon",
+    "image": "assets/images/writers/writer-013.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1994-04-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_014",
+    "name": "Surya Joshi",
+    "image": "assets/images/writers/writer-014.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1966-05-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_015",
+    "name": "Shaurya Deshmukh",
+    "image": "assets/images/writers/writer-015.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1975-04-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_016",
+    "name": "Pooja Khan",
+    "image": "assets/images/writers/writer-016.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1999-03-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_017",
+    "name": "Shaurya Rao",
+    "image": "assets/images/writers/writer-017.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1987-03-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_018",
+    "name": "Vijay Sharma",
+    "image": "assets/images/writers/writer-018.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1990-09-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_019",
+    "name": "Vijay Bachchan",
+    "image": "assets/images/writers/writer-019.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1963-08-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_020",
+    "name": "Allu Singh",
+    "image": "assets/images/writers/writer-020.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1992-01-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_021",
+    "name": "Prabhas Bhatt",
+    "image": "assets/images/writers/writer-021.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1985-02-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_022",
+    "name": "Allu Patel",
+    "image": "assets/images/writers/writer-022.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1992-04-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_023",
+    "name": "Arjun Kapoor",
+    "image": "assets/images/writers/writer-023.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1962-02-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_024",
+    "name": "Allu Kapoor",
+    "image": "assets/images/writers/writer-024.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1999-01-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_025",
+    "name": "Ayaan Chopra",
+    "image": "assets/images/writers/writer-025.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1996-01-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_026",
+    "name": "Aditya Iyer",
+    "image": "assets/images/writers/writer-026.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1978-08-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_027",
+    "name": "Aditya Sharma",
+    "image": "assets/images/writers/writer-027.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1972-02-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_028",
+    "name": "Shaurya Rao",
+    "image": "assets/images/writers/writer-028.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1990-08-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_029",
+    "name": "Neha Verma",
+    "image": "assets/images/writers/writer-029.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1995-05-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_030",
+    "name": "NTR Verma",
+    "image": "assets/images/writers/writer-030.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1989-08-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_031",
+    "name": "Surya Reddy",
+    "image": "assets/images/writers/writer-031.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1961-08-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_032",
+    "name": "NTR Bachchan",
+    "image": "assets/images/writers/writer-032.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1986-08-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_033",
+    "name": "Meera Patel",
+    "image": "assets/images/writers/writer-033.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1982-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_034",
+    "name": "Shaurya Menon",
+    "image": "assets/images/writers/writer-034.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1977-07-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_035",
+    "name": "Meera Deshmukh",
+    "image": "assets/images/writers/writer-035.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1972-07-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_036",
+    "name": "Ishaan Singh",
+    "image": "assets/images/writers/writer-036.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1980-08-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_037",
+    "name": "Atharva Kumar",
+    "image": "assets/images/writers/writer-037.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1995-01-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_038",
+    "name": "Allu Khan",
+    "image": "assets/images/writers/writer-038.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1961-09-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_039",
+    "name": "Diya Roshan",
+    "image": "assets/images/writers/writer-039.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1989-03-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_040",
+    "name": "Raj Iyer",
+    "image": "assets/images/writers/writer-040.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1969-07-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_041",
+    "name": "Vijay Konidela",
+    "image": "assets/images/writers/writer-041.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1990-04-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_042",
+    "name": "Krishna Daggubati",
+    "image": "assets/images/writers/writer-042.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "2000-07-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_043",
+    "name": "Krishna Reddy",
+    "image": "assets/images/writers/writer-043.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1967-06-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_044",
+    "name": "Arjun Nair",
+    "image": "assets/images/writers/writer-044.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1986-01-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_045",
+    "name": "Aarav Roshan",
+    "image": "assets/images/writers/writer-045.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1977-08-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_046",
+    "name": "Vijay Kapoor",
+    "image": "assets/images/writers/writer-046.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1986-04-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_047",
+    "name": "Yash Menon",
+    "image": "assets/images/writers/writer-047.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1967-08-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_048",
+    "name": "Aarav Singh",
+    "image": "assets/images/writers/writer-048.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1993-08-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_049",
+    "name": "Ananya Kapoor",
+    "image": "assets/images/writers/writer-049.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1963-08-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_050",
+    "name": "Aadhya Joshi",
+    "image": "assets/images/writers/writer-050.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1979-03-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_051",
+    "name": "Pooja Verma",
+    "image": "assets/images/writers/writer-051.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1993-06-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_052",
+    "name": "NTR Menon",
+    "image": "assets/images/writers/writer-052.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1966-04-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_053",
+    "name": "Ananya Chopra",
+    "image": "assets/images/writers/writer-053.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1988-05-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_054",
+    "name": "Ayaan Bachchan",
+    "image": "assets/images/writers/writer-054.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1972-03-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_055",
+    "name": "Ishaan Reddy",
+    "image": "assets/images/writers/writer-055.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1960-04-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_056",
+    "name": "Ram Joshi",
+    "image": "assets/images/writers/writer-056.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1961-07-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_057",
+    "name": "Surya Chopra",
+    "image": "assets/images/writers/writer-057.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1972-03-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_058",
+    "name": "NTR Bhatt",
+    "image": "assets/images/writers/writer-058.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1967-05-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_059",
+    "name": "Vijay Daggubati",
+    "image": "assets/images/writers/writer-059.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1973-05-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_060",
+    "name": "Aditya Verma",
+    "image": "assets/images/writers/writer-060.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1998-05-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_061",
+    "name": "Atharva Khan",
+    "image": "assets/images/writers/writer-061.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1967-04-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_062",
+    "name": "Ananya Deshmukh",
+    "image": "assets/images/writers/writer-062.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1978-05-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_063",
+    "name": "Sanya Menon",
+    "image": "assets/images/writers/writer-063.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1989-09-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_064",
+    "name": "Meera Bachchan",
+    "image": "assets/images/writers/writer-064.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1994-02-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_065",
+    "name": "Prabhas Gupta",
+    "image": "assets/images/writers/writer-065.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1975-09-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_066",
+    "name": "Atharva Menon",
+    "image": "assets/images/writers/writer-066.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1997-04-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_067",
+    "name": "Isha Patel",
+    "image": "assets/images/writers/writer-067.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1962-03-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_068",
+    "name": "Vijay Singh",
+    "image": "assets/images/writers/writer-068.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1961-06-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_069",
+    "name": "Krishna Nair",
+    "image": "assets/images/writers/writer-069.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1982-03-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_070",
+    "name": "Isha Menon",
+    "image": "assets/images/writers/writer-070.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1994-02-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_071",
+    "name": "Ananya Bachchan",
+    "image": "assets/images/writers/writer-071.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1970-01-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_072",
+    "name": "Surya Patel",
+    "image": "assets/images/writers/writer-072.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1962-01-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_073",
+    "name": "Allu Verma",
+    "image": "assets/images/writers/writer-073.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1976-06-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_074",
+    "name": "Krishna Sharma",
+    "image": "assets/images/writers/writer-074.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1977-05-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_075",
+    "name": "Neha Gupta",
+    "image": "assets/images/writers/writer-075.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1962-02-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_076",
+    "name": "Atharva Deshmukh",
+    "image": "assets/images/writers/writer-076.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1987-02-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_077",
+    "name": "Neha Kumar",
+    "image": "assets/images/writers/writer-077.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1993-05-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_078",
+    "name": "Vijay Roshan",
+    "image": "assets/images/writers/writer-078.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1985-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_079",
+    "name": "Ayaan Roshan",
+    "image": "assets/images/writers/writer-079.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1997-09-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_080",
+    "name": "Atharva Menon",
+    "image": "assets/images/writers/writer-080.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1998-02-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_081",
+    "name": "Aditya Daggubati",
+    "image": "assets/images/writers/writer-081.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1967-06-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_082",
+    "name": "Krishna Bhatt",
+    "image": "assets/images/writers/writer-082.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1974-02-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_083",
+    "name": "Ayaan Rao",
+    "image": "assets/images/writers/writer-083.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1965-08-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_084",
+    "name": "Yash Chauhan",
+    "image": "assets/images/writers/writer-084.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1978-07-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_085",
+    "name": "Aditya Chopra",
+    "image": "assets/images/writers/writer-085.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1967-09-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_086",
+    "name": "Diya Reddy",
+    "image": "assets/images/writers/writer-086.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1975-02-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_087",
+    "name": "Raj Kumar",
+    "image": "assets/images/writers/writer-087.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1970-08-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_088",
+    "name": "Riya Nair",
+    "image": "assets/images/writers/writer-088.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1972-04-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_089",
+    "name": "Raj Joshi",
+    "image": "assets/images/writers/writer-089.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1998-09-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_090",
+    "name": "Yash Sharma",
+    "image": "assets/images/writers/writer-090.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1997-01-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_091",
+    "name": "Allu Chopra",
+    "image": "assets/images/writers/writer-091.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1989-08-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_092",
+    "name": "Ananya Bhatt",
+    "image": "assets/images/writers/writer-092.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1960-01-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_093",
+    "name": "Neha Konidela",
+    "image": "assets/images/writers/writer-093.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1978-04-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_094",
+    "name": "Yash Singh",
+    "image": "assets/images/writers/writer-094.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1979-05-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_095",
+    "name": "Prabhas Menon",
+    "image": "assets/images/writers/writer-095.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1976-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_096",
+    "name": "Ram Bhatt",
+    "image": "assets/images/writers/writer-096.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1971-07-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_097",
+    "name": "Kavya Konidela",
+    "image": "assets/images/writers/writer-097.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1969-07-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_098",
+    "name": "Ananya Joshi",
+    "image": "assets/images/writers/writer-098.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1981-08-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_099",
+    "name": "Krishna Bhatt",
+    "image": "assets/images/writers/writer-099.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1972-09-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_100",
+    "name": "Prabhas Khan",
+    "image": "assets/images/writers/writer-100.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1990-05-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_101",
+    "name": "Meera Verma",
+    "image": "assets/images/writers/writer-101.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1973-05-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_102",
+    "name": "Arjun Verma",
+    "image": "assets/images/writers/writer-102.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1979-05-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_103",
+    "name": "Prabhas Konidela",
+    "image": "assets/images/writers/writer-103.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1973-09-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_104",
+    "name": "NTR Nair",
+    "image": "assets/images/writers/writer-104.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1963-06-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_105",
+    "name": "NTR Menon",
+    "image": "assets/images/writers/writer-105.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1976-05-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_106",
+    "name": "Shaurya Bhatt",
+    "image": "assets/images/writers/writer-106.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1999-08-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_107",
+    "name": "Ananya Kumar",
+    "image": "assets/images/writers/writer-107.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1994-01-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_108",
+    "name": "Diya Deshmukh",
+    "image": "assets/images/writers/writer-108.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1968-09-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_109",
+    "name": "Ram Kumar",
+    "image": "assets/images/writers/writer-109.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1989-02-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_110",
+    "name": "Sanya Joshi",
+    "image": "assets/images/writers/writer-110.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1966-09-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_111",
+    "name": "Atharva Rao",
+    "image": "assets/images/writers/writer-111.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1964-04-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_112",
+    "name": "Neha Kapoor",
+    "image": "assets/images/writers/writer-112.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1974-06-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_113",
+    "name": "Diya Rao",
+    "image": "assets/images/writers/writer-113.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1981-09-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_114",
+    "name": "Sanya Singh",
+    "image": "assets/images/writers/writer-114.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1978-05-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_115",
+    "name": "Yash Gupta",
+    "image": "assets/images/writers/writer-115.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1997-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_116",
+    "name": "Meera Bhatt",
+    "image": "assets/images/writers/writer-116.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1982-01-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_117",
+    "name": "Aarav Bachchan",
+    "image": "assets/images/writers/writer-117.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1960-01-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_118",
+    "name": "Ram Chopra",
+    "image": "assets/images/writers/writer-118.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1997-09-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_119",
+    "name": "Neha Bachchan",
+    "image": "assets/images/writers/writer-119.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1996-05-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_120",
+    "name": "Diya Bachchan",
+    "image": "assets/images/writers/writer-120.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1987-02-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_121",
+    "name": "Krishna Chauhan",
+    "image": "assets/images/writers/writer-121.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1987-03-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_122",
+    "name": "Shaurya Daggubati",
+    "image": "assets/images/writers/writer-122.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1978-03-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_123",
+    "name": "Raj Daggubati",
+    "image": "assets/images/writers/writer-123.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1975-07-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_124",
+    "name": "Sai Gupta",
+    "image": "assets/images/writers/writer-124.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1969-09-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_125",
+    "name": "Pooja Reddy",
+    "image": "assets/images/writers/writer-125.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1963-07-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_126",
+    "name": "Diya Konidela",
+    "image": "assets/images/writers/writer-126.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1965-08-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_127",
+    "name": "Ram Nair",
+    "image": "assets/images/writers/writer-127.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1986-05-16",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_128",
+    "name": "Riya Bhatt",
+    "image": "assets/images/writers/writer-128.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1989-08-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_129",
+    "name": "Atharva Kumar",
+    "image": "assets/images/writers/writer-129.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1976-08-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_130",
+    "name": "Aarav Kumar",
+    "image": "assets/images/writers/writer-130.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1978-03-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_131",
+    "name": "Raj Bachchan",
+    "image": "assets/images/writers/writer-131.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1989-05-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_132",
+    "name": "Arjun Rao",
+    "image": "assets/images/writers/writer-132.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1983-04-10",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_133",
+    "name": "Aditya Khan",
+    "image": "assets/images/writers/writer-133.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1985-01-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_134",
+    "name": "Atharva Singh",
+    "image": "assets/images/writers/writer-134.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1975-06-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_135",
+    "name": "Neha Nair",
+    "image": "assets/images/writers/writer-135.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1985-01-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_136",
+    "name": "Atharva Menon",
+    "image": "assets/images/writers/writer-136.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1962-04-14",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_137",
+    "name": "Kavya Iyer",
+    "image": "assets/images/writers/writer-137.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1986-08-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_138",
+    "name": "Vijay Bachchan",
+    "image": "assets/images/writers/writer-138.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1962-03-11",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_139",
+    "name": "Aarav Patel",
+    "image": "assets/images/writers/writer-139.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1988-07-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_140",
+    "name": "Aditya Kumar",
+    "image": "assets/images/writers/writer-140.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1974-03-13",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_141",
+    "name": "Isha Chopra",
+    "image": "assets/images/writers/writer-141.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1985-01-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_142",
+    "name": "Aarav Rao",
+    "image": "assets/images/writers/writer-142.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1985-05-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_143",
+    "name": "Krishna Menon",
+    "image": "assets/images/writers/writer-143.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1981-04-12",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_144",
+    "name": "Vijay Singh",
+    "image": "assets/images/writers/writer-144.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1996-06-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_145",
+    "name": "Ram Sharma",
+    "image": "assets/images/writers/writer-145.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1964-05-15",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_146",
+    "name": "Rahul Chauhan",
+    "image": "assets/images/writers/writer-146.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1977-07-18",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_147",
+    "name": "Surya Gupta",
+    "image": "assets/images/writers/writer-147.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1964-05-19",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_148",
+    "name": "Aadhya Chopra",
+    "image": "assets/images/writers/writer-148.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1992-06-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_149",
+    "name": "Krishna Singh",
+    "image": "assets/images/writers/writer-149.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1991-08-17",
+    "nationality": "Indian"
+  },
+  {
+    "id": "writer_150",
+    "name": "Vihaan Singh",
+    "image": "assets/images/writers/writer-150.webp",
+    "biography": "Detailed biography of this prominent Indian writer. Known for defining cinema in their era.",
+    "birth_date": "1988-09-11",
+    "nationality": "Indian"
+  }
+]

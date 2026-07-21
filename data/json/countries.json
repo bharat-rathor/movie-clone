@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cou_001",
+    "name": "India",
+    "code": "IN"
+  },
+  {
+    "id": "cou_002",
+    "name": "USA",
+    "code": "US"
+  },
+  {
+    "id": "cou_003",
+    "name": "UK",
+    "code": "UK"
+  },
+  {
+    "id": "cou_004",
+    "name": "Canada",
+    "code": "CA"
+  },
+  {
+    "id": "cou_005",
+    "name": "Australia",
+    "code": "AU"
+  },
+  {
+    "id": "cou_006",
+    "name": "UAE",
+    "code": "UA"
+  },
+  {
+    "id": "cou_007",
+    "name": "Singapore",
+    "code": "SI"
+  }
+]

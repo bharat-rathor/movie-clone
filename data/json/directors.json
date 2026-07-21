@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "dir_000",
+    "name": "S. S. Rajamouli",
+    "profile_path": "https://ui-avatars.com/api/?name=S.%20S.%20Rajamouli&background=random",
+    "biography": "Biography of director S. S. Rajamouli.",
+    "award_ids": [
+      "awd_4",
+      "awd_4",
+      "awd_12"
+    ]
+  },
+  {
+    "id": "dir_001",
+    "name": "Prashanth Neel",
+    "profile_path": "https://ui-avatars.com/api/?name=Prashanth%20Neel&background=random",
+    "biography": "Biography of director Prashanth Neel.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_002",
+    "name": "Atlee",
+    "profile_path": "https://ui-avatars.com/api/?name=Atlee&background=random",
+    "biography": "Biography of director Atlee.",
+    "award_ids": [
+      "awd_6"
+    ]
+  },
+  {
+    "id": "dir_003",
+    "name": "Sandeep Reddy Vanga",
+    "profile_path": "https://ui-avatars.com/api/?name=Sandeep%20Reddy%20Vanga&background=random",
+    "biography": "Biography of director Sandeep Reddy Vanga.",
+    "award_ids": [
+      "awd_2"
+    ]
+  },
+  {
+    "id": "dir_004",
+    "name": "Siddharth Anand",
+    "profile_path": "https://ui-avatars.com/api/?name=Siddharth%20Anand&background=random",
+    "biography": "Biography of director Siddharth Anand.",
+    "award_ids": [
+      "awd_3",
+      "awd_5"
+    ]
+  },
+  {
+    "id": "dir_005",
+    "name": "Lokesh Kanagaraj",
+    "profile_path": "https://ui-avatars.com/api/?name=Lokesh%20Kanagaraj&background=random",
+    "biography": "Biography of director Lokesh Kanagaraj.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_006",
+    "name": "Rajkumar Hirani",
+    "profile_path": "https://ui-avatars.com/api/?name=Rajkumar%20Hirani&background=random",
+    "biography": "Biography of director Rajkumar Hirani.",
+    "award_ids": [
+      "awd_4",
+      "awd_10",
+      "awd_7",
+      "awd_20",
+      "awd_18"
+    ]
+  },
+  {
+    "id": "dir_007",
+    "name": "Nitesh Tiwari",
+    "profile_path": "https://ui-avatars.com/api/?name=Nitesh%20Tiwari&background=random",
+    "biography": "Biography of director Nitesh Tiwari.",
+    "award_ids": [
+      "awd_17",
+      "awd_11",
+      "awd_15"
+    ]
+  },
+  {
+    "id": "dir_008",
+    "name": "Anurag Kashyap",
+    "profile_path": "https://ui-avatars.com/api/?name=Anurag%20Kashyap&background=random",
+    "biography": "Biography of director Anurag Kashyap.",
+    "award_ids": [
+      "awd_8",
+      "awd_3",
+      "awd_18",
+      "awd_2",
+      "awd_8"
+    ]
+  },
+  {
+    "id": "dir_009",
+    "name": "Raj & DK",
+    "profile_path": "https://ui-avatars.com/api/?name=Raj%20%26%20DK&background=random",
+    "biography": "Biography of director Raj & DK.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_010",
+    "name": "Director Name 10",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2010&background=random",
+    "biography": "Biography of director Director Name 10.",
+    "award_ids": [
+      "awd_6",
+      "awd_4",
+      "awd_3",
+      "awd_20"
+    ]
+  },
+  {
+    "id": "dir_011",
+    "name": "Director Name 11",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2011&background=random",
+    "biography": "Biography of director Director Name 11.",
+    "award_ids": [
+      "awd_14",
+      "awd_20",
+      "awd_14",
+      "awd_2",
+      "awd_2"
+    ]
+  },
+  {
+    "id": "dir_012",
+    "name": "Director Name 12",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2012&background=random",
+    "biography": "Biography of director Director Name 12.",
+    "award_ids": [
+      "awd_3",
+      "awd_12",
+      "awd_15",
+      "awd_14",
+      "awd_20"
+    ]
+  },
+  {
+    "id": "dir_013",
+    "name": "Director Name 13",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2013&background=random",
+    "biography": "Biography of director Director Name 13.",
+    "award_ids": [
+      "awd_14"
+    ]
+  },
+  {
+    "id": "dir_014",
+    "name": "Director Name 14",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2014&background=random",
+    "biography": "Biography of director Director Name 14.",
+    "award_ids": [
+      "awd_2",
+      "awd_7"
+    ]
+  },
+  {
+    "id": "dir_015",
+    "name": "Director Name 15",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2015&background=random",
+    "biography": "Biography of director Director Name 15.",
+    "award_ids": [
+      "awd_3"
+    ]
+  },
+  {
+    "id": "dir_016",
+    "name": "Director Name 16",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2016&background=random",
+    "biography": "Biography of director Director Name 16.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_017",
+    "name": "Director Name 17",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2017&background=random",
+    "biography": "Biography of director Director Name 17.",
+    "award_ids": [
+      "awd_1",
+      "awd_15"
+    ]
+  },
+  {
+    "id": "dir_018",
+    "name": "Director Name 18",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2018&background=random",
+    "biography": "Biography of director Director Name 18.",
+    "award_ids": [
+      "awd_14",
+      "awd_5",
+      "awd_18",
+      "awd_14"
+    ]
+  },
+  {
+    "id": "dir_019",
+    "name": "Director Name 19",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2019&background=random",
+    "biography": "Biography of director Director Name 19.",
+    "award_ids": [
+      "awd_20"
+    ]
+  },
+  {
+    "id": "dir_020",
+    "name": "Director Name 20",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2020&background=random",
+    "biography": "Biography of director Director Name 20.",
+    "award_ids": [
+      "awd_4",
+      "awd_19",
+      "awd_20"
+    ]
+  },
+  {
+    "id": "dir_021",
+    "name": "Director Name 21",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2021&background=random",
+    "biography": "Biography of director Director Name 21.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_022",
+    "name": "Director Name 22",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2022&background=random",
+    "biography": "Biography of director Director Name 22.",
+    "award_ids": [
+      "awd_6"
+    ]
+  },
+  {
+    "id": "dir_023",
+    "name": "Director Name 23",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2023&background=random",
+    "biography": "Biography of director Director Name 23.",
+    "award_ids": [
+      "awd_18"
+    ]
+  },
+  {
+    "id": "dir_024",
+    "name": "Director Name 24",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2024&background=random",
+    "biography": "Biography of director Director Name 24.",
+    "award_ids": [
+      "awd_14"
+    ]
+  },
+  {
+    "id": "dir_025",
+    "name": "Director Name 25",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2025&background=random",
+    "biography": "Biography of director Director Name 25.",
+    "award_ids": [
+      "awd_10",
+      "awd_6",
+      "awd_10"
+    ]
+  },
+  {
+    "id": "dir_026",
+    "name": "Director Name 26",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2026&background=random",
+    "biography": "Biography of director Director Name 26.",
+    "award_ids": [
+      "awd_14"
+    ]
+  },
+  {
+    "id": "dir_027",
+    "name": "Director Name 27",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2027&background=random",
+    "biography": "Biography of director Director Name 27.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_028",
+    "name": "Director Name 28",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2028&background=random",
+    "biography": "Biography of director Director Name 28.",
+    "award_ids": [
+      "awd_15",
+      "awd_17",
+      "awd_11"
+    ]
+  },
+  {
+    "id": "dir_029",
+    "name": "Director Name 29",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2029&background=random",
+    "biography": "Biography of director Director Name 29.",
+    "award_ids": [
+      "awd_19"
+    ]
+  },
+  {
+    "id": "dir_030",
+    "name": "Director Name 30",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2030&background=random",
+    "biography": "Biography of director Director Name 30.",
+    "award_ids": [
+      "awd_14",
+      "awd_13",
+      "awd_4",
+      "awd_4"
+    ]
+  },
+  {
+    "id": "dir_031",
+    "name": "Director Name 31",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2031&background=random",
+    "biography": "Biography of director Director Name 31.",
+    "award_ids": [
+      "awd_15",
+      "awd_5",
+      "awd_7",
+      "awd_4",
+      "awd_2"
+    ]
+  },
+  {
+    "id": "dir_032",
+    "name": "Director Name 32",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2032&background=random",
+    "biography": "Biography of director Director Name 32.",
+    "award_ids": [
+      "awd_8",
+      "awd_18",
+      "awd_3"
+    ]
+  },
+  {
+    "id": "dir_033",
+    "name": "Director Name 33",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2033&background=random",
+    "biography": "Biography of director Director Name 33.",
+    "award_ids": [
+      "awd_15",
+      "awd_19"
+    ]
+  },
+  {
+    "id": "dir_034",
+    "name": "Director Name 34",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2034&background=random",
+    "biography": "Biography of director Director Name 34.",
+    "award_ids": [
+      "awd_7"
+    ]
+  },
+  {
+    "id": "dir_035",
+    "name": "Director Name 35",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2035&background=random",
+    "biography": "Biography of director Director Name 35.",
+    "award_ids": [
+      "awd_3",
+      "awd_13",
+      "awd_16"
+    ]
+  },
+  {
+    "id": "dir_036",
+    "name": "Director Name 36",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2036&background=random",
+    "biography": "Biography of director Director Name 36.",
+    "award_ids": [
+      "awd_4",
+      "awd_17",
+      "awd_2"
+    ]
+  },
+  {
+    "id": "dir_037",
+    "name": "Director Name 37",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2037&background=random",
+    "biography": "Biography of director Director Name 37.",
+    "award_ids": [
+      "awd_19",
+      "awd_13",
+      "awd_13",
+      "awd_18",
+      "awd_9"
+    ]
+  },
+  {
+    "id": "dir_038",
+    "name": "Director Name 38",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2038&background=random",
+    "biography": "Biography of director Director Name 38.",
+    "award_ids": [
+      "awd_5",
+      "awd_7",
+      "awd_20",
+      "awd_12",
+      "awd_12"
+    ]
+  },
+  {
+    "id": "dir_039",
+    "name": "Director Name 39",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2039&background=random",
+    "biography": "Biography of director Director Name 39.",
+    "award_ids": [
+      "awd_5",
+      "awd_1"
+    ]
+  },
+  {
+    "id": "dir_040",
+    "name": "Director Name 40",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2040&background=random",
+    "biography": "Biography of director Director Name 40.",
+    "award_ids": [
+      "awd_10"
+    ]
+  },
+  {
+    "id": "dir_041",
+    "name": "Director Name 41",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2041&background=random",
+    "biography": "Biography of director Director Name 41.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_042",
+    "name": "Director Name 42",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2042&background=random",
+    "biography": "Biography of director Director Name 42.",
+    "award_ids": [
+      "awd_17",
+      "awd_8",
+      "awd_2",
+      "awd_9",
+      "awd_19"
+    ]
+  },
+  {
+    "id": "dir_043",
+    "name": "Director Name 43",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2043&background=random",
+    "biography": "Biography of director Director Name 43.",
+    "award_ids": [
+      "awd_10",
+      "awd_5",
+      "awd_6"
+    ]
+  },
+  {
+    "id": "dir_044",
+    "name": "Director Name 44",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2044&background=random",
+    "biography": "Biography of director Director Name 44.",
+    "award_ids": [
+      "awd_17",
+      "awd_8",
+      "awd_10",
+      "awd_6",
+      "awd_16"
+    ]
+  },
+  {
+    "id": "dir_045",
+    "name": "Director Name 45",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2045&background=random",
+    "biography": "Biography of director Director Name 45.",
+    "award_ids": [
+      "awd_18",
+      "awd_11",
+      "awd_15"
+    ]
+  },
+  {
+    "id": "dir_046",
+    "name": "Director Name 46",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2046&background=random",
+    "biography": "Biography of director Director Name 46.",
+    "award_ids": [
+      "awd_17"
+    ]
+  },
+  {
+    "id": "dir_047",
+    "name": "Director Name 47",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2047&background=random",
+    "biography": "Biography of director Director Name 47.",
+    "award_ids": [
+      "awd_7",
+      "awd_16",
+      "awd_20"
+    ]
+  },
+  {
+    "id": "dir_048",
+    "name": "Director Name 48",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2048&background=random",
+    "biography": "Biography of director Director Name 48.",
+    "award_ids": [
+      "awd_6",
+      "awd_14"
+    ]
+  },
+  {
+    "id": "dir_049",
+    "name": "Director Name 49",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2049&background=random",
+    "biography": "Biography of director Director Name 49.",
+    "award_ids": [
+      "awd_5",
+      "awd_15",
+      "awd_13"
+    ]
+  },
+  {
+    "id": "dir_050",
+    "name": "Director Name 50",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2050&background=random",
+    "biography": "Biography of director Director Name 50.",
+    "award_ids": [
+      "awd_4",
+      "awd_3",
+      "awd_13",
+      "awd_2",
+      "awd_9"
+    ]
+  },
+  {
+    "id": "dir_051",
+    "name": "Director Name 51",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2051&background=random",
+    "biography": "Biography of director Director Name 51.",
+    "award_ids": [
+      "awd_16",
+      "awd_17",
+      "awd_15",
+      "awd_7",
+      "awd_5"
+    ]
+  },
+  {
+    "id": "dir_052",
+    "name": "Director Name 52",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2052&background=random",
+    "biography": "Biography of director Director Name 52.",
+    "award_ids": [
+      "awd_6",
+      "awd_9",
+      "awd_2",
+      "awd_15"
+    ]
+  },
+  {
+    "id": "dir_053",
+    "name": "Director Name 53",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2053&background=random",
+    "biography": "Biography of director Director Name 53.",
+    "award_ids": [
+      "awd_5",
+      "awd_7",
+      "awd_9",
+      "awd_6",
+      "awd_11"
+    ]
+  },
+  {
+    "id": "dir_054",
+    "name": "Director Name 54",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2054&background=random",
+    "biography": "Biography of director Director Name 54.",
+    "award_ids": [
+      "awd_6",
+      "awd_18",
+      "awd_7"
+    ]
+  },
+  {
+    "id": "dir_055",
+    "name": "Director Name 55",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2055&background=random",
+    "biography": "Biography of director Director Name 55.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_056",
+    "name": "Director Name 56",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2056&background=random",
+    "biography": "Biography of director Director Name 56.",
+    "award_ids": [
+      "awd_10",
+      "awd_3",
+      "awd_18"
+    ]
+  },
+  {
+    "id": "dir_057",
+    "name": "Director Name 57",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2057&background=random",
+    "biography": "Biography of director Director Name 57.",
+    "award_ids": [
+      "awd_3",
+      "awd_17",
+      "awd_9",
+      "awd_2",
+      "awd_3"
+    ]
+  },
+  {
+    "id": "dir_058",
+    "name": "Director Name 58",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2058&background=random",
+    "biography": "Biography of director Director Name 58.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_059",
+    "name": "Director Name 59",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2059&background=random",
+    "biography": "Biography of director Director Name 59.",
+    "award_ids": [
+      "awd_11",
+      "awd_9"
+    ]
+  },
+  {
+    "id": "dir_060",
+    "name": "Director Name 60",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2060&background=random",
+    "biography": "Biography of director Director Name 60.",
+    "award_ids": [
+      "awd_4",
+      "awd_12",
+      "awd_4",
+      "awd_6",
+      "awd_12"
+    ]
+  },
+  {
+    "id": "dir_061",
+    "name": "Director Name 61",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2061&background=random",
+    "biography": "Biography of director Director Name 61.",
+    "award_ids": [
+      "awd_5",
+      "awd_19"
+    ]
+  },
+  {
+    "id": "dir_062",
+    "name": "Director Name 62",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2062&background=random",
+    "biography": "Biography of director Director Name 62.",
+    "award_ids": [
+      "awd_17"
+    ]
+  },
+  {
+    "id": "dir_063",
+    "name": "Director Name 63",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2063&background=random",
+    "biography": "Biography of director Director Name 63.",
+    "award_ids": [
+      "awd_2"
+    ]
+  },
+  {
+    "id": "dir_064",
+    "name": "Director Name 64",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2064&background=random",
+    "biography": "Biography of director Director Name 64.",
+    "award_ids": [
+      "awd_16",
+      "awd_11",
+      "awd_10"
+    ]
+  },
+  {
+    "id": "dir_065",
+    "name": "Director Name 65",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2065&background=random",
+    "biography": "Biography of director Director Name 65.",
+    "award_ids": [
+      "awd_1",
+      "awd_14",
+      "awd_8",
+      "awd_2",
+      "awd_19"
+    ]
+  },
+  {
+    "id": "dir_066",
+    "name": "Director Name 66",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2066&background=random",
+    "biography": "Biography of director Director Name 66.",
+    "award_ids": [
+      "awd_2"
+    ]
+  },
+  {
+    "id": "dir_067",
+    "name": "Director Name 67",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2067&background=random",
+    "biography": "Biography of director Director Name 67.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_068",
+    "name": "Director Name 68",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2068&background=random",
+    "biography": "Biography of director Director Name 68.",
+    "award_ids": [
+      "awd_3"
+    ]
+  },
+  {
+    "id": "dir_069",
+    "name": "Director Name 69",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2069&background=random",
+    "biography": "Biography of director Director Name 69.",
+    "award_ids": [
+      "awd_14",
+      "awd_2",
+      "awd_8",
+      "awd_17"
+    ]
+  },
+  {
+    "id": "dir_070",
+    "name": "Director Name 70",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2070&background=random",
+    "biography": "Biography of director Director Name 70.",
+    "award_ids": [
+      "awd_16"
+    ]
+  },
+  {
+    "id": "dir_071",
+    "name": "Director Name 71",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2071&background=random",
+    "biography": "Biography of director Director Name 71.",
+    "award_ids": [
+      "awd_7"
+    ]
+  },
+  {
+    "id": "dir_072",
+    "name": "Director Name 72",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2072&background=random",
+    "biography": "Biography of director Director Name 72.",
+    "award_ids": [
+      "awd_7",
+      "awd_11"
+    ]
+  },
+  {
+    "id": "dir_073",
+    "name": "Director Name 73",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2073&background=random",
+    "biography": "Biography of director Director Name 73.",
+    "award_ids": [
+      "awd_17"
+    ]
+  },
+  {
+    "id": "dir_074",
+    "name": "Director Name 74",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2074&background=random",
+    "biography": "Biography of director Director Name 74.",
+    "award_ids": [
+      "awd_13",
+      "awd_10"
+    ]
+  },
+  {
+    "id": "dir_075",
+    "name": "Director Name 75",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2075&background=random",
+    "biography": "Biography of director Director Name 75.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_076",
+    "name": "Director Name 76",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2076&background=random",
+    "biography": "Biography of director Director Name 76.",
+    "award_ids": [
+      "awd_12"
+    ]
+  },
+  {
+    "id": "dir_077",
+    "name": "Director Name 77",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2077&background=random",
+    "biography": "Biography of director Director Name 77.",
+    "award_ids": [
+      "awd_6",
+      "awd_5",
+      "awd_20",
+      "awd_15"
+    ]
+  },
+  {
+    "id": "dir_078",
+    "name": "Director Name 78",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2078&background=random",
+    "biography": "Biography of director Director Name 78.",
+    "award_ids": [
+      "awd_14",
+      "awd_8",
+      "awd_3"
+    ]
+  },
+  {
+    "id": "dir_079",
+    "name": "Director Name 79",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2079&background=random",
+    "biography": "Biography of director Director Name 79.",
+    "award_ids": [
+      "awd_2"
+    ]
+  },
+  {
+    "id": "dir_080",
+    "name": "Director Name 80",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2080&background=random",
+    "biography": "Biography of director Director Name 80.",
+    "award_ids": [
+      "awd_12",
+      "awd_17",
+      "awd_10",
+      "awd_2"
+    ]
+  },
+  {
+    "id": "dir_081",
+    "name": "Director Name 81",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2081&background=random",
+    "biography": "Biography of director Director Name 81.",
+    "award_ids": [
+      "awd_12"
+    ]
+  },
+  {
+    "id": "dir_082",
+    "name": "Director Name 82",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2082&background=random",
+    "biography": "Biography of director Director Name 82.",
+    "award_ids": [
+      "awd_6",
+      "awd_14",
+      "awd_12",
+      "awd_12",
+      "awd_3"
+    ]
+  },
+  {
+    "id": "dir_083",
+    "name": "Director Name 83",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2083&background=random",
+    "biography": "Biography of director Director Name 83.",
+    "award_ids": [
+      "awd_1",
+      "awd_8",
+      "awd_17",
+      "awd_17",
+      "awd_3"
+    ]
+  },
+  {
+    "id": "dir_084",
+    "name": "Director Name 84",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2084&background=random",
+    "biography": "Biography of director Director Name 84.",
+    "award_ids": [
+      "awd_11",
+      "awd_16",
+      "awd_6",
+      "awd_15"
+    ]
+  },
+  {
+    "id": "dir_085",
+    "name": "Director Name 85",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2085&background=random",
+    "biography": "Biography of director Director Name 85.",
+    "award_ids": [
+      "awd_8",
+      "awd_12",
+      "awd_17",
+      "awd_4"
+    ]
+  },
+  {
+    "id": "dir_086",
+    "name": "Director Name 86",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2086&background=random",
+    "biography": "Biography of director Director Name 86.",
+    "award_ids": [
+      "awd_13",
+      "awd_8",
+      "awd_1",
+      "awd_4",
+      "awd_10"
+    ]
+  },
+  {
+    "id": "dir_087",
+    "name": "Director Name 87",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2087&background=random",
+    "biography": "Biography of director Director Name 87.",
+    "award_ids": [
+      "awd_11",
+      "awd_7"
+    ]
+  },
+  {
+    "id": "dir_088",
+    "name": "Director Name 88",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2088&background=random",
+    "biography": "Biography of director Director Name 88.",
+    "award_ids": [
+      "awd_17",
+      "awd_10",
+      "awd_14"
+    ]
+  },
+  {
+    "id": "dir_089",
+    "name": "Director Name 89",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2089&background=random",
+    "biography": "Biography of director Director Name 89.",
+    "award_ids": [
+      "awd_4",
+      "awd_1",
+      "awd_2",
+      "awd_15",
+      "awd_14"
+    ]
+  },
+  {
+    "id": "dir_090",
+    "name": "Director Name 90",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2090&background=random",
+    "biography": "Biography of director Director Name 90.",
+    "award_ids": [
+      "awd_20",
+      "awd_8"
+    ]
+  },
+  {
+    "id": "dir_091",
+    "name": "Director Name 91",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2091&background=random",
+    "biography": "Biography of director Director Name 91.",
+    "award_ids": [
+      "awd_2",
+      "awd_19",
+      "awd_11",
+      "awd_10",
+      "awd_20"
+    ]
+  },
+  {
+    "id": "dir_092",
+    "name": "Director Name 92",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2092&background=random",
+    "biography": "Biography of director Director Name 92.",
+    "award_ids": [
+      "awd_14",
+      "awd_20"
+    ]
+  },
+  {
+    "id": "dir_093",
+    "name": "Director Name 93",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2093&background=random",
+    "biography": "Biography of director Director Name 93.",
+    "award_ids": [
+      "awd_19",
+      "awd_3",
+      "awd_20",
+      "awd_2",
+      "awd_2"
+    ]
+  },
+  {
+    "id": "dir_094",
+    "name": "Director Name 94",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2094&background=random",
+    "biography": "Biography of director Director Name 94.",
+    "award_ids": []
+  },
+  {
+    "id": "dir_095",
+    "name": "Director Name 95",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2095&background=random",
+    "biography": "Biography of director Director Name 95.",
+    "award_ids": [
+      "awd_14"
+    ]
+  },
+  {
+    "id": "dir_096",
+    "name": "Director Name 96",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2096&background=random",
+    "biography": "Biography of director Director Name 96.",
+    "award_ids": [
+      "awd_4",
+      "awd_3",
+      "awd_11",
+      "awd_20"
+    ]
+  },
+  {
+    "id": "dir_097",
+    "name": "Director Name 97",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2097&background=random",
+    "biography": "Biography of director Director Name 97.",
+    "award_ids": [
+      "awd_19",
+      "awd_10",
+      "awd_13",
+      "awd_19"
+    ]
+  },
+  {
+    "id": "dir_098",
+    "name": "Director Name 98",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2098&background=random",
+    "biography": "Biography of director Director Name 98.",
+    "award_ids": [
+      "awd_10",
+      "awd_4",
+      "awd_2",
+      "awd_9",
+      "awd_16"
+    ]
+  },
+  {
+    "id": "dir_099",
+    "name": "Director Name 99",
+    "profile_path": "https://ui-avatars.com/api/?name=Director%20Name%2099&background=random",
+    "biography": "Biography of director Director Name 99.",
+    "award_ids": [
+      "awd_6"
+    ]
+  }
+]

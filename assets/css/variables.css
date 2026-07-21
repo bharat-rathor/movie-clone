@@ -1,0 +1,59 @@
+:root {
+    /* Color System */
+    --bg-main: #050505;
+    --bg-secondary: #111111;
+    --bg-card: #1B1B1B;
+    --accent-primary: #E50914;
+    --accent-secondary: #00BFFF;
+    --highlight: #FFD700;
+    
+    --text-primary: #FFFFFF;
+    --text-secondary: #AFAFAF;
+    --success: #00D26A;
+    
+    --border-color: rgba(255, 255, 255, 0.08);
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.05);
+
+    /* Typography */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-accent: 'Manrope', sans-serif;
+
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    --radius-full: 50%;
+
+    /* Transitions */
+    --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Z-Index Layers */
+    --z-base: 1;
+    --z-header: 100;
+    --z-dropdown: 200;
+    --z-drawer: 300;
+    --z-modal: 400;
+    --z-loader: 1000;
+    --z-toast: 1100;
+}
+
+[data-theme="light"] {
+    --bg-main: #FFFFFF;
+    --bg-secondary: #F5F5F7;
+    --bg-card: #FFFFFF;
+    --accent-primary: #D40812;
+    --accent-secondary: #0088CC;
+    --highlight: #E6C200;
+    
+    --text-primary: #1A1A1A;
+    --text-secondary: #666666;
+    
+    --border-color: rgba(0, 0, 0, 0.1);
+    --glass-bg: rgba(255, 255, 255, 0.8);
+    --glass-border: rgba(0, 0, 0, 0.05);
+}

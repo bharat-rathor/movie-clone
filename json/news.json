@@ -1,0 +1,74 @@
+[
+  {
+    "id": "news-1",
+    "title": "Oscar Nominations 2026: The Complete List of Nominees",
+    "summary": "The Academy has officially announced the list of nominees for the 98th Academy Awards. Find out who is leading the pack.",
+    "body": "The film industry is buzzing following the announcement of the 98th Academy Awards nominations. Christopher Nolan's latest sci-fi project has secured 11 nominations, closely followed by some stellar independent drama productions. We break down the surprise snubs, major category upsets, and frontrunner predictions for the big night. The Best Picture race looks wide open, with three films neck and neck in predictions markets.",
+    "imageUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&q=80&w=800",
+    "date": "2026-01-15",
+    "category": "Awards"
+  },
+  {
+    "id": "news-2",
+    "title": "Dune: Part Two Crosses $700M Milestone at Global Box Office",
+    "summary": "Denis Villeneuve's sci-fi epic continues its strong theatrical run, setting new records in post-pandemic ticket sales.",
+    "body": "Dune: Part Two has officially passed the $700 million milestone globally, solidifying its place as one of the highest-grossing sci-fi films of the decade. Exceptional word-of-mouth, IMAX premium ticket sales, and repeat viewings from dedicated fans have contributed to this stellar performance. Warner Bros. is already fast-tracking discussions for the third installment, Messiah.",
+    "imageUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=80&w=800",
+    "date": "2024-03-24",
+    "category": "Box Office"
+  },
+  {
+    "id": "news-3",
+    "title": "Netflix Announces Live-Action Sci-Fi Epic With $200M Budget",
+    "summary": "A massive production budget and a star-studded cast have been locked down for a 10-episode series adaptation.",
+    "body": "Streaming giant Netflix announced today that it has acquired the rights to adapt the Hugo Award-winning science fiction trilogy. With a rumoured budget of $20 million per episode, the series represents the platform's biggest bet on genre television since Stranger Things. Principal photography is set to begin in London this fall.",
+    "imageUrl": "https://images.unsplash.com/photo-1574375927938-d5a98e8edd86?auto=format&fit=crop&q=80&w=800",
+    "date": "2026-06-12",
+    "category": "Streaming"
+  },
+  {
+    "id": "news-4",
+    "title": "Deadpool & Wolverine Shatters R-Rated Box Office Records Worldwide",
+    "summary": "The Marvel team-up crossed $1 billion faster than any R-rated film in history, proving audiences crave mature superhero stories.",
+    "body": "Deadpool & Wolverine achieved the remarkable feat of crossing $1 billion at the global box office in just 12 days, making it the highest-grossing R-rated film of all time. The combination of Ryan Reynolds' irreverent humour and Hugh Jackman's dramatic depth proved irresistible to audiences worldwide. Marvel Studios has already confirmed spin-off development is underway.",
+    "imageUrl": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=800",
+    "date": "2024-08-12",
+    "category": "Box Office"
+  },
+  {
+    "id": "news-5",
+    "title": "The Batman 2 Officially Greenlit with Robert Pattinson Returning",
+    "summary": "Warner Bros. confirmed sequel production for Matt Reeves' acclaimed DC noir thriller, set to start filming in early 2027.",
+    "body": "After years of speculation, Warner Bros. has officially confirmed The Batman 2 is in active development. Director Matt Reeves and star Robert Pattinson are both confirmed to return, with the studio hinting at a deeper exploration of Gotham's criminal underworld and new villain introductions. The sequel will continue the gritty, noir-inflected tone that made the original a critical darling.",
+    "imageUrl": "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&q=80&w=800",
+    "date": "2026-03-01",
+    "category": "Production"
+  },
+  {
+    "id": "news-6",
+    "title": "BAFTA 2026 Winners: Full List of Film and TV Award Recipients",
+    "summary": "The British Academy of Film and Television Arts held its annual ceremony celebrating excellence in British and global cinema.",
+    "body": "The 79th BAFTA Film Awards ceremony was held at the Royal Festival Hall in London. The evening celebrated the best in British and international cinema, with several films taking multiple prizes. The documentary category was particularly competitive this year, with three exceptional films competing for the top honour. Full winner list inside.",
+    "imageUrl": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&q=80&w=800",
+    "date": "2026-02-16",
+    "category": "Awards"
+  },
+  {
+    "id": "news-7",
+    "title": "Cannes 2026: Palme d'Or Winner and All Major Prize Recipients",
+    "summary": "The 79th Cannes Film Festival concluded with the announcement of its prestigious Palme d'Or and all major competition prizes.",
+    "body": "The 79th edition of the Cannes Film Festival concluded in spectacular fashion with a ceremony that featured standing ovations and emotional acceptance speeches. This year's competition was dominated by visionary directors from four continents. The jury, presided over by a renowned auteur, deliberated for two days before announcing the winners.",
+    "imageUrl": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&q=80&w=800",
+    "date": "2026-05-25",
+    "category": "Festivals"
+  },
+  {
+    "id": "news-8",
+    "title": "Breaking Bad Creator Vince Gilligan's New Series Gets Release Date",
+    "summary": "The acclaimed showrunner's highly anticipated mystery thriller is set to premiere on AMC in the fall season lineup.",
+    "body": "Vince Gilligan, the creative genius behind Breaking Bad and Better Call Saul, has finally received a premiere date for his latest creation. The new mystery thriller series reportedly features a cast of unknowns as part of Gilligan's commitment to fresh storytelling. Early screening reports from critics suggest another masterclass in slow-burn tension and character development.",
+    "imageUrl": "https://images.unsplash.com/photo-1601987077677-5346c463ae3e?auto=format&fit=crop&q=80&w=800",
+    "date": "2026-07-02",
+    "category": "TV"
+  }
+]

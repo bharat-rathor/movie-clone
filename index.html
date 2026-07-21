@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix | Unlimited Movies, TV Shows, and More</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Watch your favorite movies, TV series, live sports, and anime on StreamFlix. Unlimited entertainment awaits.">
+    <meta name="keywords" content="movies, streaming, tv shows, anime, live sports, ott">
+    
+    <!-- CDNs for CSS (Bootstrap, Icons, Swiper, AOS, etc.) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/core/variables.css">
+    <link rel="stylesheet" href="assets/css/core/global.css">
+    <link rel="stylesheet" href="assets/css/pages/landing.css">
+</head>
+<body>
+    
+    <!-- Splash Screen / Loader -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="loader-logo">
+            <span class="text-primary">Stream</span>Flix
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="landing-header glass" id="navbar">
+        <div class="container-fluid d-flex justify-content-between align-items-center py-3">
+            <a href="index.html" class="logo">
+                <i class="fas fa-play-circle text-primary me-2"></i>
+                <span class="fw-bold fs-4">Stream<span class="text-primary">Flix</span></span>
+            </a>
+            
+            <div class="nav-actions">
+                <a href="pages/auth/login.html" class="btn btn-outline-light me-2 rounded-pill px-4">Sign In</a>
+                <a href="pages/auth/signup.html" class="btn btn-primary rounded-pill px-4 fw-medium">Join Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero-section position-relative vh-100 d-flex align-items-center justify-content-center text-center">
+            <!-- Background Image -->
+            <div class="hero-bg-image position-absolute top-0 start-0 w-100 h-100" style="background: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=2000&auto=format&fit=crop') center/cover no-repeat;"></div>
+            
+            <!-- Gradient Overlay -->
+            <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+
+            <div class="container-fluid position-relative z-1 hero-content">
+                <h1 class="display-3 fw-bold mb-3 hero-title" data-speed="1.2">
+                    Unlimited movies, TV shows, and more.
+                </h1>
+                <p class="fs-4 mb-5 text-light hero-subtitle">Watch anywhere. Cancel anytime.</p>
+                
+                <div class="cta-form mx-auto" style="max-width: 600px;">
+                    <p class="fs-6 mb-3">Ready to watch? Enter your email to create or restart your membership.</p>
+                    <form class="d-flex flex-column flex-md-row gap-3" action="pages/auth/signup.html">
+                        <input type="email" class="form-control form-control-lg bg-dark text-white border-secondary rounded-pill ps-4" placeholder="Email address" required>
+                        <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5 fw-bold cta-button">
+                            Get Started <i class="fas fa-chevron-right ms-2 fs-6"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Simple -->
+    <footer class="landing-footer py-5 border-top border-secondary">
+        <div class="container-fluid text-center text-muted">
+            <p>&copy; 2026 StreamFlix. All rights reserved.</p>
+            <div class="d-flex justify-content-center gap-4 mt-3">
+                <a href="pages/legal/faq.html" class="text-muted text-decoration-none hover-primary">FAQ</a>
+                <a href="pages/legal/privacy-policy.html" class="text-muted text-decoration-none hover-primary">Privacy</a>
+                <a href="pages/legal/terms.html" class="text-muted text-decoration-none hover-primary">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CDNs for JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/js/pages/landing.js"></script>
+</body>
+</html>

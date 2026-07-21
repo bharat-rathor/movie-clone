@@ -1,0 +1,101 @@
+:root {
+    /* ─── Background Layers ──────────────────────── */
+    --bg-base:     #08090F;
+    --bg-surface:  #0E1018;
+    --bg-elevated: #11131B;
+    --bg-card:     #171A23;
+    --bg-hover:    #1E2130;
+
+    /* ─── Glass Effect ───────────────────────────── */
+    --glass-bg:     rgba(255, 255, 255, 0.04);
+    --glass-bg-md:  rgba(255, 255, 255, 0.07);
+    --glass-bg-lg:  rgba(255, 255, 255, 0.10);
+    --glass-blur:   blur(30px);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-border-hover: rgba(255, 255, 255, 0.16);
+
+    /* ─── Accent Colors ──────────────────────────── */
+    --accent-gold:    #F5A623;
+    --accent-amber:   #FFB347;
+    --accent-orange:  #FF6B35;
+    --accent-blue:    #4C9BE8;
+    --accent-purple:  #8B5CF6;
+    --accent-cyan:    #06B6D4;
+    --accent-green:   #10B981;
+    --accent-red:     #EF4444;
+    --accent-pink:    #EC4899;
+
+    /* ─── Primary = Blue/Purple ───────────────────── */
+    --color-primary:       var(--accent-blue);
+    --color-primary-glow:  rgba(139, 92, 246, 0.4); /* Purple glow */
+    --color-primary-dark:  #3b82f6;
+
+    /* ─── Text ───────────────────────────────────── */
+    --text-primary:   #FFFFFF;
+    --text-secondary: #A0A8C0;
+    --text-muted:     #5A6480;
+    --text-disabled:  #3A3F52;
+
+    /* ─── Borders ────────────────────────────────── */
+    --border:       rgba(255, 255, 255, 0.07);
+    --border-hover: rgba(255, 255, 255, 0.15);
+    --border-active: var(--accent-gold);
+
+    /* ─── Gradients ──────────────────────────────── */
+    --gradient-gold: linear-gradient(135deg, #4C9BE8 0%, #8B5CF6 100%); /* Now blue/purple gradient but keep variable name to avoid breakage */
+    --gradient-hero: linear-gradient(0deg, var(--bg-base) 0%, rgba(8,9,15,0.6) 50%, rgba(8,9,15,0.1) 100%);
+    --gradient-hero-side: linear-gradient(90deg, var(--bg-base) 0%, rgba(8,9,15,0.8) 40%, transparent 100%);
+    --gradient-card: linear-gradient(0deg, rgba(8,9,15,0.95) 0%, rgba(8,9,15,0.5) 60%, transparent 100%);
+    --gradient-blue: linear-gradient(135deg, #4C9BE8 0%, #8B5CF6 100%);
+
+    /* ─── Shadows ────────────────────────────────── */
+    --shadow-sm:   0 2px 8px rgba(0,0,0,0.3);
+    --shadow-md:   0 8px 24px rgba(0,0,0,0.4);
+    --shadow-lg:   0 16px 48px rgba(0,0,0,0.6);
+    --shadow-xl:   0 24px 64px rgba(0,0,0,0.7);
+    --shadow-glow-gold: 0 0 20px rgba(139, 92, 246, 0.4), 0 0 60px rgba(76, 155, 232, 0.15); /* Now blue/purple glow */
+    --shadow-glow-blue: 0 0 20px rgba(76,155,232,0.3), 0 0 60px rgba(76,155,232,0.1);
+    --shadow-card-hover: 0 20px 40px rgba(0,0,0,0.7), 0 0 0 1px var(--color-primary);
+
+    /* ─── Typography ─────────────────────────────── */
+    --font-primary:  'Poppins', 'Inter', system-ui, sans-serif;
+    --font-secondary: 'Manrope', 'Inter', system-ui, sans-serif;
+
+    --text-xs:   0.70rem;
+    --text-sm:   0.813rem;
+    --text-base: 0.938rem;
+    --text-md:   1rem;
+    --text-lg:   1.125rem;
+    --text-xl:   1.25rem;
+    --text-2xl:  1.5rem;
+    --text-3xl:  2rem;
+    --text-4xl:  2.75rem;
+    --text-5xl:  3.75rem;
+
+    /* ─── Spacing ────────────────────────────────── */
+    --sp-1:  0.25rem;  --sp-2:  0.5rem;   --sp-3:  0.75rem;
+    --sp-4:  1rem;     --sp-5:  1.25rem;  --sp-6:  1.5rem;
+    --sp-8:  2rem;     --sp-10: 2.5rem;   --sp-12: 3rem;
+    --sp-16: 4rem;     --sp-20: 5rem;
+
+    /* ─── Radius ─────────────────────────────────── */
+    --r-xs: 4px;  --r-sm: 8px;  --r-md: 12px;
+    --r-lg: 16px; --r-xl: 24px; --r-full: 9999px;
+
+    /* ─── Transitions ────────────────────────────── */
+    --ease-fast:   all 150ms cubic-bezier(0.4,0,0.2,1);
+    --ease-normal: all 280ms cubic-bezier(0.4,0,0.2,1);
+    --ease-slow:   all 480ms cubic-bezier(0.4,0,0.2,1);
+    --ease-spring: all 350ms cubic-bezier(0.34,1.56,0.64,1);
+
+    /* ─── Z-Index ────────────────────────────────── */
+    --z-base:    1;  --z-card:    10; --z-sticky:  100;
+    --z-sidebar: 200; --z-header:  300; --z-overlay: 400;
+    --z-modal:   500; --z-toast:   600;
+
+    /* ─── Layout ─────────────────────────────────── */
+    --sidebar-w:      240px;
+    --sidebar-mini-w: 68px;
+    --topbar-h:       64px;
+    --content-px:     clamp(1rem, 3vw, 2.5rem);
+}

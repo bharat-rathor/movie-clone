@@ -1,0 +1,255 @@
+/* ===================================================
+   StreamFlix Hero Slider CSS
+   =================================================== */
+.sf-hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    overflow: hidden;
+    background: var(--color-background);
+}
+
+/* ─── Hero Slide ──────────────────────────────── */
+.hero-slide {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    pointer-events: none;
+}
+
+.hero-slide.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.hero-slide-bg {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transform: scale(1.05);
+    transition: transform 6s ease-in-out;
+}
+
+.hero-slide.active .hero-slide-bg {
+    transform: scale(1);
+}
+
+/* ─── Gradient Overlays ───────────────────────── */
+.hero-gradient-bottom {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 75%;
+    background: linear-gradient(to top, var(--color-background) 0%, rgba(10,10,15,0.5) 60%, transparent 100%);
+}
+
+.hero-gradient-side {
+    position: absolute;
+    top: 0; left: 0;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(10,10,15,0.85) 0%, transparent 100%);
+}
+
+/* ─── Hero Content ────────────────────────────── */
+.hero-content {
+    position: absolute;
+    bottom: 15%;
+    left: 0;
+    right: 0;
+    padding: 0 var(--space-12);
+    z-index: 10;
+    max-width: 700px;
+}
+
+@media (max-width: 991px) {
+    .hero-content { padding: 0 var(--space-6); max-width: 100%; bottom: 20%; }
+}
+
+@media (max-width: 575px) {
+    .hero-content { padding: 0 var(--space-4); bottom: 25%; }
+    .sf-hero { height: 80vh; min-height: 500px; }
+}
+
+.hero-type-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: var(--space-3);
+}
+
+.hero-type-badge.movie { background: rgba(229, 9, 20, 0.3); border: 1px solid var(--color-primary); color: var(--color-primary); }
+.hero-type-badge.series { background: rgba(0, 120, 242, 0.3); border: 1px solid var(--color-secondary); color: var(--color-secondary); }
+
+.hero-title {
+    font-family: var(--font-family-heading);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: var(--space-3);
+    text-shadow: 0 4px 16px rgba(0,0,0,0.5);
+}
+
+.hero-tagline {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    font-style: italic;
+    margin-bottom: var(--space-4);
+}
+
+.hero-meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    margin-bottom: var(--space-5);
+    flex-wrap: wrap;
+}
+
+.hero-meta-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.hero-rating {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    color: var(--color-accent);
+    font-weight: 700;
+    font-size: var(--font-size-sm);
+}
+
+.hero-description {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    max-width: 500px;
+    line-height: 1.7;
+    margin-bottom: var(--space-6);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+.btn-hero-play {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-6);
+    background: white;
+    color: black;
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: all var(--transition-fast);
+}
+
+.btn-hero-play:hover {
+    background: rgba(255,255,255,0.8);
+    transform: scale(1.02);
+}
+
+.btn-hero-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-6);
+    background: rgba(109,109,110,0.7);
+    color: white;
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    backdrop-filter: blur(4px);
+    transition: all var(--transition-fast);
+}
+
+.btn-hero-info:hover {
+    background: rgba(109,109,110,0.5);
+}
+
+/* ─── Slider Indicators ───────────────────────── */
+.hero-indicators {
+    position: absolute;
+    bottom: 8%;
+    right: var(--space-12);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    z-index: 10;
+}
+
+@media (max-width: 767px) {
+    .hero-indicators { right: var(--space-4); bottom: 12%; }
+}
+
+.hero-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 3px;
+    background: rgba(255,255,255,0.4);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.hero-dot.active {
+    width: 24px;
+    background: white;
+}
+
+/* ─── Slide Navigation Arrows ─────────────────── */
+.hero-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: all var(--transition-fast);
+    font-size: 1.2rem;
+}
+
+.hero-nav-btn:hover {
+    background: rgba(229,9,20,0.8);
+    border-color: var(--color-primary);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.hero-nav-btn.prev { left: var(--space-4); }
+.hero-nav-btn.next { right: var(--space-4); }
+
+@media (max-width: 575px) {
+    .hero-nav-btn { display: none; }
+}

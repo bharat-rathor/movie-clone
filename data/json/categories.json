@@ -1,0 +1,83 @@
+{
+  "genres": [
+    { "id": "g1", "name": "Action", "slug": "action", "icon": "fa-bolt", "color": "#e50914", "count": 245 },
+    { "id": "g2", "name": "Comedy", "slug": "comedy", "icon": "fa-laugh", "color": "#f5c518", "count": 189 },
+    { "id": "g3", "name": "Drama", "slug": "drama", "icon": "fa-theater-masks", "color": "#8b5cf6", "count": 312 },
+    { "id": "g4", "name": "Horror", "slug": "horror", "icon": "fa-ghost", "color": "#10b981", "count": 98 },
+    { "id": "g5", "name": "Science Fiction", "slug": "sci-fi", "icon": "fa-rocket", "color": "#0078f2", "count": 134 },
+    { "id": "g6", "name": "Romance", "slug": "romance", "icon": "fa-heart", "color": "#ec4899", "count": 176 },
+    { "id": "g7", "name": "Thriller", "slug": "thriller", "icon": "fa-skull", "color": "#f97316", "count": 156 },
+    { "id": "g8", "name": "Animation", "slug": "animation", "icon": "fa-magic", "color": "#06b6d4", "count": 87 },
+    { "id": "g9", "name": "Documentary", "slug": "documentary", "icon": "fa-film", "color": "#84cc16", "count": 63 },
+    { "id": "g10", "name": "Crime", "slug": "crime", "icon": "fa-handcuffs", "color": "#ef4444", "count": 124 },
+    { "id": "g11", "name": "Fantasy", "slug": "fantasy", "icon": "fa-dragon", "color": "#a855f7", "count": 91 },
+    { "id": "g12", "name": "Adventure", "slug": "adventure", "icon": "fa-compass", "color": "#14b8a6", "count": 148 }
+  ],
+  "languages": [
+    { "id": "l1", "name": "English", "native": "English", "code": "en", "flag": "https://flagcdn.com/w40/us.png", "count": 450 },
+    { "id": "l2", "name": "Hindi", "native": "हिन्दी", "code": "hi", "flag": "https://flagcdn.com/w40/in.png", "count": 289 },
+    { "id": "l3", "name": "Japanese", "native": "日本語", "code": "ja", "flag": "https://flagcdn.com/w40/jp.png", "count": 187 },
+    { "id": "l4", "name": "Spanish", "native": "Español", "code": "es", "flag": "https://flagcdn.com/w40/es.png", "count": 134 },
+    { "id": "l5", "name": "Korean", "native": "한국어", "code": "ko", "flag": "https://flagcdn.com/w40/kr.png", "count": 97 },
+    { "id": "l6", "name": "French", "native": "Français", "code": "fr", "flag": "https://flagcdn.com/w40/fr.png", "count": 78 }
+  ],
+  "actors": [
+    {
+      "id": "ac1",
+      "name": "Leonardo DiCaprio",
+      "birth_date": "1974-11-11",
+      "nationality": "American",
+      "avatar": "https://picsum.photos/seed/ldcap_full/400/500",
+      "known_for": ["Inception", "The Wolf of Wall Street", "The Revenant"],
+      "bio": "Leonardo Wilhelm DiCaprio is an American actor and film producer."
+    },
+    {
+      "id": "ac2",
+      "name": "Scarlett Johansson",
+      "birth_date": "1984-11-22",
+      "nationality": "American",
+      "avatar": "https://picsum.photos/seed/sjohans/400/500",
+      "known_for": ["Black Widow", "Avengers", "Her"],
+      "bio": "Scarlett Ingrid Johansson is an American actress and singer."
+    },
+    {
+      "id": "ac3",
+      "name": "Keanu Reeves",
+      "birth_date": "1964-09-02",
+      "nationality": "Canadian",
+      "avatar": "https://picsum.photos/seed/kreeves/400/500",
+      "known_for": ["The Matrix", "John Wick", "Speed"],
+      "bio": "Keanu Charles Reeves is a Canadian actor."
+    }
+  ],
+  "kids": [
+    {
+      "id": "k1",
+      "title": "The Adventures of Buddy Bear",
+      "year": 2022,
+      "genres": ["Animation", "Comedy", "Kids"],
+      "rating": 7.8,
+      "episodes": 52,
+      "age_rating": "U",
+      "poster": "https://picsum.photos/seed/buddybear/500/750",
+      "backdrop": "https://picsum.photos/seed/buddybear_bd/1920/1080",
+      "video_url": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "description": "Follow Buddy Bear and his friends on magical adventures in their enchanted forest home.",
+      "is_featured": true
+    },
+    {
+      "id": "k2",
+      "title": "Space Rangers: Junior Academy",
+      "year": 2023,
+      "genres": ["Animation", "Science Fiction", "Kids"],
+      "rating": 8.2,
+      "episodes": 26,
+      "age_rating": "U",
+      "poster": "https://picsum.photos/seed/spacerangers/500/750",
+      "backdrop": "https://picsum.photos/seed/spacerangers_bd/1920/1080",
+      "video_url": "https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+      "description": "A group of kids become junior space rangers and go on interstellar adventures.",
+      "is_featured": true
+    }
+  ]
+}
